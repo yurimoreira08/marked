@@ -1,0 +1,255 @@
+arquivo	suite	teste	skip	nivel	motivo
+Hooks.test.js	Hooks	awaits chained preprocess hooks with a per-call async option		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	awaits chained postprocess hooks with a per-call async option		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	uses an asynchronous provider fallback with a per-call async option		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should preprocess markdown		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should preprocess async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should preprocess options		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should preprocess options async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should postprocess html		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should postprocess async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should process tokens before walkTokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should process tokens async before walkTokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should process all hooks in reverse		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide lexer		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide lexer async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide lexer async hook		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide async lexer from async hook		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide parser return object		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide parser		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide parser async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide parser async hook		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should provide async parser from async hook		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should not have race condition when parse and parseInline are called concurrently with async hooks		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should not have race condition with multiple concurrent parse calls		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should pass block=true to provideLexer when called from parse		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should pass block=false to provideLexer when called from parseInline		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should pass correct block to provideLexer for concurrent async parse and parseInline		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should pass block=true to provideParser when called from parse		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should pass block=false to provideParser when called from parseInline		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should pass correct block to provideParser for concurrent async parse and parseInline		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should maintain this.block backwards compatibility in provideLexer for parse		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should maintain this.block backwards compatibility in provideLexer for parseInline		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should maintain this.block backwards compatibility in provideParser for parse		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Hooks.test.js	Hooks	should maintain this.block backwards compatibility in provideParser for parseInline		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+Lexer.test.js	Lexer > rules	should create indentation regexes for zero indent		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > paragraph	space between paragraphs		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > code	indented code		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > code	indented code with trailing blank lines		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > code	fenced code		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > code	fenced code lang		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	depth		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	lheading should trim trailing whitespace from text		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	should not be heading if depth > 6		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	should strip trailing hashes with preceding space		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	should not strip trailing hashes without preceding space		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	should tokenize inline content inside heading		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > headings	heading immediately followed by paragraph without blank line		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > table	pipe table		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > table	table after para		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > table	align table		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > table	no pipe table		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > hr	hr		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > blockquote	start, inner-tokens, end		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > blockquote	trim newline in text		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > blockquote	paragraph token in list		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > blockquote	lazy line in a nested list		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	unordered		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	ordered		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	ordered with parenthesis		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	space after list		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	start		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	loose		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	end loose		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	not loose with spaces		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	task		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	does not parse setext heading text as a task checkbox		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	keeps setext heading task candidates loose when separated by blank lines		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	multiline		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	indented code after paragraph		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > list	def after paragraph		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > html	div		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > html	pre		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > html	html with trailing blank lines		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > def	link		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > def	title		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > def	duplicate label		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	escape		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	escaped punctuation inside emphasis		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	html		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	link		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	link title		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	image		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	image title		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > reflink	reflink		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > reflink	nolink		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > reflink	no def		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	strong		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	em		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	code		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	only spaces not stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	beginning space only not stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	end space only not stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	begin and end spaces are stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	begin and end newlines are stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	begin and end tabs are not stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	begin and end newlines		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	begin and end multiple spaces only one stripped		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > codespan	newline to space		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	br		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	del		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > url	autolink		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > url	autolink email		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > url	url		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > url	url email		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens > url	url email protocols		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > inline > inlineTokens	text		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > multiple instances	should produce identical tokens when multiple Lexer instances lex the same input (issue #3854)		Unidade	Chama só Lexer (src -> tokens)
+Lexer.test.js	Lexer > multiple instances	should produce identical tokens using static lex and instance lex (issue #3854)		Unidade	Chama só Lexer (src -> tokens)
+Parser.test.js	Parser > block	space between paragraphs		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	hr		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	heading		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	code		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	table		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	blockquote		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block > list	unordered		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block > list	ordered		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block > list	tasks		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block > list	loose		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	html		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	paragraph		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > block	text		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	escape		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	html		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	link		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	image		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	strong		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	em		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	codespan		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	br		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	del		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+Parser.test.js	Parser > inline	text		Unidade	Chama só Parser (tokens montados à mão -> HTML)
+bin.test.js	bin/marked > output	writes all output before exiting when stdout is piped		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > output	does not follow an existing dangling symlink with --no-clobber	skip	Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > output	preserves an existing file with --no-clobber		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > output	creates a new output file with default options		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > output	creates a new output file with --no-clobber		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > output	overwrites an existing output file by default		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > string	-s		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > string	--string		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > string	--string accepts empty input instead of reading stdin		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > config	uses GFM by default		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > config	uses options from the config file in a separate process		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > config	uses a tokenizer from the config file		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > config	lets command-line options override config options		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > config	-c		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > config	--config		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > config	config path with hash		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > config	config with top-level await		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > config	config with a synchronous function		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > config	waits for an async config function		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > config	reports a rejected config function		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > config	config not found		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > tokens	uses GFM by default		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > tokens	uses options from the config file		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > tokens	uses a tokenizer from the config file		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > tokens	lets command-line options override config options		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	bin/marked > input	input file positional		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > input	input file not found		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > input	input file not found --input		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	bin/marked > input	reads from stdin when no files are provided		Integração	main() em processo, com process/stdin/stdout simulados (mock)
+bin.test.js	exec	stdin		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	exec	string		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	exec	input		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	exec	input file positional		Sistema	Executa o CLI como processo real (execFile/exec)
+bin.test.js	exec	input last file positional		Sistema	Executa o CLI como processo real (execFile/exec)
+instance.test.js	Marked	should allow multiple instances		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+instance.test.js	Marked	should preserve a numeric renderer result through a custom parser		Integração	Corpo não localizado: padrão do arquivo
+instance.test.js	Marked	should preserve a numeric renderer result through a custom parser after falling back		Integração	Corpo não localizado: padrão do arquivo
+instance.test.js	Marked	should still suppress null renderer output		Integração	Corpo não localizado: padrão do arquivo
+instance.test.js	Marked	should still suppress undefined renderer output		Integração	Corpo não localizado: padrão do arquivo
+instance.test.js	Marked	should work with use		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+instance.test.js	Marked	should work with setOptions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+instance.test.js	Marked	should pass defaults to lexer and parser		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+instance.test.js	Marked > use class objects	allow new Renderer()		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+instance.test.js	Marked > use class objects	allow new Tokenizer()		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+instance.test.js	Marked > use class objects	allow new Hooks()		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > Test paragraph token type	should use the "paragraph" type on top level		Unidade	Não passa pelo pipeline; testa uma função/valor isolado
+marked.test.js	marked unit > rejected table paragraph continuation	keeps one inline queue entry so emphasis can cross the rejected table header		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > rejected table paragraph continuation	does not merge paragraphs separated by a blank line		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > rejected table paragraph continuation	preserves custom paragraph tokenizers that emit separate paragraphs		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > changeDefaults	should change global defaults		Unidade	Não passa pelo pipeline; testa uma função/valor isolado
+marked.test.js	marked unit > inlineLexer	should send html to renderer.html		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > parseInline	should parse inline tokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > parseInline	should not parse block tokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > link in link text	should still escape text before a raw block opener in a rejected link		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > nested inline tokenizers	should parse a generated link without a closing parenthesis in the input		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > nested inline tokenizers	should parse a generated link when the input contains a closing parenthesis		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > nested inline tokenizers	should parse a generated link inside emphasis		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > nested inline tokenizers	should parse multiple generated links		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > nested inline tokenizers	should parse the outer link after a child without a closing parenthesis		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > nested inline tokenizers	should parse a generated link in a block		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > nested inline tokenizers	should parse generated links from an overridden tokenizer		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use custom block tokenizer + renderer extensions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should interrupt paragraphs if using "start" property		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should not return list if no items		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use custom inline tokenizer + renderer extensions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should ignore em termination characters when emStrongMask hook is in place		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should combine multiple emStrongMask hooks		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should pass the masked source to a custom emStrong tokenizer without em delimiters		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should handle interacting block and inline extensions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should allow other options mixed into the extension		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should handle renderers that return false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should keep zero from both block and inline extension renderers		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should fall back when tokenizers return false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should override original tokenizer/renderer with same name, but fall back if returns false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should fall back to the default checkbox renderer if the extension returns false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should fall back to the default checkbox renderer in a loose list if the extension returns false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk block extension constructor		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk block extension toString		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk block extension __proto__		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk block extension custom		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should not fall back to an inherited block renderer for constructor		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should not fall back to an inherited block renderer for toString		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should not fall back to an inherited block renderer for __proto__		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk inline extension constructor		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk inline extension toString		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk inline extension __proto__		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should render and walk inline extension custom		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should not fall back to an inherited inline renderer for constructor		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should not fall back to an inherited inline renderer for toString		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should not fall back to an inherited inline renderer for __proto__		Integração	Corpo não localizado: padrão do arquivo
+marked.test.js	marked unit > use extension > extension names matching Object.prototype properties	should fall back to a registered __proto__ renderer		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should walk only specified child tokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should walk child token arrays		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension > multiple extensions	should merge extensions when calling marked.use multiple times		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension > multiple extensions	should merge extensions when calling marked.use with multiple extensions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension > multiple extensions	should fall back to any extensions with the same name if the first returns false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension > multiple extensions	should merge extensions correctly		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should be async if any extension in use args is async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should be async if any extension in use is async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should reset async with setOptions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should return Promise if async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should return string if not async		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should throw an error if async is set by extension		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should ignore em termination characters when emStrongMask hook is in place in an async context		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should allow deleting/editing tokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use renderer		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use tokenizer		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use walkTokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use options from extension		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should call all walkTokens in reverse order		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use last extension function and not override others		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should use previous extension when returning false		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > use extension	should get options with this.options		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should walk over every token		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should return callback values in walk order		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should return callback values from extension childTokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should return values from every walkTokens extension		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should wait for async `walkTokens` on nested tokens		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should flatten arrays returned by composed walkTokens extensions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should await promise arrays returned by walkTokens extensions		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should copy returned arrays by index like concat		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should assign marked to `this`		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should wait for async `walkTokens` function		Integração	Atravessa Lexer+Parser+Renderer pela API pública
+marked.test.js	marked unit > walkTokens	should return promise if async and no walkTokens function		Integração	Atravessa Lexer+Parser+Renderer pela API pública
