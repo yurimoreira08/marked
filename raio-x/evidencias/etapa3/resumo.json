@@ -1,0 +1,493 @@
+{
+  "commit": "98051227",
+  "versaoMarked": "18.2.1",
+  "node": "v22.18.0",
+  "comandoTestes": "NODE_V8_COVERAGE=<pasta temporária> NODE_OPTIONS=--enable-source-maps node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=raio-x/evidencias/etapa3/execucao-testes.log --test-reporter=lcov --test-reporter-destination=raio-x/evidencias/etapa3/node-coverage.lcov test/run-spec-tests.js test/unit/Hooks.test.js test/unit/Lexer.test.js test/unit/Parser.test.js test/unit/bin.test.js test/unit/instance.test.js test/unit/marked.test.js",
+  "testes": {
+    "tests": 2285,
+    "suites": 43,
+    "pass": 2284,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 1,
+    "todo": 0
+  },
+  "falhasSoPorTempoComCobertura": [],
+  "processosComBundle": 23,
+  "arquivosSoDeTipos": [
+    "src/MarkedOptions.ts",
+    "src/Tokens.ts"
+  ],
+  "mapeamento": {
+    "exatoConferido": 1113,
+    "exatoAjustado": 1856,
+    "deslocamentoConferido": 57,
+    "naoConferido": 0
+  },
+  "posicoesNaoConferidas": [],
+  "semMapeamento": {
+    "comandos": [],
+    "resultados": []
+  },
+  "total": {
+    "arquivo": "TOTAL src/",
+    "comandos": 1577,
+    "comandosCobertos": 1509,
+    "decisoes": 620,
+    "resultados": 1262,
+    "resultadosCobertos": 1157,
+    "c0": 95.68801521876982,
+    "c1": 91.67987321711568,
+    "metodos": 123,
+    "metodosExecutados": 119
+  },
+  "porArquivo": [
+    {
+      "arquivo": "src/Hooks.ts",
+      "comandos": 9,
+      "comandosCobertos": 9,
+      "decisoes": 3,
+      "resultados": 6,
+      "resultadosCobertos": 5,
+      "c0": 100,
+      "c1": 83.33333333333333,
+      "metodos": 7,
+      "metodosExecutados": 7
+    },
+    {
+      "arquivo": "src/Instance.ts",
+      "comandos": 200,
+      "comandosCobertos": 186,
+      "decisoes": 85,
+      "resultados": 171,
+      "resultadosCobertos": 152,
+      "c0": 93,
+      "c1": 88.88888888888889,
+      "metodos": 10,
+      "metodosExecutados": 10
+    },
+    {
+      "arquivo": "src/Lexer.ts",
+      "comandos": 352,
+      "comandosCobertos": 335,
+      "decisoes": 120,
+      "resultados": 240,
+      "resultadosCobertos": 219,
+      "c0": 95.17045454545455,
+      "c1": 91.25,
+      "metodos": 14,
+      "metodosExecutados": 12
+    },
+    {
+      "arquivo": "src/Parser.ts",
+      "comandos": 92,
+      "comandosCobertos": 82,
+      "decisoes": 18,
+      "resultados": 57,
+      "resultadosCobertos": 49,
+      "c0": 89.1304347826087,
+      "c1": 85.96491228070175,
+      "metodos": 3,
+      "metodosExecutados": 3
+    },
+    {
+      "arquivo": "src/Renderer.ts",
+      "comandos": 72,
+      "comandosCobertos": 70,
+      "decisoes": 27,
+      "resultados": 54,
+      "resultadosCobertos": 49,
+      "c0": 97.22222222222223,
+      "c1": 90.74074074074075,
+      "metodos": 23,
+      "metodosExecutados": 23
+    },
+    {
+      "arquivo": "src/TextRenderer.ts",
+      "comandos": 10,
+      "comandosCobertos": 8,
+      "decisoes": 5,
+      "resultados": 10,
+      "resultadosCobertos": 5,
+      "c0": 80,
+      "c1": 50,
+      "metodos": 10,
+      "metodosExecutados": 8
+    },
+    {
+      "arquivo": "src/Tokenizer.ts",
+      "comandos": 583,
+      "comandosCobertos": 567,
+      "decisoes": 294,
+      "resultados": 588,
+      "resultadosCobertos": 557,
+      "c0": 97.25557461406518,
+      "c1": 94.72789115646259,
+      "metodos": 30,
+      "metodosExecutados": 30
+    },
+    {
+      "arquivo": "src/defaults.ts",
+      "comandos": 3,
+      "comandosCobertos": 3,
+      "decisoes": 0,
+      "resultados": 0,
+      "resultadosCobertos": 0,
+      "c0": 100,
+      "c1": null,
+      "metodos": 2,
+      "metodosExecutados": 2
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "comandos": 124,
+      "comandosCobertos": 118,
+      "decisoes": 62,
+      "resultados": 124,
+      "resultadosCobertos": 112,
+      "c0": 95.16129032258064,
+      "c1": 90.3225806451613,
+      "metodos": 15,
+      "metodosExecutados": 15
+    },
+    {
+      "arquivo": "src/marked.ts",
+      "comandos": 33,
+      "comandosCobertos": 33,
+      "decisoes": 0,
+      "resultados": 0,
+      "resultadosCobertos": 0,
+      "c0": 100,
+      "c1": null,
+      "metodos": 2,
+      "metodosExecutados": 2
+    },
+    {
+      "arquivo": "src/rules.ts",
+      "comandos": 99,
+      "comandosCobertos": 98,
+      "decisoes": 6,
+      "resultados": 12,
+      "resultadosCobertos": 9,
+      "c0": 98.98989898989899,
+      "c1": 75,
+      "metodos": 7,
+      "metodosExecutados": 7
+    }
+  ],
+  "c1PorTipoDeDecisao": {
+    "||": {
+      "resultados": 152,
+      "cobertos": 147
+    },
+    "?:": {
+      "resultados": 148,
+      "cobertos": 134
+    },
+    "if": {
+      "resultados": 628,
+      "cobertos": 572
+    },
+    "for": {
+      "resultados": 34,
+      "cobertos": 34
+    },
+    "for-of": {
+      "resultados": 24,
+      "cobertos": 24
+    },
+    "switch": {
+      "resultados": 28,
+      "cobertos": 26
+    },
+    "&&": {
+      "resultados": 184,
+      "cobertos": 164
+    },
+    "for-in": {
+      "resultados": 6,
+      "cobertos": 6
+    },
+    "??": {
+      "resultados": 16,
+      "cobertos": 11
+    },
+    "try/catch": {
+      "resultados": 6,
+      "cobertos": 3
+    },
+    "while": {
+      "resultados": 34,
+      "cobertos": 34
+    },
+    "do-while": {
+      "resultados": 2,
+      "cobertos": 2
+    }
+  },
+  "rankingMenorCobertura": [
+    {
+      "arquivo": "src/Instance.ts",
+      "metodo": "Marked.onError",
+      "linha": 384,
+      "chamadas": 1809,
+      "comandos": 10,
+      "comandosCobertos": 5,
+      "decisoes": 3,
+      "resultados": 6,
+      "resultadosCobertos": 2,
+      "c0": 50,
+      "c1": 33.333333333333336
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "metodo": "cachedLastPossibleEmStrongCloserIndex",
+      "linha": 292,
+      "chamadas": 10003,
+      "comandos": 4,
+      "comandosCobertos": 3,
+      "decisoes": 2,
+      "resultados": 4,
+      "resultadosCobertos": 2,
+      "c0": 75,
+      "c1": 50
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "metodo": "cachedLastPossibleDelCloserIndex",
+      "linha": 305,
+      "chamadas": 4165,
+      "comandos": 4,
+      "comandosCobertos": 3,
+      "decisoes": 2,
+      "resultados": 4,
+      "resultadosCobertos": 2,
+      "c0": 75,
+      "c1": 50
+    },
+    {
+      "arquivo": "src/Tokenizer.ts",
+      "metodo": "_Tokenizer.paragraph",
+      "linha": 812,
+      "chamadas": 2217,
+      "comandos": 4,
+      "comandosCobertos": 4,
+      "decisoes": 2,
+      "resultados": 4,
+      "resultadosCobertos": 2,
+      "c0": 100,
+      "c1": 50
+    },
+    {
+      "arquivo": "src/Renderer.ts",
+      "metodo": "_Renderer.image",
+      "linha": 180,
+      "chamadas": 74,
+      "comandos": 11,
+      "comandosCobertos": 10,
+      "decisoes": 3,
+      "resultados": 6,
+      "resultadosCobertos": 4,
+      "c0": 90.9090909090909,
+      "c1": 66.66666666666667
+    },
+    {
+      "arquivo": "src/Tokenizer.ts",
+      "metodo": "isLabelEndInsideToken",
+      "linha": 109,
+      "chamadas": 190692,
+      "comandos": 21,
+      "comandosCobertos": 14,
+      "decisoes": 9,
+      "resultados": 18,
+      "resultadosCobertos": 13,
+      "c0": 66.66666666666667,
+      "c1": 72.22222222222223
+    },
+    {
+      "arquivo": "src/Lexer.ts",
+      "metodo": "_Lexer.linkInText",
+      "linha": 337,
+      "chamadas": 60,
+      "comandos": 15,
+      "comandosCobertos": 13,
+      "decisoes": 9,
+      "resultados": 18,
+      "resultadosCobertos": 13,
+      "c0": 86.66666666666667,
+      "c1": 72.22222222222223
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "metodo": "rtrim",
+      "linha": 111,
+      "chamadas": 27378,
+      "comandos": 12,
+      "comandosCobertos": 10,
+      "decisoes": 6,
+      "resultados": 12,
+      "resultadosCobertos": 9,
+      "c0": 83.33333333333333,
+      "c1": 75
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "metodo": "endEmStrongDelCloserScan",
+      "linha": 276,
+      "chamadas": 1096,
+      "comandos": 6,
+      "comandosCobertos": 5,
+      "decisoes": 2,
+      "resultados": 4,
+      "resultadosCobertos": 3,
+      "c0": 83.33333333333333,
+      "c1": 75
+    },
+    {
+      "arquivo": "src/Tokenizer.ts",
+      "metodo": "_Tokenizer.inlineText",
+      "linha": 1252,
+      "chamadas": 732262,
+      "comandos": 4,
+      "comandosCobertos": 4,
+      "decisoes": 2,
+      "resultados": 4,
+      "resultadosCobertos": 3,
+      "c0": 100,
+      "c1": 75
+    },
+    {
+      "arquivo": "src/Renderer.ts",
+      "metodo": "_Renderer.code",
+      "linha": 25,
+      "chamadas": 392,
+      "comandos": 5,
+      "comandosCobertos": 5,
+      "decisoes": 5,
+      "resultados": 10,
+      "resultadosCobertos": 8,
+      "c0": 100,
+      "c1": 80
+    },
+    {
+      "arquivo": "src/Renderer.ts",
+      "metodo": "_Renderer.link",
+      "linha": 161,
+      "chamadas": 126577,
+      "comandos": 10,
+      "comandosCobertos": 9,
+      "decisoes": 3,
+      "resultados": 6,
+      "resultadosCobertos": 5,
+      "c0": 90,
+      "c1": 83.33333333333333
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "metodo": "trimTrailingBlankLines",
+      "linha": 135,
+      "chamadas": 387,
+      "comandos": 7,
+      "comandosCobertos": 7,
+      "decisoes": 3,
+      "resultados": 6,
+      "resultadosCobertos": 5,
+      "c0": 100,
+      "c1": 83.33333333333333
+    },
+    {
+      "arquivo": "src/Parser.ts",
+      "metodo": "_Parser.parseInline",
+      "linha": 35,
+      "chamadas": 23,
+      "comandos": 41,
+      "comandosCobertos": 36,
+      "decisoes": 8,
+      "resultados": 26,
+      "resultadosCobertos": 22,
+      "c0": 87.8048780487805,
+      "c1": 84.61538461538461
+    },
+    {
+      "arquivo": "src/Parser.ts",
+      "metodo": "_Parser.parse",
+      "linha": 27,
+      "chamadas": 1772,
+      "comandos": 44,
+      "comandosCobertos": 39,
+      "decisoes": 8,
+      "resultados": 27,
+      "resultadosCobertos": 23,
+      "c0": 88.63636363636364,
+      "c1": 85.18518518518519
+    }
+  ],
+  "relatorioDoNode": [
+    {
+      "arquivo": "src/defaults.ts",
+      "linhas": 76,
+      "ramos": 100,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/helpers.ts",
+      "linhas": 81.40243902439025,
+      "ramos": 93.13725490196079,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/Hooks.ts",
+      "linhas": 91.30434782608695,
+      "ramos": 100,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/Instance.ts",
+      "linhas": 89.85148514851485,
+      "ramos": 93.5251798561151,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/Lexer.ts",
+      "linhas": 94.2008486562942,
+      "ramos": 97.11538461538461,
+      "funcoes": 90
+    },
+    {
+      "arquivo": "src/marked.ts",
+      "linhas": 39.75903614457831,
+      "ramos": 100,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/Parser.ts",
+      "linhas": 88.3495145631068,
+      "ramos": 95.83333333333333,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/Renderer.ts",
+      "linhas": 92.11822660098522,
+      "ramos": 93.44262295081967,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/rules.ts",
+      "linhas": 16.537867078825347,
+      "ramos": 87.5,
+      "funcoes": 100
+    },
+    {
+      "arquivo": "src/TextRenderer.ts",
+      "linhas": 80,
+      "ramos": 64.28571428571429,
+      "funcoes": 80
+    },
+    {
+      "arquivo": "src/Tokenizer.ts",
+      "linhas": 96.76145339652449,
+      "ramos": 98.92703862660944,
+      "funcoes": 100
+    }
+  ]
+}

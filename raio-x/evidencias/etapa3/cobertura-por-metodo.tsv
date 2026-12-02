@@ -1,0 +1,125 @@
+arquivo	metodo	linha	chamadas	comandos	comandos_cobertos	C0_%	decisoes	resultados	resultados_cobertos	C1_%
+src/defaults.ts	(nível do módulo)	1		1	1	100.00	0	0	0	
+src/defaults.ts	_getDefaults	6	1910	1	1	100.00	0	0	0	
+src/defaults.ts	changeDefaults	23	99	1	1	100.00	0	0	0	
+src/helpers.ts	(nível do módulo)	1		3	3	100.00	0	0	0	
+src/helpers.ts	escapeHtmlEntities	15	702580	6	6	100.00	3	6	6	100.00
+src/helpers.ts	decodeNumericCharacterReferences	34	732251	9	9	100.00	9	18	17	94.44
+src/helpers.ts	cleanUrl	52	126651	4	3	75.00	1	2	1	50.00
+src/helpers.ts	splitCells	61	219	21	21	100.00	10	20	20	100.00
+src/helpers.ts	rtrim	111	27378	12	10	83.33	6	12	9	75.00
+src/helpers.ts	trimTrailingBlankLines	135	387	7	7	100.00	3	6	5	83.33
+src/helpers.ts	normalizeLabel	156	216774	1	1	100.00	0	0	0	
+src/helpers.ts	findClosingBracket	164	26574	15	15	100.00	8	16	16	100.00
+src/helpers.ts	scanLastPossibleEmStrongDelClosers	226	1096	17	17	100.00	13	26	25	96.15
+src/helpers.ts	beginEmStrongDelCloserScan	262	1096	5	5	100.00	1	2	2	100.00
+src/helpers.ts	endEmStrongDelCloserScan	276	1096	6	5	83.33	2	4	3	75.00
+src/helpers.ts	cachedLastPossibleEmStrongCloserIndex	292	10003	4	3	75.00	2	4	2	50.00
+src/helpers.ts	cachedLastPossibleDelCloserIndex	305	4165	4	3	75.00	2	4	2	50.00
+src/helpers.ts	expandTabs	313	11210	10	10	100.00	2	4	4	100.00
+src/Hooks.ts	(nível do módulo)	1		2	2	100.00	0	0	0	
+src/Hooks.ts	_Hooks.constructor	11	41	1	1	100.00	1	2	1	50.00
+src/Hooks.ts	_Hooks.preprocess	31	47	1	1	100.00	0	0	0	
+src/Hooks.ts	_Hooks.postprocess	38	47	1	1	100.00	0	0	0	
+src/Hooks.ts	_Hooks.processAllTokens	45	47	1	1	100.00	0	0	0	
+src/Hooks.ts	_Hooks.emStrongMask	52	52	1	1	100.00	0	0	0	
+src/Hooks.ts	_Hooks.provideLexer	59	37	1	1	100.00	1	2	2	100.00
+src/Hooks.ts	_Hooks.provideParser	66	32	1	1	100.00	1	2	2	100.00
+src/Instance.ts	(nível do módulo)	1		10	10	100.00	0	0	0	
+src/Instance.ts	pushValues	20	609	4	4	100.00	2	4	4	100.00
+src/Instance.ts	Marked.constructor	57	1803	1	1	100.00	0	0	0	
+src/Instance.ts	Marked.walkTokens	64	143	22	22	100.00	7	15	15	100.00
+src/Instance.ts	Marked.use	111	1934	109	103	94.50	47	94	85	90.43
+src/Instance.ts	Marked.setOptions	297	86	2	2	100.00	0	0	0	
+src/Instance.ts	Marked.lexer	302	4	1	1	100.00	1	2	1	50.00
+src/Instance.ts	Marked.parser	306	2	1	1	100.00	1	2	1	50.00
+src/Instance.ts	Marked.parseMarkdown	310	3606	2	2	100.00	0	0	0	
+src/Instance.ts	parse	318	1809	38	35	92.11	24	48	44	91.67
+src/Instance.ts	Marked.onError	384	1809	10	5	50.00	3	6	2	33.33
+src/Lexer.ts	_Lexer.constructor	34	1888	19	19	100.00	5	10	10	100.00
+src/Lexer.ts	_Lexer.get rules	75	0	1	0	0.00	0	0	0	
+src/Lexer.ts	_Lexer.lex	85	1787	10	10	100.00	1	2	2	100.00
+src/Lexer.ts	_Lexer.lexInline	93	25	2	2	100.00	0	0	0	
+src/Lexer.ts	_Lexer.blockTokens	124	12924	120	115	95.83	43	86	80	93.02
+src/Lexer.ts	_Lexer.inline	328	13747	2	2	100.00	0	0	0	
+src/Lexer.ts	_Lexer.linkInText	337	60	15	13	86.67	9	18	13	72.22
+src/Lexer.ts	_Lexer.inlineTokens	370	141104	6	6	100.00	0	0	0	
+src/Lexer.ts	_Lexer.#inlineTokensInner	387	141104	8	8	100.00	7	14	14	100.00
+src/Lexer.ts	_Lexer.#tokenizeInlines	415	141104	124	119	95.97	40	80	74	92.50
+src/Lexer.ts	_Lexer.#maskBlocks	616	1135	19	19	100.00	5	10	9	90.00
+src/Lexer.ts	_Lexer.#maskSrc	645	1135	14	14	100.00	5	10	9	90.00
+src/Lexer.ts	maskReflink	652	114	8	8	100.00	4	8	8	100.00
+src/Lexer.ts	_Lexer.infiniteLoopError	699	0	4	0	0.00	1	2	0	0.00
+src/marked.ts	(nível do módulo)	1		28	28	100.00	0	0	0	
+src/marked.ts	marked	44	31	1	1	100.00	0	0	0	
+src/marked.ts	useExtension	101	15	4	4	100.00	0	0	0	
+src/Parser.ts	_Parser.constructor	14	1818	7	7	100.00	2	4	4	100.00
+src/Parser.ts	_Parser.parse	27	1772	44	39	88.64	8	27	23	85.19
+src/Parser.ts	_Parser.parseInline	35	23	41	36	87.80	8	26	22	84.62
+src/Renderer.ts	_Renderer.constructor	17	1799	1	1	100.00	1	2	2	100.00
+src/Renderer.ts	_Renderer.space	21	1608	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.code	25	392	5	5	100.00	5	10	8	80.00
+src/Renderer.ts	_Renderer.blockquote	44	206	2	2	100.00	0	0	0	
+src/Renderer.ts	_Renderer.html	49	10378	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.def	53	26235	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.heading	57	283	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.hr	61	129	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.list	65	468	9	9	100.00	4	8	8	100.00
+src/Renderer.ts	_Renderer.listitem	80	10774	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.checkbox	84	46	1	1	100.00	1	2	2	100.00
+src/Renderer.ts	_Renderer.paragraph	90	2357	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.table	94	75	15	15	100.00	4	8	8	100.00
+src/Renderer.ts	_Renderer.tablerow	125	199	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.tablecell	129	367	4	4	100.00	2	4	4	100.00
+src/Renderer.ts	_Renderer.strong	141	304	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.em	145	387	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.codespan	149	60296	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.br	153	43	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.del	157	54	1	1	100.00	0	0	0	
+src/Renderer.ts	_Renderer.link	161	126577	10	9	90.00	3	6	5	83.33
+src/Renderer.ts	_Renderer.image	180	74	11	10	90.91	3	6	4	66.67
+src/Renderer.ts	_Renderer.text	198	525440	1	1	100.00	4	8	8	100.00
+src/rules.ts	(nível do módulo)	1		83	82	98.80	3	6	3	50.00
+src/rules.ts	cachedIndentRegex	3	161	8	8	100.00	1	2	2	100.00
+src/rules.ts	edit	16	1035	3	3	100.00	1	2	2	100.00
+src/rules.ts	replace	19	2898	4	4	100.00	1	2	2	100.00
+src/rules.ts	getRegex	25	1035	1	1	100.00	0	0	0	
+src/TextRenderer.ts	_TextRenderer.strong	11	7	1	1	100.00	1	2	1	50.00
+src/TextRenderer.ts	_TextRenderer.em	15	12	1	1	100.00	1	2	1	50.00
+src/TextRenderer.ts	_TextRenderer.codespan	19	3	1	1	100.00	0	0	0	
+src/TextRenderer.ts	_TextRenderer.del	23	1	1	1	100.00	1	2	1	50.00
+src/TextRenderer.ts	_TextRenderer.html	27	0	1	0	0.00	0	0	0	
+src/TextRenderer.ts	_TextRenderer.text	31	96	1	1	100.00	0	0	0	
+src/TextRenderer.ts	_TextRenderer.link	35	6	1	1	100.00	1	2	1	50.00
+src/TextRenderer.ts	_TextRenderer.image	39	4	1	1	100.00	1	2	1	50.00
+src/TextRenderer.ts	_TextRenderer.br	43	3	1	1	100.00	0	0	0	
+src/TextRenderer.ts	_TextRenderer.checkbox	47	0	1	0	0.00	0	0	0	
+src/Tokenizer.ts	unescapeLinkLabel	23	126598	14	14	100.00	6	12	12	100.00
+src/Tokenizer.ts	outputLink	44	126598	19	19	100.00	4	8	8	100.00
+src/Tokenizer.ts	indentCodeCompensation	83	133	10	10	100.00	2	4	4	100.00
+src/Tokenizer.ts	isLabelEndInsideToken	109	190692	21	14	66.67	9	18	13	72.22
+src/Tokenizer.ts	_Tokenizer.constructor	154	1817	1	1	100.00	1	2	2	100.00
+src/Tokenizer.ts	_Tokenizer.space	158	70828	3	3	100.00	2	4	4	100.00
+src/Tokenizer.ts	_Tokenizer.code	168	41143	5	5	100.00	2	4	4	100.00
+src/Tokenizer.ts	_Tokenizer.fences	184	40863	7	7	100.00	6	12	12	100.00
+src/Tokenizer.ts	_Tokenizer.heading	204	40722	10	10	100.00	5	10	10	100.00
+src/Tokenizer.ts	_Tokenizer.hr	230	40518	3	3	100.00	1	2	2	100.00
+src/Tokenizer.ts	_Tokenizer.blockquote	240	40410	65	64	98.46	25	50	49	98.00
+src/Tokenizer.ts	_Tokenizer.list	374	40184	156	155	99.36	74	148	138	93.24
+src/Tokenizer.ts	_Tokenizer.html	693	39685	7	7	100.00	5	10	10	100.00
+src/Tokenizer.ts	_Tokenizer.def	714	39447	8	8	100.00	5	10	9	90.00
+src/Tokenizer.ts	_Tokenizer.table	735	13204	25	25	100.00	10	20	20	100.00
+src/Tokenizer.ts	_Tokenizer.lheading	798	13123	4	4	100.00	2	4	4	100.00
+src/Tokenizer.ts	_Tokenizer.paragraph	812	2217	4	4	100.00	2	4	2	50.00
+src/Tokenizer.ts	_Tokenizer.text	827	10812	3	3	100.00	1	2	1	50.00
+src/Tokenizer.ts	_Tokenizer.escape	839	1153034	5	5	100.00	2	4	4	100.00
+src/Tokenizer.ts	_Tokenizer.tag	851	1006710	13	13	100.00	10	20	20	100.00
+src/Tokenizer.ts	_Tokenizer.link	877	996564	43	41	95.35	23	46	44	95.65
+src/Tokenizer.ts	_Tokenizer.reflink	960	996238	13	13	100.00	9	18	18	100.00
+src/Tokenizer.ts	_Tokenizer.emStrong	984	793510	61	59	96.72	50	100	96	96.00
+src/Tokenizer.ts	_Tokenizer.codespan	1096	792784	10	10	100.00	5	10	10	100.00
+src/Tokenizer.ts	_Tokenizer.br	1114	732476	6	6	100.00	4	8	8	100.00
+src/Tokenizer.ts	_Tokenizer.del	1126	732428	37	34	91.89	19	38	35	92.11
+src/Tokenizer.ts	_Tokenizer.autolink	1184	732371	11	11	100.00	3	6	6	100.00
+src/Tokenizer.ts	_Tokenizer.url	1214	605648	15	15	100.00	5	10	9	90.00
+src/Tokenizer.ts	_Tokenizer.inlineText	1252	732262	4	4	100.00	2	4	3	75.00
