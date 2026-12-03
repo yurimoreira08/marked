@@ -177,7 +177,7 @@ resultado, porque mede outra coisa e erra em pontos verificáveis:
    5 em outra, e o "Linhas" de `helpers.ts` oscilou entre 80,49% e 80,79%. As tabelas deste relatório
    saíram idênticas nas três execuções.
 
-## 5. Métodos com menor cobertura (entrega para o Zé Neto, Etapa 7)
+## 5. Métodos com menor cobertura (entrega para o Yuri Mauriz, Etapa 7)
 
 Critério: métodos/funções com **pelo menos 4 resultados de decisão** (2 ou mais decisões), para descartar
 métodos triviais, ordenados do menor C1 para o maior. Em caso de empate, vem primeiro o que tem mais
@@ -223,7 +223,7 @@ O que falta em cada um dos candidatos mais fortes. As linhas exatas estão em `n
 
 Sugestão para a Etapa 7 e o Bônus (Stryker): `Marked.onError` ou o par `_Parser.parse`/`parseInline`. Os dois
 têm ramos inteiros sem teste, podem ser testados em processo sem I/O e ficam em arquivos pequenos (bom para
-o tempo de execução do Stryker). A escolha final é do Zé Neto, que precisa avisar o Yuri Moreira.
+o tempo de execução do Stryker). A escolha final é do Yuri Mauriz, que precisa avisar o Yuri Moreira.
 
 Para medir o "depois" da Etapa 7, basta rodar o mesmo comando (`node raio-x/scripts/etapa3-cobertura.mjs`)
 com os novos testes no lugar. As tabelas são regeneradas na mesma estrutura.
