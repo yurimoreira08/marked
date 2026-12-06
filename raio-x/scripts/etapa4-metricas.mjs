@@ -664,7 +664,9 @@ writeFileSync(join(OUT, 'tabelas.md'), md.join('\n') + '\n');
 
 const ccValues = functions.map((f) => f.ccLivro).sort((a, b) => a - b);
 const median = (v) => (v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2);
-const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim();
+// O que identifica a versão medida é o código de src/ ser igual ao do commit 73d5116d (v18.2.1).
+// O commit atual (HEAD) não é gravado: ele muda a cada commit do grupo e tornaria a saída diferente
+// a cada execução, sem que nada medido tivesse mudado.
 let srcIgualA73d5116d;
 try {
   execFileSync('git', ['diff', '--quiet', '73d5116d', '--', 'src', 'tsconfig.json'], { cwd: ROOT });
@@ -673,7 +675,7 @@ try {
   srcIgualA73d5116d = false;
 }
 const summary = {
-  commit: git('rev-parse', '--short', 'HEAD'),
+  versaoMedida: '73d5116d (v18.2.1)',
   srcIgualA73d5116d,
   versaoMarked: JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).version,
   node: process.version,

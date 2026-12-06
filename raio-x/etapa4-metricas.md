@@ -17,7 +17,8 @@ node raio-x/scripts/etapa4-metricas.mjs
 ```
 
 O script não executa os testes nem altera `src/` ou `lib/`: ele só lê o código. Rodado várias vezes, gerou
-os mesmos arquivos byte a byte.
+os mesmos arquivos byte a byte. Ao rodar, o Node mostra o aviso `ExperimentalWarning` sobre
+`stripTypeScriptTypes` (usado na comparação com o ESLint, seção 5). É esperado e não afeta o resultado.
 
 ## 1. Definições usadas
 
