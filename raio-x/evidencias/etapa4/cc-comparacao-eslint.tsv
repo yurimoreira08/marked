@@ -1,0 +1,177 @@
+arquivo	linha	funcao_ou_campo	tipo	cc_calculada_no_criterio_do_eslint	cc_eslint
+Hooks.ts	11	_Hooks.constructor	função	2	2
+Hooks.ts	15	_Hooks.(campo passThroughHooks)	campo	1	1
+Hooks.ts	22	_Hooks.(campo passThroughHooksRespectAsync)	campo	1	1
+Hooks.ts	31	_Hooks.preprocess	função	1	1
+Hooks.ts	38	_Hooks.postprocess	função	1	1
+Hooks.ts	45	_Hooks.processAllTokens	função	1	1
+Hooks.ts	52	_Hooks.emStrongMask	função	1	1
+Hooks.ts	59	_Hooks.provideLexer	função	3	3
+Hooks.ts	66	_Hooks.provideParser	função	3	3
+Instance.ts	20	pushValues	função	3	3
+Instance.ts	31	Marked.(campo defaults)	campo	1	1
+Instance.ts	32	Marked.(campo options)	campo	1	1
+Instance.ts	40	Marked.(campo parse)	campo	1	1
+Instance.ts	48	Marked.(campo parseInline)	campo	1	1
+Instance.ts	50	Marked.(campo Parser)	campo	1	1
+Instance.ts	51	Marked.(campo Renderer)	campo	1	1
+Instance.ts	52	Marked.(campo TextRenderer)	campo	1	1
+Instance.ts	53	Marked.(campo Lexer)	campo	1	1
+Instance.ts	54	Marked.(campo Tokenizer)	campo	1	1
+Instance.ts	55	Marked.(campo Hooks)	campo	1	1
+Instance.ts	57	Marked.constructor	função	1	1
+Instance.ts	64	Marked.walkTokens	função	11	11
+Instance.ts	89	Marked.walkTokens	função	1	1
+Instance.ts	111	Marked.use	função	2	2
+Instance.ts	114	Marked.use	função	21	21
+Instance.ts	123	Marked.use	função	16	16
+Instance.ts	131	extensions.renderers[ext.name]	função	2	2
+Instance.ts	190	renderer[rendererProp]	função	4	4
+Instance.ts	215	tokenizer[tokenizerProp]	função	2	2
+Instance.ts	242	hooks[hooksProp]	função	3	3
+Instance.ts	244	hooks[hooksProp]	função	1	1
+Instance.ts	255	hooks[hooksProp]	função	3	3
+Instance.ts	257	hooks[hooksProp]	função	2	2
+Instance.ts	281	opts.walkTokens	função	2	2
+Instance.ts	297	Marked.setOptions	função	1	1
+Instance.ts	302	Marked.lexer	função	2	2
+Instance.ts	306	Marked.parser	função	2	2
+Instance.ts	310	Marked.parseMarkdown	função	1	1
+Instance.ts	318	Marked.parseMarkdown › parse	função	17	17
+Instance.ts	344	Marked.parseMarkdown › parse	função	9	9
+Instance.ts	384	Marked.onError	função	1	1
+Instance.ts	385	Marked.onError	função	4	4
+Lexer.ts	34	_Lexer.constructor	função	6	6
+Lexer.ts	75	_Lexer.get rules (estático)	função	1	1
+Lexer.ts	85	_Lexer.lex (estático)	função	1	1
+Lexer.ts	93	_Lexer.lexInline (estático)	função	1	1
+Lexer.ts	101	_Lexer.lex	função	2	2
+Lexer.ts	124	_Lexer.blockTokens	função	52	52
+Lexer.ts	148	_Lexer.blockTokens	função	2	2
+Lexer.ts	272	_Lexer.blockTokens	função	3	3
+Lexer.ts	328	_Lexer.inline	função	2	2
+Lexer.ts	337	_Lexer.linkInText	função	10	10
+Lexer.ts	370	_Lexer.inlineTokens	função	2	2
+Lexer.ts	387	_Lexer.#inlineTokensInner	função	9	9
+Lexer.ts	415	_Lexer.#tokenizeInlines	função	45	45
+Lexer.ts	435	_Lexer.#tokenizeInlines	função	2	2
+Lexer.ts	574	_Lexer.#tokenizeInlines	função	3	3
+Lexer.ts	616	_Lexer.#maskBlocks	função	6	6
+Lexer.ts	645	_Lexer.#maskSrc	função	6	6
+Lexer.ts	652	_Lexer.#maskSrc › maskReflink	função	5	5
+Lexer.ts	680	_Lexer.#maskSrc	função	3	3
+Lexer.ts	699	_Lexer.infiniteLoopError	função	2	2
+Parser.ts	14	_Parser.constructor	função	3	3
+Parser.ts	27	_Parser.parse (estático)	função	1	1
+Parser.ts	35	_Parser.parseInline (estático)	função	1	1
+Parser.ts	43	_Parser.parse	função	22	22
+Parser.ts	130	_Parser.parseInline	função	22	22
+Renderer.ts	17	_Renderer.constructor	função	2	2
+Renderer.ts	21	_Renderer.space	função	1	1
+Renderer.ts	25	_Renderer.code	função	7	7
+Renderer.ts	44	_Renderer.blockquote	função	1	1
+Renderer.ts	49	_Renderer.html	função	1	1
+Renderer.ts	53	_Renderer.def	função	1	1
+Renderer.ts	57	_Renderer.heading	função	1	1
+Renderer.ts	61	_Renderer.hr	função	1	1
+Renderer.ts	65	_Renderer.list	função	5	5
+Renderer.ts	80	_Renderer.listitem	função	1	1
+Renderer.ts	84	_Renderer.checkbox	função	2	2
+Renderer.ts	90	_Renderer.paragraph	função	1	1
+Renderer.ts	94	_Renderer.table	função	5	5
+Renderer.ts	125	_Renderer.tablerow	função	1	1
+Renderer.ts	129	_Renderer.tablecell	função	3	3
+Renderer.ts	141	_Renderer.strong	função	1	1
+Renderer.ts	145	_Renderer.em	função	1	1
+Renderer.ts	149	_Renderer.codespan	função	1	1
+Renderer.ts	153	_Renderer.br	função	1	1
+Renderer.ts	157	_Renderer.del	função	1	1
+Renderer.ts	161	_Renderer.link	função	4	4
+Renderer.ts	180	_Renderer.image	função	4	4
+Renderer.ts	198	_Renderer.text	função	5	5
+TextRenderer.ts	11	_TextRenderer.strong	função	2	2
+TextRenderer.ts	15	_TextRenderer.em	função	2	2
+TextRenderer.ts	19	_TextRenderer.codespan	função	1	1
+TextRenderer.ts	23	_TextRenderer.del	função	2	2
+TextRenderer.ts	27	_TextRenderer.html	função	1	1
+TextRenderer.ts	31	_TextRenderer.text	função	1	1
+TextRenderer.ts	35	_TextRenderer.link	função	2	2
+TextRenderer.ts	39	_TextRenderer.image	função	2	2
+TextRenderer.ts	43	_TextRenderer.br	função	1	1
+TextRenderer.ts	47	_TextRenderer.checkbox	função	1	1
+Tokenizer.ts	23	unescapeLinkLabel	função	7	7
+Tokenizer.ts	44	outputLink	função	5	5
+Tokenizer.ts	83	indentCodeCompensation	função	2	2
+Tokenizer.ts	94	indentCodeCompensation	função	2	2
+Tokenizer.ts	109	isLabelEndInsideToken	função	10	10
+Tokenizer.ts	154	_Tokenizer.constructor	função	2	2
+Tokenizer.ts	158	_Tokenizer.space	função	3	3
+Tokenizer.ts	168	_Tokenizer.code	função	3	3
+Tokenizer.ts	184	_Tokenizer.fences	função	7	7
+Tokenizer.ts	204	_Tokenizer.heading	função	6	6
+Tokenizer.ts	230	_Tokenizer.hr	função	2	2
+Tokenizer.ts	240	_Tokenizer.blockquote	função	32	32
+Tokenizer.ts	273	_Tokenizer.blockquote	função	2	2
+Tokenizer.ts	374	_Tokenizer.list	função	78	78
+Tokenizer.ts	387	_Tokenizer.list › taken	função	1	1
+Tokenizer.ts	428	_Tokenizer.list	função	1	1
+Tokenizer.ts	474	_Tokenizer.list	função	1	1
+Tokenizer.ts	622	_Tokenizer.list	função	1	1
+Tokenizer.ts	623	_Tokenizer.list	função	1	1
+Tokenizer.ts	693	_Tokenizer.html	função	7	7
+Tokenizer.ts	714	_Tokenizer.def	função	6	6
+Tokenizer.ts	735	_Tokenizer.table	função	12	12
+Tokenizer.ts	785	_Tokenizer.table	função	1	1
+Tokenizer.ts	798	_Tokenizer.lheading	função	3	3
+Tokenizer.ts	812	_Tokenizer.paragraph	função	3	3
+Tokenizer.ts	827	_Tokenizer.text	função	2	2
+Tokenizer.ts	839	_Tokenizer.escape	função	3	3
+Tokenizer.ts	851	_Tokenizer.tag	função	11	11
+Tokenizer.ts	877	_Tokenizer.link	função	24	24
+Tokenizer.ts	960	_Tokenizer.reflink	função	10	10
+Tokenizer.ts	984	_Tokenizer.emStrong	função	52	52
+Tokenizer.ts	1096	_Tokenizer.codespan	função	6	6
+Tokenizer.ts	1114	_Tokenizer.br	função	5	5
+Tokenizer.ts	1126	_Tokenizer.del	função	21	21
+Tokenizer.ts	1184	_Tokenizer.autolink	função	4	4
+Tokenizer.ts	1214	_Tokenizer.url	função	7	7
+Tokenizer.ts	1252	_Tokenizer.inlineText	função	3	3
+defaults.ts	6	_getDefaults	função	1	1
+defaults.ts	23	changeDefaults	função	1	1
+helpers.ts	13	getEscapeReplacement	função	1	1
+helpers.ts	15	escapeHtmlEntities	função	4	4
+helpers.ts	34	decodeNumericCharacterReferences	função	2	2
+helpers.ts	40	decodeNumericCharacterReferences	função	9	9
+helpers.ts	52	cleanUrl	função	2	2
+helpers.ts	61	splitCells	função	9	9
+helpers.ts	64	splitCells	função	4	4
+helpers.ts	111	rtrim	função	7	7
+helpers.ts	135	trimTrailingBlankLines	função	4	4
+helpers.ts	156	normalizeLabel	função	1	1
+helpers.ts	164	findClosingBracket	função	9	9
+helpers.ts	226	scanLastPossibleEmStrongDelClosers	função	14	14
+helpers.ts	262	beginEmStrongDelCloserScan	função	2	2
+helpers.ts	276	endEmStrongDelCloserScan	função	3	3
+helpers.ts	292	cachedLastPossibleEmStrongCloserIndex	função	4	4
+helpers.ts	305	cachedLastPossibleDelCloserIndex	função	4	4
+helpers.ts	313	expandTabs	função	4	4
+marked.ts	44	marked	função	1	1
+marked.ts	75	marked.setOptions	função	1	1
+marked.ts	101	useExtension	função	1	1
+marked.ts	114	marked.walkTokens	função	1	1
+rules.ts	1	noopTest.exec	função	1	1
+rules.ts	3	cachedIndentRegex	função	1	1
+rules.ts	5	cachedIndentRegex	função	2	2
+rules.ts	16	edit	função	3	3
+rules.ts	19	obj.replace	função	2	2
+rules.ts	25	obj.getRegex	função	1	1
+rules.ts	33	(nível do módulo rules.ts)	função	3	3
+rules.ts	103	other.listItemRegex	função	1	1
+rules.ts	104	(nível do módulo rules.ts)	função	1	1
+rules.ts	105	(nível do módulo rules.ts)	função	1	1
+rules.ts	106	(nível do módulo rules.ts)	função	1	1
+rules.ts	109	(nível do módulo rules.ts)	função	1	1
+rules.ts	110	(nível do módulo rules.ts)	função	1	1
+rules.ts	113	(nível do módulo rules.ts)	função	1	1
+rules.ts	114	(nível do módulo rules.ts)	função	1	1
+rules.ts	195	createParagraph	função	1	1

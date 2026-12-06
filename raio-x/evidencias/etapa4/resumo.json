@@ -1,0 +1,378 @@
+{
+  "commit": "9b1a99a4",
+  "srcIgualA73d5116d": true,
+  "versaoMarked": "18.2.1",
+  "node": "v22.18.0",
+  "typescript": "6.0.3",
+  "eslint": "10.15.0",
+  "comando": "node raio-x/scripts/etapa4-metricas.mjs",
+  "unidades": {
+    "classes": [
+      "_Hooks",
+      "Marked",
+      "_Lexer",
+      "_Parser",
+      "_Renderer",
+      "_TextRenderer",
+      "_Tokenizer"
+    ],
+    "modulos": [
+      "defaults.ts",
+      "helpers.ts",
+      "marked.ts",
+      "rules.ts"
+    ],
+    "soTipos": [
+      "MarkedOptions.ts",
+      "Tokens.ts"
+    ]
+  },
+  "lcom": [
+    {
+      "unidade": "_Hooks",
+      "arquivo": "Hooks.ts",
+      "tipo": "classe",
+      "metodos": 6,
+      "atributos": 4,
+      "pares": 15,
+      "lcom": 14,
+      "excluidos": [
+        "constructor (construtor)"
+      ]
+    },
+    {
+      "unidade": "Marked",
+      "arquivo": "Instance.ts",
+      "tipo": "classe",
+      "metodos": 6,
+      "atributos": 10,
+      "pares": 15,
+      "lcom": 5,
+      "excluidos": [
+        "constructor (construtor)",
+        "setOptions (setter/getter pelo nome)"
+      ]
+    },
+    {
+      "unidade": "_Lexer",
+      "arquivo": "Lexer.ts",
+      "tipo": "classe",
+      "metodos": 12,
+      "atributos": 5,
+      "pares": 66,
+      "lcom": 34,
+      "excluidos": [
+        "constructor (construtor)",
+        "get get rules (estático) (acessor)"
+      ]
+    },
+    {
+      "unidade": "_Parser",
+      "arquivo": "Parser.ts",
+      "tipo": "classe",
+      "metodos": 4,
+      "atributos": 3,
+      "pares": 6,
+      "lcom": 5,
+      "excluidos": [
+        "constructor (construtor)"
+      ]
+    },
+    {
+      "unidade": "_Renderer",
+      "arquivo": "Renderer.ts",
+      "tipo": "classe",
+      "metodos": 22,
+      "atributos": 2,
+      "pares": 231,
+      "lcom": 176,
+      "excluidos": [
+        "constructor (construtor)"
+      ]
+    },
+    {
+      "unidade": "_TextRenderer",
+      "arquivo": "TextRenderer.ts",
+      "tipo": "classe",
+      "metodos": 10,
+      "atributos": 1,
+      "pares": 45,
+      "lcom": 35,
+      "excluidos": []
+    },
+    {
+      "unidade": "_Tokenizer",
+      "arquivo": "Tokenizer.ts",
+      "tipo": "classe",
+      "metodos": 24,
+      "atributos": 3,
+      "pares": 276,
+      "lcom": 0,
+      "excluidos": [
+        "constructor (construtor)"
+      ]
+    },
+    {
+      "unidade": "defaults.ts",
+      "arquivo": "defaults.ts",
+      "tipo": "módulo",
+      "metodos": 2,
+      "atributos": 1,
+      "pares": 1,
+      "lcom": 1,
+      "excluidos": []
+    },
+    {
+      "unidade": "helpers.ts",
+      "arquivo": "helpers.ts",
+      "tipo": "módulo",
+      "metodos": 15,
+      "atributos": 2,
+      "pares": 105,
+      "lcom": 99,
+      "excluidos": []
+    },
+    {
+      "unidade": "marked.ts",
+      "arquivo": "marked.ts",
+      "tipo": "módulo",
+      "metodos": 4,
+      "atributos": 8,
+      "pares": 6,
+      "lcom": 0,
+      "excluidos": []
+    },
+    {
+      "unidade": "rules.ts",
+      "arquivo": "rules.ts",
+      "tipo": "módulo",
+      "metodos": 3,
+      "atributos": 79,
+      "pares": 3,
+      "lcom": 3,
+      "excluidos": []
+    }
+  ],
+  "cbo": [
+    {
+      "unidade": "_Hooks",
+      "arquivo": "Hooks.ts",
+      "tipo": "classe",
+      "cbo": 7,
+      "projeto": 6,
+      "biblioteca": 1
+    },
+    {
+      "unidade": "Marked",
+      "arquivo": "Instance.ts",
+      "tipo": "classe",
+      "cbo": 28,
+      "projeto": 22,
+      "biblioteca": 6
+    },
+    {
+      "unidade": "_Lexer",
+      "arquivo": "Lexer.ts",
+      "tipo": "classe",
+      "cbo": 21,
+      "projeto": 13,
+      "biblioteca": 8
+    },
+    {
+      "unidade": "_Parser",
+      "arquivo": "Parser.ts",
+      "tipo": "classe",
+      "cbo": 12,
+      "projeto": 8,
+      "biblioteca": 4
+    },
+    {
+      "unidade": "_Renderer",
+      "arquivo": "Renderer.ts",
+      "tipo": "classe",
+      "cbo": 31,
+      "projeto": 29,
+      "biblioteca": 2
+    },
+    {
+      "unidade": "_TextRenderer",
+      "arquivo": "TextRenderer.ts",
+      "tipo": "classe",
+      "cbo": 12,
+      "projeto": 12,
+      "biblioteca": 0
+    },
+    {
+      "unidade": "_Tokenizer",
+      "arquivo": "Tokenizer.ts",
+      "tipo": "classe",
+      "cbo": 35,
+      "projeto": 31,
+      "biblioteca": 4
+    },
+    {
+      "unidade": "defaults.ts",
+      "arquivo": "defaults.ts",
+      "tipo": "módulo",
+      "cbo": 1,
+      "projeto": 1,
+      "biblioteca": 0
+    },
+    {
+      "unidade": "helpers.ts",
+      "arquivo": "helpers.ts",
+      "tipo": "módulo",
+      "cbo": 8,
+      "projeto": 3,
+      "biblioteca": 5
+    },
+    {
+      "unidade": "marked.ts",
+      "arquivo": "marked.ts",
+      "tipo": "módulo",
+      "cbo": 14,
+      "projeto": 13,
+      "biblioteca": 1
+    },
+    {
+      "unidade": "rules.ts",
+      "arquivo": "rules.ts",
+      "tipo": "módulo",
+      "cbo": 6,
+      "projeto": 3,
+      "biblioteca": 3
+    }
+  ],
+  "cc": {
+    "funcoes": 133,
+    "mediana": 2,
+    "media": 3.92,
+    "maximo": 49,
+    "acimaDe10": [
+      "_Tokenizer.list (49)",
+      "_Lexer.#tokenizeInlines (32)",
+      "_Lexer.blockTokens (29)",
+      "Marked.use (28)",
+      "_Tokenizer.emStrong (18)",
+      "_Parser.parse (17)",
+      "_Parser.parseInline (16)",
+      "_Tokenizer.blockquote (15)",
+      "_Tokenizer.link (15)",
+      "Marked.parseMarkdown › parse (11)",
+      "_Tokenizer.del (11)"
+    ],
+    "acimaDe10Estendida": 15,
+    "ranking": [
+      {
+        "nome": "_Tokenizer.list",
+        "local": "src/Tokenizer.ts:374",
+        "livro": 49,
+        "estendida": 75,
+        "eslint": 78
+      },
+      {
+        "nome": "_Lexer.#tokenizeInlines",
+        "local": "src/Lexer.ts:415",
+        "livro": 32,
+        "estendida": 41,
+        "eslint": 48
+      },
+      {
+        "nome": "_Lexer.blockTokens",
+        "local": "src/Lexer.ts:124",
+        "livro": 29,
+        "estendida": 44,
+        "eslint": 55
+      },
+      {
+        "nome": "Marked.use",
+        "local": "src/Instance.ts:111",
+        "livro": 28,
+        "estendida": 37,
+        "eslint": 37
+      },
+      {
+        "nome": "_Tokenizer.emStrong",
+        "local": "src/Tokenizer.ts:984",
+        "livro": 18,
+        "estendida": 51,
+        "eslint": 52
+      },
+      {
+        "nome": "_Parser.parse",
+        "local": "src/Parser.ts:43",
+        "livro": 17,
+        "estendida": 20,
+        "eslint": 22
+      },
+      {
+        "nome": "_Parser.parseInline",
+        "local": "src/Parser.ts:130",
+        "livro": 16,
+        "estendida": 19,
+        "eslint": 22
+      },
+      {
+        "nome": "_Tokenizer.blockquote",
+        "local": "src/Tokenizer.ts:240",
+        "livro": 15,
+        "estendida": 26,
+        "eslint": 33
+      },
+      {
+        "nome": "_Tokenizer.link",
+        "local": "src/Tokenizer.ts:877",
+        "livro": 15,
+        "estendida": 24,
+        "eslint": 24
+      },
+      {
+        "nome": "Marked.parseMarkdown › parse",
+        "local": "src/Instance.ts:318",
+        "livro": 11,
+        "estendida": 25,
+        "eslint": 25
+      },
+      {
+        "nome": "_Tokenizer.del",
+        "local": "src/Tokenizer.ts:1126",
+        "livro": 11,
+        "estendida": 20,
+        "eslint": 21
+      },
+      {
+        "nome": "_Tokenizer.table",
+        "local": "src/Tokenizer.ts:735",
+        "livro": 10,
+        "estendida": 11,
+        "eslint": 12
+      },
+      {
+        "nome": "splitCells",
+        "local": "src/helpers.ts:61",
+        "livro": 9,
+        "estendida": 11,
+        "eslint": 12
+      },
+      {
+        "nome": "isLabelEndInsideToken",
+        "local": "src/Tokenizer.ts:109",
+        "livro": 9,
+        "estendida": 10,
+        "eslint": 10
+      },
+      {
+        "nome": "Marked.walkTokens",
+        "local": "src/Instance.ts:64",
+        "livro": 9,
+        "estendida": 9,
+        "eslint": 11
+      }
+    ]
+  },
+  "comparacaoEslint": {
+    "unidadesComparadas": 176,
+    "divergencias": [],
+    "somasPorFuncaoIguais": true
+  }
+}

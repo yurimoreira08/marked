@@ -1,0 +1,134 @@
+funcao	unidade	arquivo	linha	cc_livro	cc_estendida	cc_eslint_calculada	cc_eslint_real	funcoes_anonimas_incluidas	if	while	do	for	for-in	for-of	case	?:	&&	||	??	&&= ||= ??=	catch	parâmetro padrão	?.
+_Tokenizer.list	_Tokenizer	Tokenizer.ts	374	49	75	78	78	4	40	3	0	2	0	3	0	7	15	4	0	0	0	0	3
+_Lexer.#tokenizeInlines	_Lexer	Lexer.ts	415	32	41	48	48	2	28	3	0	0	0	0	0	0	8	1	0	0	0	0	7
+_Lexer.blockTokens	_Lexer	Lexer.ts	124	29	44	55	55	2	27	1	0	0	0	0	0	4	8	3	0	0	0	2	9
+Marked.use	Marked	Instance.ts	111	28	37	37	37	2	24	0	0	0	3	0	0	0	2	7	0	0	0	0	0
+_Tokenizer.emStrong	_Tokenizer	Tokenizer.ts	984	18	51	52	52	0	15	2	0	0	0	0	0	2	12	18	1	0	0	1	0
+_Parser.parse	_Parser	Parser.ts	43	17	20	22	22	0	3	0	0	1	0	0	12	1	0	1	1	0	0	0	2
+_Parser.parseInline	_Parser	Parser.ts	130	16	19	22	22	0	3	0	0	1	0	0	11	1	0	1	1	0	0	1	2
+_Tokenizer.blockquote	_Tokenizer	Tokenizer.ts	240	15	26	33	33	1	12	1	0	1	0	0	0	5	2	4	0	0	0	0	7
+_Tokenizer.link	_Tokenizer	Tokenizer.ts	877	15	24	24	24	0	14	0	0	0	0	0	0	5	4	0	0	0	0	0	0
+Marked.parseMarkdown › parse	Marked	Instance.ts	318	11	25	25	25	1	10	0	0	0	0	0	0	11	1	1	0	0	1	0	0
+_Tokenizer.del	_Tokenizer	Tokenizer.ts	1126	11	20	21	21	0	9	1	0	0	0	0	0	0	0	9	0	0	0	1	0
+_Tokenizer.table	_Tokenizer	Tokenizer.ts	735	10	11	12	12	1	6	0	0	1	0	2	0	1	0	0	0	0	0	0	1
+splitCells	helpers.ts	helpers.ts	61	9	11	12	12	1	5	2	0	1	0	0	0	0	2	0	0	0	0	0	1
+isLabelEndInsideToken	Tokenizer.ts (fora da classe)	Tokenizer.ts	109	9	10	10	10	0	7	0	0	1	0	0	0	0	0	1	0	0	0	0	0
+Marked.walkTokens	Marked	Instance.ts	64	9	9	11	11	1	2	0	0	0	0	4	2	0	0	0	0	0	0	0	2
+findClosingBracket	helpers.ts	helpers.ts	164	8	9	9	9	0	6	0	0	1	0	0	0	0	1	0	0	0	0	0	0
+_Tokenizer.tag	_Tokenizer	Tokenizer.ts	851	7	11	11	11	0	6	0	0	0	0	0	0	0	4	0	0	0	0	0	0
+_Lexer.linkInText	_Lexer	Lexer.ts	337	7	10	10	10	0	4	0	0	0	0	2	0	0	2	1	0	0	0	0	0
+scanLastPossibleEmStrongDelClosers	helpers.ts	helpers.ts	226	6	14	14	14	0	3	1	0	1	0	0	0	1	7	0	0	0	0	0	0
+_Tokenizer.reflink	_Tokenizer	Tokenizer.ts	960	5	10	10	10	0	4	0	0	0	0	0	0	1	2	2	0	0	0	0	0
+rtrim	helpers.ts	helpers.ts	111	5	7	7	7	0	3	1	0	0	0	0	0	0	2	0	0	0	0	0	0
+unescapeLinkLabel	Tokenizer.ts (fora da classe)	Tokenizer.ts	23	5	7	7	7	0	3	0	0	1	0	0	0	0	1	1	0	0	0	0	0
+_Tokenizer.heading	_Tokenizer	Tokenizer.ts	204	5	6	6	6	0	4	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+_Tokenizer.url	_Tokenizer	Tokenizer.ts	1214	5	6	7	7	0	3	0	1	0	0	0	0	0	0	0	1	0	0	0	1
+hooks[hooksProp]	Marked	Instance.ts	242	5	6	6	6	2	4	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+_Renderer.table	_Renderer	Renderer.ts	94	5	5	5	5	0	1	0	0	3	0	0	0	0	0	0	0	0	0	0	0
+decodeNumericCharacterReferences	helpers.ts	helpers.ts	34	4	10	10	10	1	3	0	0	0	0	0	0	2	2	2	0	0	0	0	0
+_Lexer.#maskBlocks	_Lexer	Lexer.ts	616	4	6	6	6	0	2	1	0	0	0	0	0	1	0	1	0	0	0	0	0
+_Lexer.#maskSrc	_Lexer	Lexer.ts	645	4	6	8	8	1	3	0	0	0	0	0	0	0	1	0	1	0	0	0	2
+_Lexer.constructor	_Lexer	Lexer.ts	34	4	6	6	6	0	3	0	0	0	0	0	0	0	0	2	0	0	0	0	0
+_Tokenizer.codespan	_Tokenizer	Tokenizer.ts	1096	4	6	6	6	0	3	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+_Lexer.#maskSrc › maskReflink	_Lexer	Lexer.ts	652	4	5	5	5	0	3	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+_Renderer.image	_Renderer	Renderer.ts	180	4	4	4	4	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Tokenizer.autolink	_Tokenizer	Tokenizer.ts	1184	4	4	4	4	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+escapeHtmlEntities	helpers.ts	helpers.ts	15	4	4	4	4	0	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Marked.onError	Marked	Instance.ts	384	4	4	4	4	1	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Tokenizer.fences	_Tokenizer	Tokenizer.ts	184	3	7	7	7	0	2	0	0	0	0	0	0	1	1	2	0	0	0	0	0
+_Tokenizer.def	_Tokenizer	Tokenizer.ts	714	3	6	6	6	0	2	0	0	0	0	0	0	2	1	0	0	0	0	0	0
+_Tokenizer.html	_Tokenizer	Tokenizer.ts	693	3	6	7	7	0	2	0	0	0	0	0	0	0	1	2	0	0	0	0	1
+_Tokenizer.br	_Tokenizer	Tokenizer.ts	1114	3	5	5	5	0	2	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+outputLink	Tokenizer.ts (fora da classe)	Tokenizer.ts	44	3	5	5	5	0	2	0	0	0	0	0	0	1	0	1	0	0	0	0	0
+_Renderer.link	_Renderer	Renderer.ts	161	3	4	4	4	0	2	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+trimTrailingBlankLines	helpers.ts	helpers.ts	135	3	4	4	4	0	1	1	0	0	0	0	0	0	1	0	0	0	0	0	0
+_Tokenizer.escape	_Tokenizer	Tokenizer.ts	839	3	3	3	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+endEmStrongDelCloserScan	helpers.ts	helpers.ts	276	3	3	3	3	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+expandTabs	helpers.ts	helpers.ts	313	3	3	4	4	0	1	0	0	0	0	1	0	0	0	0	0	0	0	1	0
+indentCodeCompensation	Tokenizer.ts (fora da classe)	Tokenizer.ts	83	3	3	3	3	1	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+pushValues	Instance.ts (fora da classe)	Instance.ts	20	3	3	3	3	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+_Lexer.#inlineTokensInner	_Lexer	Lexer.ts	387	2	8	9	9	0	1	0	0	0	0	0	0	1	0	5	0	0	0	0	1
+_Renderer.code	_Renderer	Renderer.ts	25	2	6	7	7	0	1	0	0	0	0	0	0	3	0	1	0	0	0	0	1
+_Renderer.list	_Renderer	Renderer.ts	65	2	5	5	5	0	0	0	0	1	0	0	0	2	1	0	0	0	0	0	0
+renderer[rendererProp]	Marked	Instance.ts	190	2	4	4	4	0	1	0	0	0	0	0	0	1	0	0	1	0	0	0	0
+_Tokenizer.code	_Tokenizer	Tokenizer.ts	168	2	3	3	3	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_Tokenizer.inlineText	_Tokenizer	Tokenizer.ts	1252	2	3	3	3	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_Tokenizer.lheading	_Tokenizer	Tokenizer.ts	798	2	3	3	3	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_Tokenizer.paragraph	_Tokenizer	Tokenizer.ts	812	2	3	3	3	0	1	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_Tokenizer.space	_Tokenizer	Tokenizer.ts	158	2	3	3	3	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+cachedLastPossibleDelCloserIndex	helpers.ts	helpers.ts	305	2	3	4	4	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1
+cachedLastPossibleEmStrongCloserIndex	helpers.ts	helpers.ts	292	2	3	4	4	0	1	0	0	0	0	0	0	0	1	0	0	0	0	0	1
+_Lexer.infiniteLoopError	_Lexer	Lexer.ts	699	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Lexer.lex	_Lexer	Lexer.ts	101	2	2	2	2	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+_Tokenizer.hr	_Tokenizer	Tokenizer.ts	230	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Tokenizer.text	_Tokenizer	Tokenizer.ts	827	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+beginEmStrongDelCloserScan	helpers.ts	helpers.ts	262	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+cachedIndentRegex	rules.ts	rules.ts	3	2	2	2	2	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+extensions.renderers[ext.name]	Marked	Instance.ts	131	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+opts.walkTokens	Marked	Instance.ts	281	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+tokenizer[tokenizerProp]	Marked	Instance.ts	215	2	2	2	2	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.text	_Renderer	Renderer.ts	198	1	5	5	5	0	0	0	0	0	0	0	0	2	2	0	0	0	0	0	0
+_Parser.constructor	_Parser	Parser.ts	14	1	3	3	3	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0
+_Renderer.tablecell	_Renderer	Renderer.ts	129	1	3	3	3	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0
+_Hooks.constructor	_Hooks	Hooks.ts	11	1	2	2	2	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+_Hooks.provideLexer	_Hooks	Hooks.ts	59	1	2	3	3	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0
+_Hooks.provideParser	_Hooks	Hooks.ts	66	1	2	3	3	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0
+_Renderer.checkbox	_Renderer	Renderer.ts	84	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_Renderer.constructor	_Renderer	Renderer.ts	17	1	2	2	2	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+_TextRenderer.del	_TextRenderer	TextRenderer.ts	23	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_TextRenderer.em	_TextRenderer	TextRenderer.ts	15	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_TextRenderer.image	_TextRenderer	TextRenderer.ts	39	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_TextRenderer.link	_TextRenderer	TextRenderer.ts	35	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_TextRenderer.strong	_TextRenderer	TextRenderer.ts	11	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_Tokenizer.constructor	_Tokenizer	Tokenizer.ts	154	1	2	2	2	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+cleanUrl	helpers.ts	helpers.ts	52	1	2	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+edit	rules.ts	rules.ts	16	1	2	3	3	0	0	0	0	0	0	0	0	1	0	0	0	0	0	1	0
+Marked.lexer	Marked	Instance.ts	302	1	2	2	2	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+Marked.parser	Marked	Instance.ts	306	1	2	2	2	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+obj.replace	rules.ts	rules.ts	19	1	2	2	2	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+_getDefaults	defaults.ts	defaults.ts	6	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Hooks.emStrongMask	_Hooks	Hooks.ts	52	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Hooks.postprocess	_Hooks	Hooks.ts	38	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Hooks.preprocess	_Hooks	Hooks.ts	31	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Hooks.processAllTokens	_Hooks	Hooks.ts	45	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Lexer.get rules (estático)	_Lexer	Lexer.ts	75	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Lexer.inline	_Lexer	Lexer.ts	328	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+_Lexer.inlineTokens	_Lexer	Lexer.ts	370	1	1	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+_Lexer.lex (estático)	_Lexer	Lexer.ts	85	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Lexer.lexInline (estático)	_Lexer	Lexer.ts	93	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Parser.parse (estático)	_Parser	Parser.ts	27	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Parser.parseInline (estático)	_Parser	Parser.ts	35	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.blockquote	_Renderer	Renderer.ts	44	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.br	_Renderer	Renderer.ts	153	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.codespan	_Renderer	Renderer.ts	149	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.def	_Renderer	Renderer.ts	53	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.del	_Renderer	Renderer.ts	157	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.em	_Renderer	Renderer.ts	145	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.heading	_Renderer	Renderer.ts	57	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.hr	_Renderer	Renderer.ts	61	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.html	_Renderer	Renderer.ts	49	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.listitem	_Renderer	Renderer.ts	80	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.paragraph	_Renderer	Renderer.ts	90	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.space	_Renderer	Renderer.ts	21	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.strong	_Renderer	Renderer.ts	141	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Renderer.tablerow	_Renderer	Renderer.ts	125	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_TextRenderer.br	_TextRenderer	TextRenderer.ts	43	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_TextRenderer.checkbox	_TextRenderer	TextRenderer.ts	47	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_TextRenderer.codespan	_TextRenderer	TextRenderer.ts	19	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_TextRenderer.html	_TextRenderer	TextRenderer.ts	27	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_TextRenderer.text	_TextRenderer	TextRenderer.ts	31	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+_Tokenizer.list › taken	_Tokenizer	Tokenizer.ts	387	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+changeDefaults	defaults.ts	defaults.ts	23	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+createParagraph	rules.ts	rules.ts	195	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+getEscapeReplacement	helpers.ts	helpers.ts	13	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+marked	marked.ts	marked.ts	44	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Marked.constructor	Marked	Instance.ts	57	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Marked.parseMarkdown	Marked	Instance.ts	310	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+marked.setOptions	marked.ts	marked.ts	75	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Marked.setOptions	Marked	Instance.ts	297	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+marked.walkTokens	marked.ts	marked.ts	114	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+noopTest.exec	rules.ts	rules.ts	1	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+normalizeLabel	helpers.ts	helpers.ts	156	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+obj.getRegex	rules.ts	rules.ts	25	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+other.listItemRegex	rules.ts	rules.ts	103	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+useExtension	marked.ts	marked.ts	101	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0

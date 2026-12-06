@@ -1,0 +1,12 @@
+unidade	tipo	arquivo	cbo	do_projeto	da_biblioteca
+_Hooks	classe	Hooks.ts	7	6	1
+Marked	classe	Instance.ts	28	22	6
+_Lexer	classe	Lexer.ts	21	13	8
+_Parser	classe	Parser.ts	12	8	4
+_Renderer	classe	Renderer.ts	31	29	2
+_TextRenderer	classe	TextRenderer.ts	12	12	0
+_Tokenizer	classe	Tokenizer.ts	35	31	4
+defaults.ts	módulo	defaults.ts	1	1	0
+helpers.ts	módulo	helpers.ts	8	3	5
+marked.ts	módulo	marked.ts	14	13	1
+rules.ts	módulo	rules.ts	6	3	3

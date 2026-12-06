@@ -1,0 +1,176 @@
+unidade	depende_de	origem	primeiro_motivo	linha	trecho
+_Hooks	_Lexer	projeto	acessa atributo/valor	60	_Lexer.lex
+_Hooks	_Parser	projeto	acessa atributo/valor	67	_Parser.parse
+_Hooks	defaults.ts	projeto	acessa atributo/valor	12	options || _defaults
+_Hooks	MarkedOptions	projeto	tipo declarado	8	MarkedOptions<ParserOutput, RendererOutput>
+_Hooks	Set	biblioteca	cria objeto (new)	15	new Set([ 'preprocess', 'postprocess', 'processA
+_Hooks	Token	projeto	tipo declarado	45	Token
+_Hooks	TokensList	projeto	tipo declarado	45	TokensList
+Marked	_Hooks	projeto	acessa atributo/valor	55	_Hooks<ParserOutput, RendererOutput>
+Marked	_Lexer	projeto	acessa atributo/valor	53	Lexer = _Lexer;
+Marked	_Parser	projeto	acessa atributo/valor	50	_Parser<ParserOutput, RendererOutput>
+Marked	_Renderer	projeto	acessa atributo/valor	51	_Renderer<ParserOutput, RendererOutput>
+Marked	_TextRenderer	projeto	acessa atributo/valor	52	_TextRenderer<RendererOutput>
+Marked	_Tokenizer	projeto	acessa atributo/valor	54	_Tokenizer<ParserOutput, RendererOutput>
+Marked	Array	biblioteca	chama método/função	89	this.defaults.extensions.childTokens[genericToken.type].forE
+Marked	defaults.ts	projeto	chama método/função	31	_getDefaults<ParserOutput, RendererOutput>()
+Marked	Error	biblioteca	cria objeto (new)	125	new Error('extension name required')
+Marked	Function	biblioteca	chama método/função	67	callback.call
+Marked	GenericRendererFunction	projeto	tipo declarado	187	GenericRendererFunction<RendererOutput>
+Marked	helpers.ts	projeto	chama método/função	390	escapeHtmlEntities(e.message + '', true)
+Marked	MarkedExtension	projeto	tipo declarado	57	MarkedExtension<ParserOutput, RendererOutput>
+Marked	MarkedOptions	projeto	acessa atributo/valor	88	this.defaults.extensions
+Marked	MaybePromise	projeto	tipo declarado	64	MaybePromise
+Marked	Object	biblioteca	acessa atributo/valor	112	Object.create
+Marked	overloadedParse	projeto	acessa atributo/valor	311	type overloadedParse = { (src: string, options: Marked
+Marked	Promise	biblioteca	tipo declarado	312	Promise<ParserOutput>
+Marked	RendererExtension	projeto	acessa atributo/valor	132	ext.renderer
+Marked	Set	biblioteca	chama método/função	240	_Hooks.passThroughHooks.has
+Marked	Token	projeto	tipo declarado	64	Token
+Marked	TokenizerExtension	projeto	acessa atributo/valor	143	ext.level
+Marked	Tokens.Generic	projeto	tipo declarado	87	Tokens.Generic
+Marked	Tokens.List	projeto	tipo declarado	82	Tokens.List
+Marked	Tokens.Table	projeto	tipo declarado	70	Tokens.Table
+Marked	Tokens.TableCell	projeto	acessa atributo/valor	72	cell.tokens
+Marked	TokensList	projeto	tipo declarado	64	TokensList
+Marked	UnknownFunction	projeto	tipo declarado	211	UnknownFunction
+_Lexer	_Hooks	projeto	acessa atributo/valor	393	this.options.hooks?.emStrongMask
+_Lexer	_Tokenizer	projeto	tipo declarado	32	_Tokenizer<ParserOutput, RendererOutput>
+_Lexer	Array	biblioteca	acessa atributo/valor	106	this.inlineQueue.length
+_Lexer	Console	biblioteca	acessa atributo/valor	702	console.error
+_Lexer	defaults.ts	projeto	acessa atributo/valor	38	options || _defaults
+_Lexer	Error	biblioteca	cria objeto (new)	704	new Error(errMsg)
+_Lexer	Function	biblioteca	chama método/função	149	extTokenizer.call
+_Lexer	helpers.ts	projeto	chama método/função	354	normalizeLabel(match0.slice(refStart + 1, -1))
+_Lexer	MarkedExtension	projeto	acessa atributo/valor	58	this.options.pedantic
+_Lexer	MarkedOptions	projeto	tipo declarado	13	MarkedOptions<ParserOutput, RendererOutput>
+_Lexer	Math	biblioteca	acessa atributo/valor	275	Math.min
+_Lexer	Object	biblioteca	acessa atributo/valor	37	Object.create
+_Lexer	RegExp	biblioteca	chama método/função	346	linkRule.test
+_Lexer	Rules	projeto	acessa atributo/valor	342	this.tokenizer.rules.inline
+_Lexer	rules.ts	projeto	acessa atributo/valor	54	block.normal
+_Lexer	String	biblioteca	chama método/função	102	src.replace
+_Lexer	Token	projeto	tipo declarado	27	Token
+_Lexer	Tokens.Generic	projeto	tipo declarado	146	Tokens.Generic
+_Lexer	Tokens.Paragraph	projeto	acessa atributo/valor	289	lastToken.text
+_Lexer	Tokens.Text	projeto	acessa atributo/valor	308	lastToken.text
+_Lexer	TokensList	projeto	tipo declarado	12	TokensList
+_Parser	_Renderer	projeto	tipo declarado	12	_Renderer<ParserOutput, RendererOutput>
+_Parser	_TextRenderer	projeto	tipo declarado	13	_TextRenderer<RendererOutput>
+_Parser	Array	biblioteca	acessa atributo/valor	47	tokens.length
+_Parser	Console	biblioteca	acessa atributo/valor	115	console.error
+_Parser	defaults.ts	projeto	acessa atributo/valor	15	options || _defaults
+_Parser	Error	biblioteca	cria objeto (new)	118	new Error(errMsg)
+_Parser	Function	biblioteca	chama método/função	53	this.options.extensions.renderers[genericToken.type].call
+_Parser	MarkedExtension	projeto	acessa atributo/valor	114	this.options.silent
+_Parser	MarkedOptions	projeto	tipo declarado	11	MarkedOptions<ParserOutput, RendererOutput>
+_Parser	MarkedToken	projeto	tipo declarado	60	MarkedToken
+_Parser	Token	projeto	tipo declarado	27	Token
+_Parser	Tokens.Generic	projeto	tipo declarado	52	Tokens.Generic
+_Renderer	_Parser	projeto	tipo declarado	16	_Parser<ParserOutput, RendererOutput>
+_Renderer	Array	biblioteca	acessa atributo/valor	70	token.items.length
+_Renderer	defaults.ts	projeto	acessa atributo/valor	18	options || _defaults
+_Renderer	helpers.ts	projeto	chama método/função	33	escapeHtmlEntities(code, true)
+_Renderer	MarkedOptions	projeto	tipo declarado	15	MarkedOptions<ParserOutput, RendererOutput>
+_Renderer	rules.ts	projeto	acessa atributo/valor	26	other.notSpaceStart
+_Renderer	String	biblioteca	chama método/função	26	(lang || '').match
+_Renderer	Tokens.Blockquote	projeto	tipo declarado	44	Tokens.Blockquote
+_Renderer	Tokens.Br	projeto	tipo declarado	153	Tokens.Br
+_Renderer	Tokens.Checkbox	projeto	tipo declarado	84	Tokens.Checkbox
+_Renderer	Tokens.Code	projeto	tipo declarado	25	Tokens.Code
+_Renderer	Tokens.Codespan	projeto	tipo declarado	149	Tokens.Codespan
+_Renderer	Tokens.Def	projeto	tipo declarado	53	Tokens.Def
+_Renderer	Tokens.Del	projeto	tipo declarado	157	Tokens.Del
+_Renderer	Tokens.Em	projeto	tipo declarado	145	Tokens.Em
+_Renderer	Tokens.Escape	projeto	tipo declarado	198	Tokens.Escape
+_Renderer	Tokens.Heading	projeto	tipo declarado	57	Tokens.Heading
+_Renderer	Tokens.Hr	projeto	tipo declarado	61	Tokens.Hr
+_Renderer	Tokens.HTML	projeto	tipo declarado	49	Tokens.HTML
+_Renderer	Tokens.Image	projeto	tipo declarado	180	Tokens.Image
+_Renderer	Tokens.Link	projeto	tipo declarado	161	Tokens.Link
+_Renderer	Tokens.List	projeto	tipo declarado	65	Tokens.List
+_Renderer	Tokens.ListItem	projeto	tipo declarado	80	Tokens.ListItem
+_Renderer	Tokens.Paragraph	projeto	tipo declarado	90	Tokens.Paragraph
+_Renderer	Tokens.Space	projeto	tipo declarado	21	Tokens.Space
+_Renderer	Tokens.Strong	projeto	tipo declarado	141	Tokens.Strong
+_Renderer	Tokens.Table	projeto	tipo declarado	94	Tokens.Table
+_Renderer	Tokens.TableCell	projeto	tipo declarado	129	Tokens.TableCell
+_Renderer	Tokens.TableRow	projeto	tipo declarado	125	Tokens.TableRow
+_Renderer	Tokens.Tag	projeto	tipo declarado	49	Tokens.Tag
+_Renderer	Tokens.Text	projeto	tipo declarado	198	Tokens.Text
+_TextRenderer	_Parser	projeto	tipo declarado	9	_Parser<unknown, RendererOutput>
+_TextRenderer	Tokens.Checkbox	projeto	tipo declarado	47	Tokens.Checkbox
+_TextRenderer	Tokens.Codespan	projeto	tipo declarado	19	Tokens.Codespan
+_TextRenderer	Tokens.Del	projeto	tipo declarado	23	Tokens.Del
+_TextRenderer	Tokens.Em	projeto	tipo declarado	15	Tokens.Em
+_TextRenderer	Tokens.Escape	projeto	tipo declarado	31	Tokens.Escape
+_TextRenderer	Tokens.HTML	projeto	tipo declarado	27	Tokens.HTML
+_TextRenderer	Tokens.Image	projeto	tipo declarado	39	Tokens.Image
+_TextRenderer	Tokens.Link	projeto	tipo declarado	35	Tokens.Link
+_TextRenderer	Tokens.Strong	projeto	tipo declarado	11	Tokens.Strong
+_TextRenderer	Tokens.Tag	projeto	tipo declarado	27	Tokens.Tag
+_TextRenderer	Tokens.Text	projeto	tipo declarado	31	Tokens.Text
+_Tokenizer	_Lexer	projeto	tipo declarado	152	_Lexer<ParserOutput, RendererOutput>
+_Tokenizer	Array	biblioteca	acessa atributo/valor	248	lines.length
+_Tokenizer	defaults.ts	projeto	acessa atributo/valor	155	options || _defaults
+_Tokenizer	helpers.ts	projeto	chama método/função	173	trimTrailingBlankLines(cap[0])
+_Tokenizer	Links	projeto	tipo declarado	960	Links
+_Tokenizer	MarkedExtension	projeto	acessa atributo/valor	171	this.options.pedantic
+_Tokenizer	MarkedOptions	projeto	tipo declarado	150	MarkedOptions<ParserOutput, RendererOutput>
+_Tokenizer	Math	biblioteca	acessa atributo/valor	1004	Math.max
+_Tokenizer	RegExp	biblioteca	chama método/função	159	this.rules.block.newline.exec
+_Tokenizer	Rules	projeto	tipo declarado	151	Rules
+_Tokenizer	rules.ts	projeto	acessa atributo/valor	174	this.rules.other.codeRemoveIndent
+_Tokenizer	String	biblioteca	acessa atributo/valor	160	cap[0].length
+_Tokenizer	Token	projeto	tipo declarado	246	Token
+_Tokenizer	Tokens.Blockquote	projeto	tipo declarado	240	Tokens.Blockquote
+_Tokenizer	Tokens.Br	projeto	tipo declarado	1114	Tokens.Br
+_Tokenizer	Tokens.Checkbox	projeto	tipo declarado	649	Tokens.Checkbox
+_Tokenizer	Tokens.Code	projeto	tipo declarado	168	Tokens.Code
+_Tokenizer	Tokens.Codespan	projeto	tipo declarado	1096	Tokens.Codespan
+_Tokenizer	Tokens.Def	projeto	tipo declarado	714	Tokens.Def
+_Tokenizer	Tokens.Del	projeto	tipo declarado	1126	Tokens.Del
+_Tokenizer	Tokens.Em	projeto	tipo declarado	984	Tokens.Em
+_Tokenizer	Tokens.Escape	projeto	tipo declarado	839	Tokens.Escape
+_Tokenizer	Tokens.Heading	projeto	tipo declarado	204	Tokens.Heading
+_Tokenizer	Tokens.Hr	projeto	tipo declarado	230	Tokens.Hr
+_Tokenizer	Tokens.HTML	projeto	tipo declarado	693	Tokens.HTML
+_Tokenizer	Tokens.Image	projeto	tipo declarado	877	Tokens.Image
+_Tokenizer	Tokens.Link	projeto	tipo declarado	877	Tokens.Link
+_Tokenizer	Tokens.List	projeto	tipo declarado	339	Tokens.List
+_Tokenizer	Tokens.ListItem	projeto	acessa atributo/valor	603	lastItem.raw
+_Tokenizer	Tokens.Paragraph	projeto	tipo declarado	812	Tokens.Paragraph
+_Tokenizer	Tokens.Space	projeto	tipo declarado	158	Tokens.Space
+_Tokenizer	Tokens.Strong	projeto	tipo declarado	984	Tokens.Strong
+_Tokenizer	Tokens.Table	projeto	tipo declarado	735	Tokens.Table
+_Tokenizer	Tokens.Tag	projeto	tipo declarado	851	Tokens.Tag
+_Tokenizer	Tokens.Text	projeto	tipo declarado	827	Tokens.Text
+defaults.ts	MarkedOptions	projeto	tipo declarado	6	MarkedOptions<ParserOutput, RendererOutput>
+helpers.ts	Array	biblioteca	chama método/função	82	cells.shift
+helpers.ts	EmStrongDelCloserHintFrame	projeto	acessa atributo/valor	200	interface EmStrongDelCloserHintFrame { maskedSrc: string; 
+helpers.ts	LastPossibleEmStrongCloserIndex	projeto	acessa atributo/valor	190	interface LastPossibleEmStrongCloserIndex { /** Last `*` r
+helpers.ts	Number	biblioteca	acessa atributo/valor	44	Number.parseInt
+helpers.ts	RegExp	biblioteca	chama método/função	17	other.escapeTest.test
+helpers.ts	rules.ts	projeto	acessa atributo/valor	17	other.escapeTest
+helpers.ts	String	biblioteca	chama método/função	18	html.replace
+helpers.ts	WeakMap	biblioteca	cria objeto (new)	213	new WeakMap<object, EmStrongDelCloserHintFrame[]>()
+marked.ts	_Hooks	projeto	acessa atributo/valor	140	marked.Hooks = _Hooks
+marked.ts	_Lexer	projeto	acessa atributo/valor	137	marked.Lexer = _Lexer
+marked.ts	_Parser	projeto	acessa atributo/valor	133	marked.Parser = _Parser
+marked.ts	_Renderer	projeto	acessa atributo/valor	135	marked.Renderer = _Renderer
+marked.ts	_TextRenderer	projeto	acessa atributo/valor	136	marked.TextRenderer = _TextRenderer
+marked.ts	_Tokenizer	projeto	acessa atributo/valor	139	marked.Tokenizer = _Tokenizer
+marked.ts	defaults.ts	projeto	chama método/função	78	changeDefaults(marked.defaults)
+marked.ts	Marked	projeto	cria objeto (new)	17	new Marked()
+marked.ts	MarkedExtension	projeto	tipo declarado	66	MarkedExtension
+marked.ts	MarkedOptions	projeto	tipo declarado	29	MarkedOptions
+marked.ts	MaybePromise	projeto	tipo declarado	114	MaybePromise
+marked.ts	Promise	biblioteca	tipo declarado	29	Promise<string>
+marked.ts	Token	projeto	tipo declarado	114	Token
+marked.ts	TokensList	projeto	tipo declarado	114	TokensList
+rules.ts	BlockKeys	projeto	acessa atributo/valor	239	type BlockKeys = keyof typeof blockNormal;
+rules.ts	InlineKeys	projeto	acessa atributo/valor	568	type InlineKeys = keyof typeof inlineNormal;
+rules.ts	Math	biblioteca	acessa atributo/valor	6	Math.max
+rules.ts	RegExp	biblioteca	tipo declarado	1	RegExp
+rules.ts	Rules	projeto	acessa atributo/valor	643	export interface Rules { other: typeof other block: Reco
+rules.ts	String	biblioteca	chama método/função	21	valSource.replace

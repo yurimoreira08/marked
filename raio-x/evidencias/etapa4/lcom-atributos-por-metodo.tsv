@@ -1,0 +1,109 @@
+unidade	metodo	atributos_acessados
+_Hooks	preprocess	(nenhum)
+_Hooks	postprocess	(nenhum)
+_Hooks	processAllTokens	(nenhum)
+_Hooks	emStrongMask	(nenhum)
+_Hooks	provideLexer	block
+_Hooks	provideParser	block
+Marked	walkTokens	defaults
+Marked	use	defaults
+Marked	lexer	defaults
+Marked	parser	defaults
+Marked	parseMarkdown	defaults
+Marked	onError	(nenhum)
+_Lexer	lex (estático)	(nenhum)
+_Lexer	lexInline (estático)	(nenhum)
+_Lexer	lex	inlineQueue, state, tokens
+_Lexer	blockTokens	inlineQueue, options, state, tokenizer, tokens
+_Lexer	inline	inlineQueue
+_Lexer	linkInText	tokenizer, tokens
+_Lexer	inlineTokens	state, tokenizer
+_Lexer	#inlineTokensInner	options, tokenizer
+_Lexer	#tokenizeInlines	options, state, tokenizer, tokens
+_Lexer	#maskBlocks	tokenizer
+_Lexer	#maskSrc	options, tokenizer, tokens
+_Lexer	infiniteLoopError	options
+_Parser	parse (estático)	(nenhum)
+_Parser	parseInline (estático)	(nenhum)
+_Parser	parse	options, renderer
+_Parser	parseInline	options, renderer
+_Renderer	space	(nenhum)
+_Renderer	code	(nenhum)
+_Renderer	blockquote	parser
+_Renderer	html	(nenhum)
+_Renderer	def	(nenhum)
+_Renderer	heading	parser
+_Renderer	hr	(nenhum)
+_Renderer	list	(nenhum)
+_Renderer	listitem	parser
+_Renderer	checkbox	(nenhum)
+_Renderer	paragraph	parser
+_Renderer	table	(nenhum)
+_Renderer	tablerow	(nenhum)
+_Renderer	tablecell	parser
+_Renderer	strong	parser
+_Renderer	em	parser
+_Renderer	codespan	(nenhum)
+_Renderer	br	(nenhum)
+_Renderer	del	parser
+_Renderer	link	parser
+_Renderer	image	parser
+_Renderer	text	parser
+_TextRenderer	strong	parser
+_TextRenderer	em	parser
+_TextRenderer	codespan	(nenhum)
+_TextRenderer	del	parser
+_TextRenderer	html	(nenhum)
+_TextRenderer	text	(nenhum)
+_TextRenderer	link	parser
+_TextRenderer	image	parser
+_TextRenderer	br	(nenhum)
+_TextRenderer	checkbox	(nenhum)
+_Tokenizer	space	rules
+_Tokenizer	code	options, rules
+_Tokenizer	fences	rules
+_Tokenizer	heading	lexer, options, rules
+_Tokenizer	hr	rules
+_Tokenizer	blockquote	lexer, rules
+_Tokenizer	list	lexer, options, rules
+_Tokenizer	html	lexer, rules
+_Tokenizer	def	rules
+_Tokenizer	table	lexer, rules
+_Tokenizer	lheading	lexer, rules
+_Tokenizer	paragraph	lexer, rules
+_Tokenizer	text	lexer, rules
+_Tokenizer	escape	rules
+_Tokenizer	tag	lexer, rules
+_Tokenizer	link	lexer, options, rules
+_Tokenizer	reflink	lexer, options, rules
+_Tokenizer	emStrong	lexer, options, rules
+_Tokenizer	codespan	rules
+_Tokenizer	br	rules
+_Tokenizer	del	lexer, rules
+_Tokenizer	autolink	rules
+_Tokenizer	url	rules
+_Tokenizer	inlineText	lexer, rules
+defaults.ts	_getDefaults	(nenhum)
+defaults.ts	changeDefaults	_defaults
+helpers.ts	getEscapeReplacement	escapeReplacements
+helpers.ts	escapeHtmlEntities	(nenhum)
+helpers.ts	decodeNumericCharacterReferences	(nenhum)
+helpers.ts	cleanUrl	(nenhum)
+helpers.ts	splitCells	(nenhum)
+helpers.ts	rtrim	(nenhum)
+helpers.ts	trimTrailingBlankLines	(nenhum)
+helpers.ts	normalizeLabel	(nenhum)
+helpers.ts	findClosingBracket	(nenhum)
+helpers.ts	scanLastPossibleEmStrongDelClosers	(nenhum)
+helpers.ts	beginEmStrongDelCloserScan	emStrongDelCloserHintStacks
+helpers.ts	endEmStrongDelCloserScan	emStrongDelCloserHintStacks
+helpers.ts	cachedLastPossibleEmStrongCloserIndex	emStrongDelCloserHintStacks
+helpers.ts	cachedLastPossibleDelCloserIndex	emStrongDelCloserHintStacks
+helpers.ts	expandTabs	(nenhum)
+marked.ts	marked	markedInstance
+marked.ts	marked.setOptions	markedInstance
+marked.ts	useExtension	markedInstance
+marked.ts	marked.walkTokens	markedInstance
+rules.ts	cachedIndentRegex	(nenhum)
+rules.ts	edit	other
+rules.ts	createParagraph	_htmlInterrupt, _paragraph, hr

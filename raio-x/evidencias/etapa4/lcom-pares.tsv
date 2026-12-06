@@ -1,0 +1,770 @@
+unidade	metodo1	metodo2	atributos_em_comum	disjuntos (conta no LCOM)
+_Hooks	preprocess	postprocess	-	sim
+_Hooks	preprocess	processAllTokens	-	sim
+_Hooks	preprocess	emStrongMask	-	sim
+_Hooks	preprocess	provideLexer	-	sim
+_Hooks	preprocess	provideParser	-	sim
+_Hooks	postprocess	processAllTokens	-	sim
+_Hooks	postprocess	emStrongMask	-	sim
+_Hooks	postprocess	provideLexer	-	sim
+_Hooks	postprocess	provideParser	-	sim
+_Hooks	processAllTokens	emStrongMask	-	sim
+_Hooks	processAllTokens	provideLexer	-	sim
+_Hooks	processAllTokens	provideParser	-	sim
+_Hooks	emStrongMask	provideLexer	-	sim
+_Hooks	emStrongMask	provideParser	-	sim
+_Hooks	provideLexer	provideParser	block	não
+Marked	walkTokens	use	defaults	não
+Marked	walkTokens	lexer	defaults	não
+Marked	walkTokens	parser	defaults	não
+Marked	walkTokens	parseMarkdown	defaults	não
+Marked	walkTokens	onError	-	sim
+Marked	use	lexer	defaults	não
+Marked	use	parser	defaults	não
+Marked	use	parseMarkdown	defaults	não
+Marked	use	onError	-	sim
+Marked	lexer	parser	defaults	não
+Marked	lexer	parseMarkdown	defaults	não
+Marked	lexer	onError	-	sim
+Marked	parser	parseMarkdown	defaults	não
+Marked	parser	onError	-	sim
+Marked	parseMarkdown	onError	-	sim
+_Lexer	lex (estático)	lexInline (estático)	-	sim
+_Lexer	lex (estático)	lex	-	sim
+_Lexer	lex (estático)	blockTokens	-	sim
+_Lexer	lex (estático)	inline	-	sim
+_Lexer	lex (estático)	linkInText	-	sim
+_Lexer	lex (estático)	inlineTokens	-	sim
+_Lexer	lex (estático)	#inlineTokensInner	-	sim
+_Lexer	lex (estático)	#tokenizeInlines	-	sim
+_Lexer	lex (estático)	#maskBlocks	-	sim
+_Lexer	lex (estático)	#maskSrc	-	sim
+_Lexer	lex (estático)	infiniteLoopError	-	sim
+_Lexer	lexInline (estático)	lex	-	sim
+_Lexer	lexInline (estático)	blockTokens	-	sim
+_Lexer	lexInline (estático)	inline	-	sim
+_Lexer	lexInline (estático)	linkInText	-	sim
+_Lexer	lexInline (estático)	inlineTokens	-	sim
+_Lexer	lexInline (estático)	#inlineTokensInner	-	sim
+_Lexer	lexInline (estático)	#tokenizeInlines	-	sim
+_Lexer	lexInline (estático)	#maskBlocks	-	sim
+_Lexer	lexInline (estático)	#maskSrc	-	sim
+_Lexer	lexInline (estático)	infiniteLoopError	-	sim
+_Lexer	lex	blockTokens	inlineQueue, state, tokens	não
+_Lexer	lex	inline	inlineQueue	não
+_Lexer	lex	linkInText	tokens	não
+_Lexer	lex	inlineTokens	state	não
+_Lexer	lex	#inlineTokensInner	-	sim
+_Lexer	lex	#tokenizeInlines	state, tokens	não
+_Lexer	lex	#maskBlocks	-	sim
+_Lexer	lex	#maskSrc	tokens	não
+_Lexer	lex	infiniteLoopError	-	sim
+_Lexer	blockTokens	inline	inlineQueue	não
+_Lexer	blockTokens	linkInText	tokenizer, tokens	não
+_Lexer	blockTokens	inlineTokens	state, tokenizer	não
+_Lexer	blockTokens	#inlineTokensInner	options, tokenizer	não
+_Lexer	blockTokens	#tokenizeInlines	options, state, tokenizer, tokens	não
+_Lexer	blockTokens	#maskBlocks	tokenizer	não
+_Lexer	blockTokens	#maskSrc	options, tokenizer, tokens	não
+_Lexer	blockTokens	infiniteLoopError	options	não
+_Lexer	inline	linkInText	-	sim
+_Lexer	inline	inlineTokens	-	sim
+_Lexer	inline	#inlineTokensInner	-	sim
+_Lexer	inline	#tokenizeInlines	-	sim
+_Lexer	inline	#maskBlocks	-	sim
+_Lexer	inline	#maskSrc	-	sim
+_Lexer	inline	infiniteLoopError	-	sim
+_Lexer	linkInText	inlineTokens	tokenizer	não
+_Lexer	linkInText	#inlineTokensInner	tokenizer	não
+_Lexer	linkInText	#tokenizeInlines	tokenizer, tokens	não
+_Lexer	linkInText	#maskBlocks	tokenizer	não
+_Lexer	linkInText	#maskSrc	tokenizer, tokens	não
+_Lexer	linkInText	infiniteLoopError	-	sim
+_Lexer	inlineTokens	#inlineTokensInner	tokenizer	não
+_Lexer	inlineTokens	#tokenizeInlines	state, tokenizer	não
+_Lexer	inlineTokens	#maskBlocks	tokenizer	não
+_Lexer	inlineTokens	#maskSrc	tokenizer	não
+_Lexer	inlineTokens	infiniteLoopError	-	sim
+_Lexer	#inlineTokensInner	#tokenizeInlines	options, tokenizer	não
+_Lexer	#inlineTokensInner	#maskBlocks	tokenizer	não
+_Lexer	#inlineTokensInner	#maskSrc	options, tokenizer	não
+_Lexer	#inlineTokensInner	infiniteLoopError	options	não
+_Lexer	#tokenizeInlines	#maskBlocks	tokenizer	não
+_Lexer	#tokenizeInlines	#maskSrc	options, tokenizer, tokens	não
+_Lexer	#tokenizeInlines	infiniteLoopError	options	não
+_Lexer	#maskBlocks	#maskSrc	tokenizer	não
+_Lexer	#maskBlocks	infiniteLoopError	-	sim
+_Lexer	#maskSrc	infiniteLoopError	options	não
+_Parser	parse (estático)	parseInline (estático)	-	sim
+_Parser	parse (estático)	parse	-	sim
+_Parser	parse (estático)	parseInline	-	sim
+_Parser	parseInline (estático)	parse	-	sim
+_Parser	parseInline (estático)	parseInline	-	sim
+_Parser	parse	parseInline	options, renderer	não
+_Renderer	space	code	-	sim
+_Renderer	space	blockquote	-	sim
+_Renderer	space	html	-	sim
+_Renderer	space	def	-	sim
+_Renderer	space	heading	-	sim
+_Renderer	space	hr	-	sim
+_Renderer	space	list	-	sim
+_Renderer	space	listitem	-	sim
+_Renderer	space	checkbox	-	sim
+_Renderer	space	paragraph	-	sim
+_Renderer	space	table	-	sim
+_Renderer	space	tablerow	-	sim
+_Renderer	space	tablecell	-	sim
+_Renderer	space	strong	-	sim
+_Renderer	space	em	-	sim
+_Renderer	space	codespan	-	sim
+_Renderer	space	br	-	sim
+_Renderer	space	del	-	sim
+_Renderer	space	link	-	sim
+_Renderer	space	image	-	sim
+_Renderer	space	text	-	sim
+_Renderer	code	blockquote	-	sim
+_Renderer	code	html	-	sim
+_Renderer	code	def	-	sim
+_Renderer	code	heading	-	sim
+_Renderer	code	hr	-	sim
+_Renderer	code	list	-	sim
+_Renderer	code	listitem	-	sim
+_Renderer	code	checkbox	-	sim
+_Renderer	code	paragraph	-	sim
+_Renderer	code	table	-	sim
+_Renderer	code	tablerow	-	sim
+_Renderer	code	tablecell	-	sim
+_Renderer	code	strong	-	sim
+_Renderer	code	em	-	sim
+_Renderer	code	codespan	-	sim
+_Renderer	code	br	-	sim
+_Renderer	code	del	-	sim
+_Renderer	code	link	-	sim
+_Renderer	code	image	-	sim
+_Renderer	code	text	-	sim
+_Renderer	blockquote	html	-	sim
+_Renderer	blockquote	def	-	sim
+_Renderer	blockquote	heading	parser	não
+_Renderer	blockquote	hr	-	sim
+_Renderer	blockquote	list	-	sim
+_Renderer	blockquote	listitem	parser	não
+_Renderer	blockquote	checkbox	-	sim
+_Renderer	blockquote	paragraph	parser	não
+_Renderer	blockquote	table	-	sim
+_Renderer	blockquote	tablerow	-	sim
+_Renderer	blockquote	tablecell	parser	não
+_Renderer	blockquote	strong	parser	não
+_Renderer	blockquote	em	parser	não
+_Renderer	blockquote	codespan	-	sim
+_Renderer	blockquote	br	-	sim
+_Renderer	blockquote	del	parser	não
+_Renderer	blockquote	link	parser	não
+_Renderer	blockquote	image	parser	não
+_Renderer	blockquote	text	parser	não
+_Renderer	html	def	-	sim
+_Renderer	html	heading	-	sim
+_Renderer	html	hr	-	sim
+_Renderer	html	list	-	sim
+_Renderer	html	listitem	-	sim
+_Renderer	html	checkbox	-	sim
+_Renderer	html	paragraph	-	sim
+_Renderer	html	table	-	sim
+_Renderer	html	tablerow	-	sim
+_Renderer	html	tablecell	-	sim
+_Renderer	html	strong	-	sim
+_Renderer	html	em	-	sim
+_Renderer	html	codespan	-	sim
+_Renderer	html	br	-	sim
+_Renderer	html	del	-	sim
+_Renderer	html	link	-	sim
+_Renderer	html	image	-	sim
+_Renderer	html	text	-	sim
+_Renderer	def	heading	-	sim
+_Renderer	def	hr	-	sim
+_Renderer	def	list	-	sim
+_Renderer	def	listitem	-	sim
+_Renderer	def	checkbox	-	sim
+_Renderer	def	paragraph	-	sim
+_Renderer	def	table	-	sim
+_Renderer	def	tablerow	-	sim
+_Renderer	def	tablecell	-	sim
+_Renderer	def	strong	-	sim
+_Renderer	def	em	-	sim
+_Renderer	def	codespan	-	sim
+_Renderer	def	br	-	sim
+_Renderer	def	del	-	sim
+_Renderer	def	link	-	sim
+_Renderer	def	image	-	sim
+_Renderer	def	text	-	sim
+_Renderer	heading	hr	-	sim
+_Renderer	heading	list	-	sim
+_Renderer	heading	listitem	parser	não
+_Renderer	heading	checkbox	-	sim
+_Renderer	heading	paragraph	parser	não
+_Renderer	heading	table	-	sim
+_Renderer	heading	tablerow	-	sim
+_Renderer	heading	tablecell	parser	não
+_Renderer	heading	strong	parser	não
+_Renderer	heading	em	parser	não
+_Renderer	heading	codespan	-	sim
+_Renderer	heading	br	-	sim
+_Renderer	heading	del	parser	não
+_Renderer	heading	link	parser	não
+_Renderer	heading	image	parser	não
+_Renderer	heading	text	parser	não
+_Renderer	hr	list	-	sim
+_Renderer	hr	listitem	-	sim
+_Renderer	hr	checkbox	-	sim
+_Renderer	hr	paragraph	-	sim
+_Renderer	hr	table	-	sim
+_Renderer	hr	tablerow	-	sim
+_Renderer	hr	tablecell	-	sim
+_Renderer	hr	strong	-	sim
+_Renderer	hr	em	-	sim
+_Renderer	hr	codespan	-	sim
+_Renderer	hr	br	-	sim
+_Renderer	hr	del	-	sim
+_Renderer	hr	link	-	sim
+_Renderer	hr	image	-	sim
+_Renderer	hr	text	-	sim
+_Renderer	list	listitem	-	sim
+_Renderer	list	checkbox	-	sim
+_Renderer	list	paragraph	-	sim
+_Renderer	list	table	-	sim
+_Renderer	list	tablerow	-	sim
+_Renderer	list	tablecell	-	sim
+_Renderer	list	strong	-	sim
+_Renderer	list	em	-	sim
+_Renderer	list	codespan	-	sim
+_Renderer	list	br	-	sim
+_Renderer	list	del	-	sim
+_Renderer	list	link	-	sim
+_Renderer	list	image	-	sim
+_Renderer	list	text	-	sim
+_Renderer	listitem	checkbox	-	sim
+_Renderer	listitem	paragraph	parser	não
+_Renderer	listitem	table	-	sim
+_Renderer	listitem	tablerow	-	sim
+_Renderer	listitem	tablecell	parser	não
+_Renderer	listitem	strong	parser	não
+_Renderer	listitem	em	parser	não
+_Renderer	listitem	codespan	-	sim
+_Renderer	listitem	br	-	sim
+_Renderer	listitem	del	parser	não
+_Renderer	listitem	link	parser	não
+_Renderer	listitem	image	parser	não
+_Renderer	listitem	text	parser	não
+_Renderer	checkbox	paragraph	-	sim
+_Renderer	checkbox	table	-	sim
+_Renderer	checkbox	tablerow	-	sim
+_Renderer	checkbox	tablecell	-	sim
+_Renderer	checkbox	strong	-	sim
+_Renderer	checkbox	em	-	sim
+_Renderer	checkbox	codespan	-	sim
+_Renderer	checkbox	br	-	sim
+_Renderer	checkbox	del	-	sim
+_Renderer	checkbox	link	-	sim
+_Renderer	checkbox	image	-	sim
+_Renderer	checkbox	text	-	sim
+_Renderer	paragraph	table	-	sim
+_Renderer	paragraph	tablerow	-	sim
+_Renderer	paragraph	tablecell	parser	não
+_Renderer	paragraph	strong	parser	não
+_Renderer	paragraph	em	parser	não
+_Renderer	paragraph	codespan	-	sim
+_Renderer	paragraph	br	-	sim
+_Renderer	paragraph	del	parser	não
+_Renderer	paragraph	link	parser	não
+_Renderer	paragraph	image	parser	não
+_Renderer	paragraph	text	parser	não
+_Renderer	table	tablerow	-	sim
+_Renderer	table	tablecell	-	sim
+_Renderer	table	strong	-	sim
+_Renderer	table	em	-	sim
+_Renderer	table	codespan	-	sim
+_Renderer	table	br	-	sim
+_Renderer	table	del	-	sim
+_Renderer	table	link	-	sim
+_Renderer	table	image	-	sim
+_Renderer	table	text	-	sim
+_Renderer	tablerow	tablecell	-	sim
+_Renderer	tablerow	strong	-	sim
+_Renderer	tablerow	em	-	sim
+_Renderer	tablerow	codespan	-	sim
+_Renderer	tablerow	br	-	sim
+_Renderer	tablerow	del	-	sim
+_Renderer	tablerow	link	-	sim
+_Renderer	tablerow	image	-	sim
+_Renderer	tablerow	text	-	sim
+_Renderer	tablecell	strong	parser	não
+_Renderer	tablecell	em	parser	não
+_Renderer	tablecell	codespan	-	sim
+_Renderer	tablecell	br	-	sim
+_Renderer	tablecell	del	parser	não
+_Renderer	tablecell	link	parser	não
+_Renderer	tablecell	image	parser	não
+_Renderer	tablecell	text	parser	não
+_Renderer	strong	em	parser	não
+_Renderer	strong	codespan	-	sim
+_Renderer	strong	br	-	sim
+_Renderer	strong	del	parser	não
+_Renderer	strong	link	parser	não
+_Renderer	strong	image	parser	não
+_Renderer	strong	text	parser	não
+_Renderer	em	codespan	-	sim
+_Renderer	em	br	-	sim
+_Renderer	em	del	parser	não
+_Renderer	em	link	parser	não
+_Renderer	em	image	parser	não
+_Renderer	em	text	parser	não
+_Renderer	codespan	br	-	sim
+_Renderer	codespan	del	-	sim
+_Renderer	codespan	link	-	sim
+_Renderer	codespan	image	-	sim
+_Renderer	codespan	text	-	sim
+_Renderer	br	del	-	sim
+_Renderer	br	link	-	sim
+_Renderer	br	image	-	sim
+_Renderer	br	text	-	sim
+_Renderer	del	link	parser	não
+_Renderer	del	image	parser	não
+_Renderer	del	text	parser	não
+_Renderer	link	image	parser	não
+_Renderer	link	text	parser	não
+_Renderer	image	text	parser	não
+_TextRenderer	strong	em	parser	não
+_TextRenderer	strong	codespan	-	sim
+_TextRenderer	strong	del	parser	não
+_TextRenderer	strong	html	-	sim
+_TextRenderer	strong	text	-	sim
+_TextRenderer	strong	link	parser	não
+_TextRenderer	strong	image	parser	não
+_TextRenderer	strong	br	-	sim
+_TextRenderer	strong	checkbox	-	sim
+_TextRenderer	em	codespan	-	sim
+_TextRenderer	em	del	parser	não
+_TextRenderer	em	html	-	sim
+_TextRenderer	em	text	-	sim
+_TextRenderer	em	link	parser	não
+_TextRenderer	em	image	parser	não
+_TextRenderer	em	br	-	sim
+_TextRenderer	em	checkbox	-	sim
+_TextRenderer	codespan	del	-	sim
+_TextRenderer	codespan	html	-	sim
+_TextRenderer	codespan	text	-	sim
+_TextRenderer	codespan	link	-	sim
+_TextRenderer	codespan	image	-	sim
+_TextRenderer	codespan	br	-	sim
+_TextRenderer	codespan	checkbox	-	sim
+_TextRenderer	del	html	-	sim
+_TextRenderer	del	text	-	sim
+_TextRenderer	del	link	parser	não
+_TextRenderer	del	image	parser	não
+_TextRenderer	del	br	-	sim
+_TextRenderer	del	checkbox	-	sim
+_TextRenderer	html	text	-	sim
+_TextRenderer	html	link	-	sim
+_TextRenderer	html	image	-	sim
+_TextRenderer	html	br	-	sim
+_TextRenderer	html	checkbox	-	sim
+_TextRenderer	text	link	-	sim
+_TextRenderer	text	image	-	sim
+_TextRenderer	text	br	-	sim
+_TextRenderer	text	checkbox	-	sim
+_TextRenderer	link	image	parser	não
+_TextRenderer	link	br	-	sim
+_TextRenderer	link	checkbox	-	sim
+_TextRenderer	image	br	-	sim
+_TextRenderer	image	checkbox	-	sim
+_TextRenderer	br	checkbox	-	sim
+_Tokenizer	space	code	rules	não
+_Tokenizer	space	fences	rules	não
+_Tokenizer	space	heading	rules	não
+_Tokenizer	space	hr	rules	não
+_Tokenizer	space	blockquote	rules	não
+_Tokenizer	space	list	rules	não
+_Tokenizer	space	html	rules	não
+_Tokenizer	space	def	rules	não
+_Tokenizer	space	table	rules	não
+_Tokenizer	space	lheading	rules	não
+_Tokenizer	space	paragraph	rules	não
+_Tokenizer	space	text	rules	não
+_Tokenizer	space	escape	rules	não
+_Tokenizer	space	tag	rules	não
+_Tokenizer	space	link	rules	não
+_Tokenizer	space	reflink	rules	não
+_Tokenizer	space	emStrong	rules	não
+_Tokenizer	space	codespan	rules	não
+_Tokenizer	space	br	rules	não
+_Tokenizer	space	del	rules	não
+_Tokenizer	space	autolink	rules	não
+_Tokenizer	space	url	rules	não
+_Tokenizer	space	inlineText	rules	não
+_Tokenizer	code	fences	rules	não
+_Tokenizer	code	heading	options, rules	não
+_Tokenizer	code	hr	rules	não
+_Tokenizer	code	blockquote	rules	não
+_Tokenizer	code	list	options, rules	não
+_Tokenizer	code	html	rules	não
+_Tokenizer	code	def	rules	não
+_Tokenizer	code	table	rules	não
+_Tokenizer	code	lheading	rules	não
+_Tokenizer	code	paragraph	rules	não
+_Tokenizer	code	text	rules	não
+_Tokenizer	code	escape	rules	não
+_Tokenizer	code	tag	rules	não
+_Tokenizer	code	link	options, rules	não
+_Tokenizer	code	reflink	options, rules	não
+_Tokenizer	code	emStrong	options, rules	não
+_Tokenizer	code	codespan	rules	não
+_Tokenizer	code	br	rules	não
+_Tokenizer	code	del	rules	não
+_Tokenizer	code	autolink	rules	não
+_Tokenizer	code	url	rules	não
+_Tokenizer	code	inlineText	rules	não
+_Tokenizer	fences	heading	rules	não
+_Tokenizer	fences	hr	rules	não
+_Tokenizer	fences	blockquote	rules	não
+_Tokenizer	fences	list	rules	não
+_Tokenizer	fences	html	rules	não
+_Tokenizer	fences	def	rules	não
+_Tokenizer	fences	table	rules	não
+_Tokenizer	fences	lheading	rules	não
+_Tokenizer	fences	paragraph	rules	não
+_Tokenizer	fences	text	rules	não
+_Tokenizer	fences	escape	rules	não
+_Tokenizer	fences	tag	rules	não
+_Tokenizer	fences	link	rules	não
+_Tokenizer	fences	reflink	rules	não
+_Tokenizer	fences	emStrong	rules	não
+_Tokenizer	fences	codespan	rules	não
+_Tokenizer	fences	br	rules	não
+_Tokenizer	fences	del	rules	não
+_Tokenizer	fences	autolink	rules	não
+_Tokenizer	fences	url	rules	não
+_Tokenizer	fences	inlineText	rules	não
+_Tokenizer	heading	hr	rules	não
+_Tokenizer	heading	blockquote	lexer, rules	não
+_Tokenizer	heading	list	lexer, options, rules	não
+_Tokenizer	heading	html	lexer, rules	não
+_Tokenizer	heading	def	rules	não
+_Tokenizer	heading	table	lexer, rules	não
+_Tokenizer	heading	lheading	lexer, rules	não
+_Tokenizer	heading	paragraph	lexer, rules	não
+_Tokenizer	heading	text	lexer, rules	não
+_Tokenizer	heading	escape	rules	não
+_Tokenizer	heading	tag	lexer, rules	não
+_Tokenizer	heading	link	lexer, options, rules	não
+_Tokenizer	heading	reflink	lexer, options, rules	não
+_Tokenizer	heading	emStrong	lexer, options, rules	não
+_Tokenizer	heading	codespan	rules	não
+_Tokenizer	heading	br	rules	não
+_Tokenizer	heading	del	lexer, rules	não
+_Tokenizer	heading	autolink	rules	não
+_Tokenizer	heading	url	rules	não
+_Tokenizer	heading	inlineText	lexer, rules	não
+_Tokenizer	hr	blockquote	rules	não
+_Tokenizer	hr	list	rules	não
+_Tokenizer	hr	html	rules	não
+_Tokenizer	hr	def	rules	não
+_Tokenizer	hr	table	rules	não
+_Tokenizer	hr	lheading	rules	não
+_Tokenizer	hr	paragraph	rules	não
+_Tokenizer	hr	text	rules	não
+_Tokenizer	hr	escape	rules	não
+_Tokenizer	hr	tag	rules	não
+_Tokenizer	hr	link	rules	não
+_Tokenizer	hr	reflink	rules	não
+_Tokenizer	hr	emStrong	rules	não
+_Tokenizer	hr	codespan	rules	não
+_Tokenizer	hr	br	rules	não
+_Tokenizer	hr	del	rules	não
+_Tokenizer	hr	autolink	rules	não
+_Tokenizer	hr	url	rules	não
+_Tokenizer	hr	inlineText	rules	não
+_Tokenizer	blockquote	list	lexer, rules	não
+_Tokenizer	blockquote	html	lexer, rules	não
+_Tokenizer	blockquote	def	rules	não
+_Tokenizer	blockquote	table	lexer, rules	não
+_Tokenizer	blockquote	lheading	lexer, rules	não
+_Tokenizer	blockquote	paragraph	lexer, rules	não
+_Tokenizer	blockquote	text	lexer, rules	não
+_Tokenizer	blockquote	escape	rules	não
+_Tokenizer	blockquote	tag	lexer, rules	não
+_Tokenizer	blockquote	link	lexer, rules	não
+_Tokenizer	blockquote	reflink	lexer, rules	não
+_Tokenizer	blockquote	emStrong	lexer, rules	não
+_Tokenizer	blockquote	codespan	rules	não
+_Tokenizer	blockquote	br	rules	não
+_Tokenizer	blockquote	del	lexer, rules	não
+_Tokenizer	blockquote	autolink	rules	não
+_Tokenizer	blockquote	url	rules	não
+_Tokenizer	blockquote	inlineText	lexer, rules	não
+_Tokenizer	list	html	lexer, rules	não
+_Tokenizer	list	def	rules	não
+_Tokenizer	list	table	lexer, rules	não
+_Tokenizer	list	lheading	lexer, rules	não
+_Tokenizer	list	paragraph	lexer, rules	não
+_Tokenizer	list	text	lexer, rules	não
+_Tokenizer	list	escape	rules	não
+_Tokenizer	list	tag	lexer, rules	não
+_Tokenizer	list	link	lexer, options, rules	não
+_Tokenizer	list	reflink	lexer, options, rules	não
+_Tokenizer	list	emStrong	lexer, options, rules	não
+_Tokenizer	list	codespan	rules	não
+_Tokenizer	list	br	rules	não
+_Tokenizer	list	del	lexer, rules	não
+_Tokenizer	list	autolink	rules	não
+_Tokenizer	list	url	rules	não
+_Tokenizer	list	inlineText	lexer, rules	não
+_Tokenizer	html	def	rules	não
+_Tokenizer	html	table	lexer, rules	não
+_Tokenizer	html	lheading	lexer, rules	não
+_Tokenizer	html	paragraph	lexer, rules	não
+_Tokenizer	html	text	lexer, rules	não
+_Tokenizer	html	escape	rules	não
+_Tokenizer	html	tag	lexer, rules	não
+_Tokenizer	html	link	lexer, rules	não
+_Tokenizer	html	reflink	lexer, rules	não
+_Tokenizer	html	emStrong	lexer, rules	não
+_Tokenizer	html	codespan	rules	não
+_Tokenizer	html	br	rules	não
+_Tokenizer	html	del	lexer, rules	não
+_Tokenizer	html	autolink	rules	não
+_Tokenizer	html	url	rules	não
+_Tokenizer	html	inlineText	lexer, rules	não
+_Tokenizer	def	table	rules	não
+_Tokenizer	def	lheading	rules	não
+_Tokenizer	def	paragraph	rules	não
+_Tokenizer	def	text	rules	não
+_Tokenizer	def	escape	rules	não
+_Tokenizer	def	tag	rules	não
+_Tokenizer	def	link	rules	não
+_Tokenizer	def	reflink	rules	não
+_Tokenizer	def	emStrong	rules	não
+_Tokenizer	def	codespan	rules	não
+_Tokenizer	def	br	rules	não
+_Tokenizer	def	del	rules	não
+_Tokenizer	def	autolink	rules	não
+_Tokenizer	def	url	rules	não
+_Tokenizer	def	inlineText	rules	não
+_Tokenizer	table	lheading	lexer, rules	não
+_Tokenizer	table	paragraph	lexer, rules	não
+_Tokenizer	table	text	lexer, rules	não
+_Tokenizer	table	escape	rules	não
+_Tokenizer	table	tag	lexer, rules	não
+_Tokenizer	table	link	lexer, rules	não
+_Tokenizer	table	reflink	lexer, rules	não
+_Tokenizer	table	emStrong	lexer, rules	não
+_Tokenizer	table	codespan	rules	não
+_Tokenizer	table	br	rules	não
+_Tokenizer	table	del	lexer, rules	não
+_Tokenizer	table	autolink	rules	não
+_Tokenizer	table	url	rules	não
+_Tokenizer	table	inlineText	lexer, rules	não
+_Tokenizer	lheading	paragraph	lexer, rules	não
+_Tokenizer	lheading	text	lexer, rules	não
+_Tokenizer	lheading	escape	rules	não
+_Tokenizer	lheading	tag	lexer, rules	não
+_Tokenizer	lheading	link	lexer, rules	não
+_Tokenizer	lheading	reflink	lexer, rules	não
+_Tokenizer	lheading	emStrong	lexer, rules	não
+_Tokenizer	lheading	codespan	rules	não
+_Tokenizer	lheading	br	rules	não
+_Tokenizer	lheading	del	lexer, rules	não
+_Tokenizer	lheading	autolink	rules	não
+_Tokenizer	lheading	url	rules	não
+_Tokenizer	lheading	inlineText	lexer, rules	não
+_Tokenizer	paragraph	text	lexer, rules	não
+_Tokenizer	paragraph	escape	rules	não
+_Tokenizer	paragraph	tag	lexer, rules	não
+_Tokenizer	paragraph	link	lexer, rules	não
+_Tokenizer	paragraph	reflink	lexer, rules	não
+_Tokenizer	paragraph	emStrong	lexer, rules	não
+_Tokenizer	paragraph	codespan	rules	não
+_Tokenizer	paragraph	br	rules	não
+_Tokenizer	paragraph	del	lexer, rules	não
+_Tokenizer	paragraph	autolink	rules	não
+_Tokenizer	paragraph	url	rules	não
+_Tokenizer	paragraph	inlineText	lexer, rules	não
+_Tokenizer	text	escape	rules	não
+_Tokenizer	text	tag	lexer, rules	não
+_Tokenizer	text	link	lexer, rules	não
+_Tokenizer	text	reflink	lexer, rules	não
+_Tokenizer	text	emStrong	lexer, rules	não
+_Tokenizer	text	codespan	rules	não
+_Tokenizer	text	br	rules	não
+_Tokenizer	text	del	lexer, rules	não
+_Tokenizer	text	autolink	rules	não
+_Tokenizer	text	url	rules	não
+_Tokenizer	text	inlineText	lexer, rules	não
+_Tokenizer	escape	tag	rules	não
+_Tokenizer	escape	link	rules	não
+_Tokenizer	escape	reflink	rules	não
+_Tokenizer	escape	emStrong	rules	não
+_Tokenizer	escape	codespan	rules	não
+_Tokenizer	escape	br	rules	não
+_Tokenizer	escape	del	rules	não
+_Tokenizer	escape	autolink	rules	não
+_Tokenizer	escape	url	rules	não
+_Tokenizer	escape	inlineText	rules	não
+_Tokenizer	tag	link	lexer, rules	não
+_Tokenizer	tag	reflink	lexer, rules	não
+_Tokenizer	tag	emStrong	lexer, rules	não
+_Tokenizer	tag	codespan	rules	não
+_Tokenizer	tag	br	rules	não
+_Tokenizer	tag	del	lexer, rules	não
+_Tokenizer	tag	autolink	rules	não
+_Tokenizer	tag	url	rules	não
+_Tokenizer	tag	inlineText	lexer, rules	não
+_Tokenizer	link	reflink	lexer, options, rules	não
+_Tokenizer	link	emStrong	lexer, options, rules	não
+_Tokenizer	link	codespan	rules	não
+_Tokenizer	link	br	rules	não
+_Tokenizer	link	del	lexer, rules	não
+_Tokenizer	link	autolink	rules	não
+_Tokenizer	link	url	rules	não
+_Tokenizer	link	inlineText	lexer, rules	não
+_Tokenizer	reflink	emStrong	lexer, options, rules	não
+_Tokenizer	reflink	codespan	rules	não
+_Tokenizer	reflink	br	rules	não
+_Tokenizer	reflink	del	lexer, rules	não
+_Tokenizer	reflink	autolink	rules	não
+_Tokenizer	reflink	url	rules	não
+_Tokenizer	reflink	inlineText	lexer, rules	não
+_Tokenizer	emStrong	codespan	rules	não
+_Tokenizer	emStrong	br	rules	não
+_Tokenizer	emStrong	del	lexer, rules	não
+_Tokenizer	emStrong	autolink	rules	não
+_Tokenizer	emStrong	url	rules	não
+_Tokenizer	emStrong	inlineText	lexer, rules	não
+_Tokenizer	codespan	br	rules	não
+_Tokenizer	codespan	del	rules	não
+_Tokenizer	codespan	autolink	rules	não
+_Tokenizer	codespan	url	rules	não
+_Tokenizer	codespan	inlineText	rules	não
+_Tokenizer	br	del	rules	não
+_Tokenizer	br	autolink	rules	não
+_Tokenizer	br	url	rules	não
+_Tokenizer	br	inlineText	rules	não
+_Tokenizer	del	autolink	rules	não
+_Tokenizer	del	url	rules	não
+_Tokenizer	del	inlineText	lexer, rules	não
+_Tokenizer	autolink	url	rules	não
+_Tokenizer	autolink	inlineText	rules	não
+_Tokenizer	url	inlineText	rules	não
+defaults.ts	_getDefaults	changeDefaults	-	sim
+helpers.ts	getEscapeReplacement	escapeHtmlEntities	-	sim
+helpers.ts	getEscapeReplacement	decodeNumericCharacterReferences	-	sim
+helpers.ts	getEscapeReplacement	cleanUrl	-	sim
+helpers.ts	getEscapeReplacement	splitCells	-	sim
+helpers.ts	getEscapeReplacement	rtrim	-	sim
+helpers.ts	getEscapeReplacement	trimTrailingBlankLines	-	sim
+helpers.ts	getEscapeReplacement	normalizeLabel	-	sim
+helpers.ts	getEscapeReplacement	findClosingBracket	-	sim
+helpers.ts	getEscapeReplacement	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	getEscapeReplacement	beginEmStrongDelCloserScan	-	sim
+helpers.ts	getEscapeReplacement	endEmStrongDelCloserScan	-	sim
+helpers.ts	getEscapeReplacement	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	getEscapeReplacement	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	getEscapeReplacement	expandTabs	-	sim
+helpers.ts	escapeHtmlEntities	decodeNumericCharacterReferences	-	sim
+helpers.ts	escapeHtmlEntities	cleanUrl	-	sim
+helpers.ts	escapeHtmlEntities	splitCells	-	sim
+helpers.ts	escapeHtmlEntities	rtrim	-	sim
+helpers.ts	escapeHtmlEntities	trimTrailingBlankLines	-	sim
+helpers.ts	escapeHtmlEntities	normalizeLabel	-	sim
+helpers.ts	escapeHtmlEntities	findClosingBracket	-	sim
+helpers.ts	escapeHtmlEntities	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	escapeHtmlEntities	beginEmStrongDelCloserScan	-	sim
+helpers.ts	escapeHtmlEntities	endEmStrongDelCloserScan	-	sim
+helpers.ts	escapeHtmlEntities	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	escapeHtmlEntities	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	escapeHtmlEntities	expandTabs	-	sim
+helpers.ts	decodeNumericCharacterReferences	cleanUrl	-	sim
+helpers.ts	decodeNumericCharacterReferences	splitCells	-	sim
+helpers.ts	decodeNumericCharacterReferences	rtrim	-	sim
+helpers.ts	decodeNumericCharacterReferences	trimTrailingBlankLines	-	sim
+helpers.ts	decodeNumericCharacterReferences	normalizeLabel	-	sim
+helpers.ts	decodeNumericCharacterReferences	findClosingBracket	-	sim
+helpers.ts	decodeNumericCharacterReferences	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	decodeNumericCharacterReferences	beginEmStrongDelCloserScan	-	sim
+helpers.ts	decodeNumericCharacterReferences	endEmStrongDelCloserScan	-	sim
+helpers.ts	decodeNumericCharacterReferences	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	decodeNumericCharacterReferences	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	decodeNumericCharacterReferences	expandTabs	-	sim
+helpers.ts	cleanUrl	splitCells	-	sim
+helpers.ts	cleanUrl	rtrim	-	sim
+helpers.ts	cleanUrl	trimTrailingBlankLines	-	sim
+helpers.ts	cleanUrl	normalizeLabel	-	sim
+helpers.ts	cleanUrl	findClosingBracket	-	sim
+helpers.ts	cleanUrl	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	cleanUrl	beginEmStrongDelCloserScan	-	sim
+helpers.ts	cleanUrl	endEmStrongDelCloserScan	-	sim
+helpers.ts	cleanUrl	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	cleanUrl	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	cleanUrl	expandTabs	-	sim
+helpers.ts	splitCells	rtrim	-	sim
+helpers.ts	splitCells	trimTrailingBlankLines	-	sim
+helpers.ts	splitCells	normalizeLabel	-	sim
+helpers.ts	splitCells	findClosingBracket	-	sim
+helpers.ts	splitCells	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	splitCells	beginEmStrongDelCloserScan	-	sim
+helpers.ts	splitCells	endEmStrongDelCloserScan	-	sim
+helpers.ts	splitCells	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	splitCells	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	splitCells	expandTabs	-	sim
+helpers.ts	rtrim	trimTrailingBlankLines	-	sim
+helpers.ts	rtrim	normalizeLabel	-	sim
+helpers.ts	rtrim	findClosingBracket	-	sim
+helpers.ts	rtrim	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	rtrim	beginEmStrongDelCloserScan	-	sim
+helpers.ts	rtrim	endEmStrongDelCloserScan	-	sim
+helpers.ts	rtrim	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	rtrim	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	rtrim	expandTabs	-	sim
+helpers.ts	trimTrailingBlankLines	normalizeLabel	-	sim
+helpers.ts	trimTrailingBlankLines	findClosingBracket	-	sim
+helpers.ts	trimTrailingBlankLines	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	trimTrailingBlankLines	beginEmStrongDelCloserScan	-	sim
+helpers.ts	trimTrailingBlankLines	endEmStrongDelCloserScan	-	sim
+helpers.ts	trimTrailingBlankLines	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	trimTrailingBlankLines	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	trimTrailingBlankLines	expandTabs	-	sim
+helpers.ts	normalizeLabel	findClosingBracket	-	sim
+helpers.ts	normalizeLabel	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	normalizeLabel	beginEmStrongDelCloserScan	-	sim
+helpers.ts	normalizeLabel	endEmStrongDelCloserScan	-	sim
+helpers.ts	normalizeLabel	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	normalizeLabel	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	normalizeLabel	expandTabs	-	sim
+helpers.ts	findClosingBracket	scanLastPossibleEmStrongDelClosers	-	sim
+helpers.ts	findClosingBracket	beginEmStrongDelCloserScan	-	sim
+helpers.ts	findClosingBracket	endEmStrongDelCloserScan	-	sim
+helpers.ts	findClosingBracket	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	findClosingBracket	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	findClosingBracket	expandTabs	-	sim
+helpers.ts	scanLastPossibleEmStrongDelClosers	beginEmStrongDelCloserScan	-	sim
+helpers.ts	scanLastPossibleEmStrongDelClosers	endEmStrongDelCloserScan	-	sim
+helpers.ts	scanLastPossibleEmStrongDelClosers	cachedLastPossibleEmStrongCloserIndex	-	sim
+helpers.ts	scanLastPossibleEmStrongDelClosers	cachedLastPossibleDelCloserIndex	-	sim
+helpers.ts	scanLastPossibleEmStrongDelClosers	expandTabs	-	sim
+helpers.ts	beginEmStrongDelCloserScan	endEmStrongDelCloserScan	emStrongDelCloserHintStacks	não
+helpers.ts	beginEmStrongDelCloserScan	cachedLastPossibleEmStrongCloserIndex	emStrongDelCloserHintStacks	não
+helpers.ts	beginEmStrongDelCloserScan	cachedLastPossibleDelCloserIndex	emStrongDelCloserHintStacks	não
+helpers.ts	beginEmStrongDelCloserScan	expandTabs	-	sim
+helpers.ts	endEmStrongDelCloserScan	cachedLastPossibleEmStrongCloserIndex	emStrongDelCloserHintStacks	não
+helpers.ts	endEmStrongDelCloserScan	cachedLastPossibleDelCloserIndex	emStrongDelCloserHintStacks	não
+helpers.ts	endEmStrongDelCloserScan	expandTabs	-	sim
+helpers.ts	cachedLastPossibleEmStrongCloserIndex	cachedLastPossibleDelCloserIndex	emStrongDelCloserHintStacks	não
+helpers.ts	cachedLastPossibleEmStrongCloserIndex	expandTabs	-	sim
+helpers.ts	cachedLastPossibleDelCloserIndex	expandTabs	-	sim
+marked.ts	marked	marked.setOptions	markedInstance	não
+marked.ts	marked	useExtension	markedInstance	não
+marked.ts	marked	marked.walkTokens	markedInstance	não
+marked.ts	marked.setOptions	useExtension	markedInstance	não
+marked.ts	marked.setOptions	marked.walkTokens	markedInstance	não
+marked.ts	useExtension	marked.walkTokens	markedInstance	não
+rules.ts	cachedIndentRegex	edit	-	sim
+rules.ts	cachedIndentRegex	createParagraph	-	sim
+rules.ts	edit	createParagraph	-	sim

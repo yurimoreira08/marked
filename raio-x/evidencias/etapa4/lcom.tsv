@@ -1,0 +1,12 @@
+unidade	tipo	arquivo	metodos_considerados	atributos	pares	lcom	excluidos
+_Hooks	classe	Hooks.ts	6	4	15	14	constructor (construtor)
+Marked	classe	Instance.ts	6	10	15	5	constructor (construtor); setOptions (setter/getter pelo nome)
+_Lexer	classe	Lexer.ts	12	5	66	34	constructor (construtor); get get rules (estático) (acessor)
+_Parser	classe	Parser.ts	4	3	6	5	constructor (construtor)
+_Renderer	classe	Renderer.ts	22	2	231	176	constructor (construtor)
+_TextRenderer	classe	TextRenderer.ts	10	1	45	35	-
+_Tokenizer	classe	Tokenizer.ts	24	3	276	0	constructor (construtor)
+defaults.ts	módulo	defaults.ts	2	1	1	1	-
+helpers.ts	módulo	helpers.ts	15	2	105	99	-
+marked.ts	módulo	marked.ts	4	8	6	0	-
+rules.ts	módulo	rules.ts	3	79	3	3	-
