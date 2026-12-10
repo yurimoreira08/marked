@@ -1,0 +1,13 @@
+arquivo	comandos	comandos_cobertos	C0_%	decisoes	resultados	resultados_cobertos	C1_%	metodos	metodos_executados
+src/Hooks.ts	9	9	100.00	3	6	5	83.33	7	7
+src/Instance.ts	200	193	96.50	85	171	158	92.40	10	10
+src/Lexer.ts	352	335	95.17	120	240	219	91.25	14	12
+src/Parser.ts	92	82	89.13	18	57	49	85.96	3	3
+src/Renderer.ts	72	70	97.22	27	54	49	90.74	23	23
+src/TextRenderer.ts	10	8	80.00	5	10	5	50.00	10	8
+src/Tokenizer.ts	583	567	97.26	294	588	557	94.73	30	30
+src/defaults.ts	3	3	100.00	0	0	0		2	2
+src/helpers.ts	124	118	95.16	62	124	112	90.32	15	15
+src/marked.ts	33	33	100.00	0	0	0		2	2
+src/rules.ts	99	98	98.99	6	12	9	75.00	7	7
+TOTAL src/	1577	1516	96.13	620	1262	1163	92.16	123	119

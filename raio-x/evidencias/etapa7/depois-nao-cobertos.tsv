@@ -1,0 +1,161 @@
+arquivo	linha	metodo	criterio	tipo	resultado_nao_executado	codigo
+src/helpers.ts	45	decodeNumericCharacterReferences	C1	&&	avalia o lado direito	code >= 0xd800 && code <= 0xdfff
+src/helpers.ts	53	cleanUrl	C1	try/catch	entra no catch	try { href = encodeURI(href).replace(other.percentDecode, '%'); } catc
+src/helpers.ts	56	cleanUrl	C0	comando		return null;
+src/helpers.ts	113	rtrim	C1	if	verdadeiro	if (l === 0) { return ''; }
+src/helpers.ts	114	rtrim	C0	comando		return '';
+src/helpers.ts	125	rtrim	C1	if	verdadeiro	if (currChar !== c && invert) { suffLen++; } else { break; }
+src/helpers.ts	125	rtrim	C1	&&	curto-circuito	currChar !== c && invert
+src/helpers.ts	126	rtrim	C0	comando		suffLen++;
+src/helpers.ts	138	trimTrailingBlankLines	C1	&&	curto-circuito	end >= 0 && other.blankLine.test(lines[end])
+src/helpers.ts	238	scanLastPossibleEmStrongDelClosers	C1	&&	curto-circuito	j < len && src[j] === ch
+src/helpers.ts	278	endEmStrongDelCloserScan	C1	if	verdadeiro	if (!stack) { return; }
+src/helpers.ts	279	endEmStrongDelCloserScan	C0	comando		return;
+src/helpers.ts	294	cachedLastPossibleEmStrongCloserIndex	C1	if	falso	if (frame && frame.maskedSrc === maskedSrc) { return frame.lastPossibl
+src/helpers.ts	294	cachedLastPossibleEmStrongCloserIndex	C1	&&	curto-circuito	frame && frame.maskedSrc === maskedSrc
+src/helpers.ts	297	cachedLastPossibleEmStrongCloserIndex	C0	comando		return scanLastPossibleEmStrongDelClosers(maskedSrc).lastPossibleEmStr
+src/helpers.ts	307	cachedLastPossibleDelCloserIndex	C1	if	falso	if (frame && frame.maskedSrc === maskedSrc) { return frame.lastPossibl
+src/helpers.ts	307	cachedLastPossibleDelCloserIndex	C1	&&	curto-circuito	frame && frame.maskedSrc === maskedSrc
+src/helpers.ts	310	cachedLastPossibleDelCloserIndex	C0	comando		return scanLastPossibleEmStrongDelClosers(maskedSrc).lastPossibleDelCl
+src/Hooks.ts	12	_Hooks.constructor	C1	||	curto-circuito	options || _defaults
+src/Instance.ts	124	Marked.use	C1	if	verdadeiro	if (!ext.name) { throw new Error('extension name required'); }
+src/Instance.ts	125	Marked.use	C0	comando		throw new Error('extension name required');
+src/Instance.ts	143	Marked.use	C1	if	verdadeiro	if (!ext.level || (ext.level !== 'block' && ext.level !== 'inline')) {
+src/Instance.ts	143	Marked.use	C1	||	curto-circuito	!ext.level || (ext.level !== 'block' && ext.level !== 'inline')
+src/Instance.ts	144	Marked.use	C0	comando		throw new Error("extension level must be 'block' or 'inline'");
+src/Instance.ts	159	Marked.use	C1	if	falso	if (ext.level === 'inline') { if (extensions.startInline) { extensions
+src/Instance.ts	179	Marked.use	C1	if	verdadeiro	if (!(prop in renderer)) { throw new Error(`renderer '${prop}' does no
+src/Instance.ts	180	Marked.use	C0	comando		throw new Error(`renderer '${prop}' does not exist`);
+src/Instance.ts	195	Marked.use	C1	?:	verdadeiro	ret === false ? '' : ret ?? ''
+src/Instance.ts	203	Marked.use	C1	if	verdadeiro	if (!(prop in tokenizer)) { throw new Error(`tokenizer '${prop}' does 
+src/Instance.ts	204	Marked.use	C0	comando		throw new Error(`tokenizer '${prop}' does not exist`);
+src/Instance.ts	230	Marked.use	C1	if	verdadeiro	if (!(prop in hooks)) { throw new Error(`hook '${prop}' does not exist
+src/Instance.ts	231	Marked.use	C0	comando		throw new Error(`hook '${prop}' does not exist`);
+src/Instance.ts	267	Marked.use	C1	if	verdadeiro	if (ret === false) { ret = prevHook.apply(hooks, args); }
+src/Instance.ts	268	Marked.use	C0	comando		ret = prevHook.apply(hooks, args);
+src/Instance.ts	303	Marked.lexer	C1	??	curto-circuito	options ?? this.defaults
+src/Instance.ts	307	Marked.parser	C1	??	curto-circuito	options ?? this.defaults
+src/Instance.ts	330	parse	C1	||	curto-circuito	typeof src === 'undefined' || src === null
+src/Instance.ts	333	parse	C1	if	verdadeiro	if (typeof src !== 'string') { return throwError(new Error('marked(): 
+src/Instance.ts	334	parse	C0	comando		return throwError(new Error('marked(): input parameter is of type ' + 
+src/Lexer.ts	76	_Lexer.get rules	C0	comando		return { block, inline, };
+src/Lexer.ts	138	_Lexer.blockTokens	C1	if	falso	if (src.length < srcLength) { srcLength = src.length; } else { this.in
+src/Lexer.ts	141	_Lexer.blockTokens	C0	comando		this.infiniteLoopError(src.charCodeAt(0));
+src/Lexer.ts	142	_Lexer.blockTokens	C0	comando		break;
+src/Lexer.ts	274	_Lexer.blockTokens	C1	&&	curto-circuito	typeof tempStart === 'number' && tempStart >= 0
+src/Lexer.ts	303	_Lexer.blockTokens	C1	if	falso	if (token = this.tokenizer.text(src)) { src = src.substring(token.raw.
+src/Lexer.ts	307	_Lexer.blockTokens	C1	?:	falso	lastToken.raw.endsWith('\n') ? '' : '\n'
+src/Lexer.ts	317	_Lexer.blockTokens	C0	comando		if (src) { this.infiniteLoopError(src.charCodeAt(0)); break; }
+src/Lexer.ts	317	_Lexer.blockTokens	C1	if	verdadeiro	if (src) { this.infiniteLoopError(src.charCodeAt(0)); break; }
+src/Lexer.ts	317	_Lexer.blockTokens	C1	if	falso	if (src) { this.infiniteLoopError(src.charCodeAt(0)); break; }
+src/Lexer.ts	318	_Lexer.blockTokens	C0	comando		this.infiniteLoopError(src.charCodeAt(0));
+src/Lexer.ts	319	_Lexer.blockTokens	C0	comando		break;
+src/Lexer.ts	346	_Lexer.linkInText	C1	&&	curto-circuito	linkRule.test(match[0]) && text.charAt(match.index - 1) !== '!'
+src/Lexer.ts	354	_Lexer.linkInText	C1	if	verdadeiro	if (match0.charAt(0) === '!' || !Object.hasOwn(this.tokens.links, norm
+src/Lexer.ts	354	_Lexer.linkInText	C1	||	curto-circuito	match0.charAt(0) === '!' || !Object.hasOwn(this.tokens.links, normaliz
+src/Lexer.ts	355	_Lexer.linkInText	C0	comando		continue;
+src/Lexer.ts	358	_Lexer.linkInText	C1	if	verdadeiro	if (refStart > 1 && this.linkInText(match0.slice(1, refStart - 1))) { 
+src/Lexer.ts	358	_Lexer.linkInText	C1	&&	curto-circuito	refStart > 1 && this.linkInText(match0.slice(1, refStart - 1))
+src/Lexer.ts	359	_Lexer.linkInText	C0	comando		continue;
+src/Lexer.ts	420	_Lexer.#tokenizeInlines	C1	if	falso	if (src.length < srcLength) { srcLength = src.length; } else { this.in
+src/Lexer.ts	423	_Lexer.#tokenizeInlines	C0	comando		this.infiniteLoopError(src.charCodeAt(0));
+src/Lexer.ts	424	_Lexer.#tokenizeInlines	C0	comando		break;
+src/Lexer.ts	490	_Lexer.#tokenizeInlines	C1	&&	curto-circuito	runEnd < src.length && src.charCodeAt(runEnd) === firstChar.charCodeAt
+src/Lexer.ts	509	_Lexer.#tokenizeInlines	C1	&&	curto-circuito	runEnd < src.length && src.charCodeAt(runEnd) === 126
+src/Lexer.ts	584	_Lexer.#tokenizeInlines	C1	if	falso	if (token = this.tokenizer.inlineText(cutSrc)) { src = src.substring(t
+src/Lexer.ts	600	_Lexer.#tokenizeInlines	C0	comando		if (src) { this.infiniteLoopError(src.charCodeAt(0)); break; }
+src/Lexer.ts	600	_Lexer.#tokenizeInlines	C1	if	verdadeiro	if (src) { this.infiniteLoopError(src.charCodeAt(0)); break; }
+src/Lexer.ts	600	_Lexer.#tokenizeInlines	C1	if	falso	if (src) { this.infiniteLoopError(src.charCodeAt(0)); break; }
+src/Lexer.ts	601	_Lexer.#tokenizeInlines	C0	comando		this.infiniteLoopError(src.charCodeAt(0));
+src/Lexer.ts	602	_Lexer.#tokenizeInlines	C0	comando		break;
+src/Lexer.ts	623	_Lexer.#maskBlocks	C1	?:	verdadeiro	match[2] ? match[2].length : 0
+src/Lexer.ts	650	_Lexer.#maskSrc	C1	&&	curto-circuito	this.tokens.links && src.includes('[')
+src/Lexer.ts	700	_Lexer.infiniteLoopError	C0	comando		const errMsg = 'Infinite loop on byte: ' + byte;
+src/Lexer.ts	701	_Lexer.infiniteLoopError	C0	comando		if (this.options.silent) { console.error(errMsg); } else { throw new E
+src/Lexer.ts	701	_Lexer.infiniteLoopError	C1	if	verdadeiro	if (this.options.silent) { console.error(errMsg); } else { throw new E
+src/Lexer.ts	701	_Lexer.infiniteLoopError	C1	if	falso	if (this.options.silent) { console.error(errMsg); } else { throw new E
+src/Lexer.ts	702	_Lexer.infiniteLoopError	C0	comando		console.error(errMsg);
+src/Lexer.ts	704	_Lexer.infiniteLoopError	C0	comando		throw new Error(errMsg);
+src/Parser.ts	55	_Parser.parse	C1	??	avalia o lado direito	ret ?? ''
+src/Parser.ts	62	_Parser.parse	C1	switch	default	switch (token.type) { case 'space': { out += this.renderer.space(token
+src/Parser.ts	113	_Parser.parse	C0	comando		const errMsg = 'Token with "' + token.type + '" type was not found.';
+src/Parser.ts	114	_Parser.parse	C0	comando		if (this.options.silent) { console.error(errMsg); return '' as ParserO
+src/Parser.ts	114	_Parser.parse	C1	if	verdadeiro	if (this.options.silent) { console.error(errMsg); return '' as ParserO
+src/Parser.ts	114	_Parser.parse	C1	if	falso	if (this.options.silent) { console.error(errMsg); return '' as ParserO
+src/Parser.ts	115	_Parser.parse	C0	comando		console.error(errMsg);
+src/Parser.ts	116	_Parser.parse	C0	comando		return '' as ParserOutput;
+src/Parser.ts	118	_Parser.parse	C0	comando		throw new Error(errMsg);
+src/Parser.ts	141	_Parser.parseInline	C1	??	avalia o lado direito	ret ?? ''
+src/Parser.ts	148	_Parser.parseInline	C1	switch	default	switch (token.type) { case 'escape': { out += renderer.text(token); br
+src/Parser.ts	194	_Parser.parseInline	C0	comando		const errMsg = 'Token with "' + token.type + '" type was not found.';
+src/Parser.ts	195	_Parser.parseInline	C0	comando		if (this.options.silent) { console.error(errMsg); return '' as ParserO
+src/Parser.ts	195	_Parser.parseInline	C1	if	verdadeiro	if (this.options.silent) { console.error(errMsg); return '' as ParserO
+src/Parser.ts	195	_Parser.parseInline	C1	if	falso	if (this.options.silent) { console.error(errMsg); return '' as ParserO
+src/Parser.ts	196	_Parser.parseInline	C0	comando		console.error(errMsg);
+src/Parser.ts	197	_Parser.parseInline	C0	comando		return '' as ParserOutput;
+src/Parser.ts	199	_Parser.parseInline	C0	comando		throw new Error(errMsg);
+src/Renderer.ts	33	_Renderer.code	C1	?:	verdadeiro	escaped ? code : escapeHtmlEntities(code, true)
+src/Renderer.ts	40	_Renderer.code	C1	?:	verdadeiro	escaped ? code : escapeHtmlEntities(code, true)
+src/Renderer.ts	168	_Renderer.link	C1	if	verdadeiro	if (cleanHref === null) { return parsedText as RendererOutput; }
+src/Renderer.ts	169	_Renderer.link	C0	comando		return parsedText as RendererOutput;
+src/Renderer.ts	181	_Renderer.image	C1	if	falso	if (tokens) { text = this.parser.parseInline(tokens, this.parser.textR
+src/Renderer.ts	185	_Renderer.image	C1	if	verdadeiro	if (cleanHref === null) { return escapeHtmlEntities(text) as RendererO
+src/Renderer.ts	186	_Renderer.image	C0	comando		return escapeHtmlEntities(text) as RendererOutput;
+src/rules.ts	34	(nível do módulo)	C1	try/catch	entra no catch	try { return !!new RegExp('(?<=1)(?<!1)' + a); } catch { // See browse
+src/rules.ts	39	(nível do módulo)	C0	comando		return false;
+src/rules.ts	337	(nível do módulo)	C1	?:	falso	supportsLookbehind ? '(?<!`)()' : '(^^|[^`])'
+src/rules.ts	609	(nível do módulo)	C1	?:	falso	supportsLookbehind ? '(?<![^\\s*_~(])www\\.' : 'www\\.'
+src/TextRenderer.ts	12	_TextRenderer.strong	C1	?:	falso	tokens ? this.parser.parseInline(tokens, this) : text
+src/TextRenderer.ts	16	_TextRenderer.em	C1	?:	falso	tokens ? this.parser.parseInline(tokens, this) : text
+src/TextRenderer.ts	24	_TextRenderer.del	C1	?:	falso	tokens ? this.parser.parseInline(tokens, this) : text
+src/TextRenderer.ts	28	_TextRenderer.html	C0	comando		return text as RendererOutput;
+src/TextRenderer.ts	36	_TextRenderer.link	C1	?:	falso	tokens ? this.parser.parseInline(tokens, this) : text
+src/TextRenderer.ts	40	_TextRenderer.image	C1	?:	falso	tokens ? this.parser.parseInline(tokens, this) : text
+src/TextRenderer.ts	48	_TextRenderer.checkbox	C0	comando		return raw as RendererOutput;
+src/Tokenizer.ts	115	isLabelEndInsideToken	C1	if	verdadeiro	if (label[i] === '\\') { i++; continue; }
+src/Tokenizer.ts	116	isLabelEndInsideToken	C0	comando		i++;
+src/Tokenizer.ts	117	isLabelEndInsideToken	C0	comando		continue;
+src/Tokenizer.ts	120	isLabelEndInsideToken	C1	if	verdadeiro	if (label[i] === '`') { const code = rules.inline.code.exec(label.slic
+src/Tokenizer.ts	121	isLabelEndInsideToken	C0	comando		const code = rules.inline.code.exec(label.slice(i));
+src/Tokenizer.ts	122	isLabelEndInsideToken	C0	comando		if (code) { i += code[0].length - 1; continue; }
+src/Tokenizer.ts	122	isLabelEndInsideToken	C1	if	verdadeiro	if (code) { i += code[0].length - 1; continue; }
+src/Tokenizer.ts	122	isLabelEndInsideToken	C1	if	falso	if (code) { i += code[0].length - 1; continue; }
+src/Tokenizer.ts	123	isLabelEndInsideToken	C0	comando		i += code[0].length - 1;
+src/Tokenizer.ts	124	isLabelEndInsideToken	C0	comando		continue;
+src/Tokenizer.ts	134	isLabelEndInsideToken	C1	if	verdadeiro	if (!token) { continue; }
+src/Tokenizer.ts	135	isLabelEndInsideToken	C0	comando		continue;
+src/Tokenizer.ts	278	_Tokenizer.blockquote	C1	if	verdadeiro	if (whitespace.startsWith(' ')) { return marker + ' ' + whitespace.sli
+src/Tokenizer.ts	279	_Tokenizer.blockquote	C0	comando		return marker + ' ' + whitespace.slice(1);
+src/Tokenizer.ts	521	_Tokenizer.list	C1	&&	curto-circuito	!this.options.pedantic && !itemContents.includes('\n')
+src/Tokenizer.ts	523	_Tokenizer.list	C1	&&	curto-circuito	!hrRegex.test(lastBlock) && (marker = this.rules.other.nestedBlockMark
+src/Tokenizer.ts	547	_Tokenizer.list	C1	&&	curto-circuito	!this.options.pedantic && !lineIsLazy
+src/Tokenizer.ts	559	_Tokenizer.list	C1	&&	curto-circuito	!this.options.pedantic && /^ {0,3}(?:=+|-+) *$/.test(nextLine)
+src/Tokenizer.ts	641	_Tokenizer.list	C1	if	falso	if (inlineQueue[j].tokens === itemToken.tokens) { inlineQueue[j].src =
+src/Tokenizer.ts	648	_Tokenizer.list	C1	if	falso	if (taskRaw) { const checkboxToken: Tokens.Checkbox = { type: 'checkbo
+src/Tokenizer.ts	656	_Tokenizer.list	C1	if	falso	if (item.tokens[0] && ['paragraph', 'text'].includes(item.tokens[0].ty
+src/Tokenizer.ts	656	_Tokenizer.list	C1	&&	curto-circuito	item.tokens[0] && ['paragraph', 'text'].includes(item.tokens[0].type) 
+src/Tokenizer.ts	656	_Tokenizer.list	C1	&&	curto-circuito	item.tokens[0] && ['paragraph', 'text'].includes(item.tokens[0].type) 
+src/Tokenizer.ts	656	_Tokenizer.list	C1	&&	curto-circuito	item.tokens[0] && ['paragraph', 'text'].includes(item.tokens[0].type)
+src/Tokenizer.ts	661	_Tokenizer.list	C0	comando		item.tokens.unshift({ type: 'paragraph', raw: checkboxToken.raw, text:
+src/Tokenizer.ts	723	_Tokenizer.def	C1	?:	falso	cap[2] ? cap[2].replace(this.rules.other.hrefBrackets, '$1').replace(t
+src/Tokenizer.ts	814	_Tokenizer.paragraph	C1	if	falso	if (cap) { const text = cap[1].charAt(cap[1].length - 1) === '\n' ? ca
+src/Tokenizer.ts	815	_Tokenizer.paragraph	C1	?:	verdadeiro	cap[1].charAt(cap[1].length - 1) === '\n' ? cap[1].slice(0, -1) : cap[
+src/Tokenizer.ts	829	_Tokenizer.text	C1	if	falso	if (cap) { return { type: 'text', raw: cap[0], text: cap[0], tokens: t
+src/Tokenizer.ts	899	_Tokenizer.link	C1	if	verdadeiro	if (!(this.rules.other.endAngleBracket.test(trimmedUrl))) { return; }
+src/Tokenizer.ts	900	_Tokenizer.link	C0	comando		return;
+src/Tokenizer.ts	905	_Tokenizer.link	C1	if	verdadeiro	if ((trimmedUrl.length - rtrimSlash.length) % 2 === 0) { return; }
+src/Tokenizer.ts	906	_Tokenizer.link	C0	comando		return;
+src/Tokenizer.ts	1001	_Tokenizer.emStrong	C1	&&	curto-circuito	!this.options.pedantic && runStart > 0
+src/Tokenizer.ts	1029	_Tokenizer.emStrong	C0	comando		return;
+src/Tokenizer.ts	1029	_Tokenizer.emStrong	C1	if	verdadeiro	if (delimChar !== '*' && delimChar !== '_') return;
+src/Tokenizer.ts	1033	_Tokenizer.emStrong	C0	comando		return;
+src/Tokenizer.ts	1033	_Tokenizer.emStrong	C1	if	verdadeiro	if (lastPossibleEmStrongCloserIndex < emStrongCloserWindowStart) retur
+src/Tokenizer.ts	1052	_Tokenizer.emStrong	C1	||	curto-circuito	match[5] || match[6]
+src/Tokenizer.ts	1141	_Tokenizer.del	C0	comando		return;
+src/Tokenizer.ts	1141	_Tokenizer.del	C1	if	verdadeiro	if (lastPossibleDelCloserIndex < delCloserWindowStart) return;
+src/Tokenizer.ts	1148	_Tokenizer.del	C0	comando		break;
+src/Tokenizer.ts	1148	_Tokenizer.del	C1	if	verdadeiro	if (match.index > lastPossibleDelCloserIndexInWindow) break;
+src/Tokenizer.ts	1164	_Tokenizer.del	C0	comando		continue;
+src/Tokenizer.ts	1164	_Tokenizer.del	C1	if	verdadeiro	if (delimTotal > 0) continue;
+src/Tokenizer.ts	1226	_Tokenizer.url	C1	??	avalia o lado direito	this.rules.inline._backpedal.exec(cap[0])?.[0] ?? ''
+src/Tokenizer.ts	1254	_Tokenizer.inlineText	C1	if	falso	if (cap) { const escaped = this.lexer.state.inRawBlock; return { type:
