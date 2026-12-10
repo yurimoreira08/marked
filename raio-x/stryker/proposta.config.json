@@ -1,0 +1,19 @@
+{
+  "$schema": "../../node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "_comment": "Bônus: mutação PROPOSTA: suíte do DEPOIS + as 2 asserções propostas em raio-x/stryker/proposta/. Muta só Marked.onError (src/Instance.ts, linhas 384-403).",
+  "mutate": ["src/Instance.ts:384-403"],
+  "testRunner": "command",
+  "commandRunner": {
+    "command": "node --test test/run-spec-tests.js test/unit/Lexer.test.js test/unit/Parser.test.js test/unit/Hooks.test.js test/unit/bin.test.js test/unit/instance.test.js test/unit/marked.test.js test/unit/onError.test.js raio-x/stryker/proposta/onError.proposta.test.js"
+  },
+  "buildCommand": "npm run build:esbuild",
+  "disableTypeChecks": "src/**/*.ts",
+  "coverageAnalysis": "off",
+  "concurrency": 1,
+  "timeoutMS": 30000,
+  "reporters": ["clear-text", "html", "json", "progress"],
+  "htmlReporter": { "fileName": "reports/mutacao/proposta/mutation.html" },
+  "jsonReporter": { "fileName": "reports/mutacao/proposta/mutation.json" },
+  "tempDirName": ".stryker-tmp",
+  "cleanTempDir": true
+}

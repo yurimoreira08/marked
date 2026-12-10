@@ -1,0 +1,19 @@
+{
+  "$schema": "../../node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "_comment": "Bônus: mutação ANTES dos testes novos. Suíte oficial da v18.2.1 (sem test/unit/onError.test.js). Muta só Marked.onError (src/Instance.ts, linhas 384-403).",
+  "mutate": ["src/Instance.ts:384-403"],
+  "testRunner": "command",
+  "commandRunner": {
+    "command": "node --test test/run-spec-tests.js test/unit/Lexer.test.js test/unit/Parser.test.js test/unit/Hooks.test.js test/unit/bin.test.js test/unit/instance.test.js test/unit/marked.test.js"
+  },
+  "buildCommand": "npm run build:esbuild",
+  "disableTypeChecks": "src/**/*.ts",
+  "coverageAnalysis": "off",
+  "concurrency": 1,
+  "timeoutMS": 30000,
+  "reporters": ["clear-text", "html", "json", "progress"],
+  "htmlReporter": { "fileName": "reports/mutacao/antes/mutation.html" },
+  "jsonReporter": { "fileName": "reports/mutacao/antes/mutation.json" },
+  "tempDirName": ".stryker-tmp",
+  "cleanTempDir": true
+}

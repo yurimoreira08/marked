@@ -1,0 +1,34 @@
+12:04:54 (20880) INFO ProjectReader Found 1 of 761 file(s) to be mutated.
+12:04:54 (20880) INFO Instrumenter Instrumented 1 source file(s) with 16 mutant(s)
+12:04:55 (20880) INFO ConcurrencyTokenProvider Creating 1 test runner process(es).
+12:04:56 (20880) INFO Sandbox Running build command "npm run build:esbuild" in ".stryker-tmp\sandbox-b0eByd".
+12:04:57 (20880) INFO BroadcastReporter Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
+12:04:57 (20880) INFO DryRunExecutor Starting initial test run (command test runner with "off" coverage analysis). This may take a while.
+12:05:05 (20880) INFO DryRunExecutor Initial test run succeeded. Ran 1 tests in 7 seconds (net 7778 ms, overhead 2 ms).
+Mutation testing 6% (elapsed: <1m, remaining: ~2m) 1/16 tested (0 survived, 0 timed out)
+Mutation testing 12% (elapsed: <1m, remaining: ~2m) 2/16 tested (0 survived, 0 timed out)
+Mutation testing 18% (elapsed: <1m, remaining: ~2m) 3/16 tested (0 survived, 0 timed out)
+Mutation testing 31% (elapsed: <1m, remaining: ~1m) 5/16 tested (0 survived, 0 timed out)
+Mutation testing 37% (elapsed: <1m, remaining: ~1m) 6/16 tested (0 survived, 0 timed out)
+Mutation testing 43% (elapsed: ~1m, remaining: ~1m) 7/16 tested (0 survived, 0 timed out)
+Mutation testing 56% (elapsed: ~1m, remaining: <1m) 9/16 tested (0 survived, 0 timed out)
+Mutation testing 62% (elapsed: ~1m, remaining: <1m) 10/16 tested (0 survived, 0 timed out)
+Mutation testing 68% (elapsed: ~1m, remaining: <1m) 11/16 tested (0 survived, 0 timed out)
+Mutation testing 81% (elapsed: ~1m, remaining: <1m) 13/16 tested (0 survived, 0 timed out)
+Mutation testing 87% (elapsed: ~1m, remaining: <1m) 14/16 tested (0 survived, 0 timed out)
+Mutation testing 93% (elapsed: ~2m, remaining: <1m) 15/16 tested (0 survived, 0 timed out)
+
+All tests
+  ✓ All tests (killed 16)
+
+Ran 1.00 tests per mutant on average.
+-------------|------------------|----------|-----------|------------|----------|----------|
+             | % Mutation score |          |           |            |          |          |
+File         |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+-------------|--------|---------|----------|-----------|------------|----------|----------|
+All files    | 100.00 |  100.00 |       16 |         0 |          0 |        0 |        0 |
+ Instance.ts | 100.00 |  100.00 |       16 |         0 |          0 |        0 |        0 |
+-------------|--------|---------|----------|-----------|------------|----------|----------|
+12:07:06 (20880) INFO JsonReporter Your report can be found at: reports/mutacao/proposta/mutation.json
+12:07:06 (20880) INFO HtmlReporter Your report can be found at: reports/mutacao/proposta/mutation.html
+12:07:06 (20880) INFO MutationTestExecutor Done in 2 minutes and 11 seconds.

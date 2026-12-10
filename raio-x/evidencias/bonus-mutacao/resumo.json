@@ -1,0 +1,131 @@
+{
+  "alvo": "src/Instance.ts, método Marked.onError (linhas 384-403)",
+  "ferramenta": "StrykerJS @stryker-mutator/core 10.1.1, command runner, coverageAnalysis off",
+  "versaoMedida": "73d5116d (v18.2.1) + test/unit/onError.test.js (Etapa 7)",
+  "placares": {
+    "antes": {
+      "total": 16,
+      "mortos": 3,
+      "timeout": 0,
+      "sobreviventes": 13,
+      "semCobertura": 0,
+      "erros": 0,
+      "score": 18.75
+    },
+    "depois": {
+      "total": 16,
+      "mortos": 13,
+      "timeout": 0,
+      "sobreviventes": 3,
+      "semCobertura": 0,
+      "erros": 0,
+      "score": 81.25
+    },
+    "proposta": {
+      "total": 16,
+      "mortos": 16,
+      "timeout": 0,
+      "sobreviventes": 0,
+      "semCobertura": 0,
+      "erros": 0,
+      "score": 100
+    }
+  },
+  "sobreviventes": {
+    "antes": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15
+    ],
+    "depois": [
+      8,
+      11,
+      12
+    ],
+    "proposta": []
+  },
+  "execucoes": [
+    {
+      "rodada": "antes",
+      "execucao": "final",
+      "mortos": 3,
+      "sobreviventes": 13,
+      "score": 18.75,
+      "idsMortos": "1,3,13",
+      "falhasForaDoAlvo": ""
+    },
+    {
+      "rodada": "depois",
+      "execucao": "final",
+      "mortos": 13,
+      "sobreviventes": 3,
+      "score": 81.25,
+      "idsMortos": "0,1,2,3,4,5,6,7,9,10,13,14,15",
+      "falhasForaDoAlvo": ""
+    },
+    {
+      "rodada": "proposta",
+      "execucao": "final",
+      "mortos": 16,
+      "sobreviventes": 0,
+      "score": 100,
+      "idsMortos": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+      "falhasForaDoAlvo": ""
+    },
+    {
+      "rodada": "antes",
+      "execucao": "primeira versão execucao1",
+      "mortos": 4,
+      "sobreviventes": 12,
+      "score": 25,
+      "idsMortos": "1,3,11,13",
+      "falhasForaDoAlvo": "mutante 11: quadratic_inline_masking[2] should pass"
+    },
+    {
+      "rodada": "antes",
+      "execucao": "primeira versão execucao2",
+      "mortos": 3,
+      "sobreviventes": 13,
+      "score": 18.75,
+      "idsMortos": "1,3,13",
+      "falhasForaDoAlvo": ""
+    },
+    {
+      "rodada": "antes",
+      "execucao": "primeira versão execucao3",
+      "mortos": 3,
+      "sobreviventes": 13,
+      "score": 18.75,
+      "idsMortos": "1,3,13",
+      "falhasForaDoAlvo": ""
+    },
+    {
+      "rodada": "depois",
+      "execucao": "primeira versão",
+      "mortos": 13,
+      "sobreviventes": 3,
+      "score": 81.25,
+      "idsMortos": "0,1,2,3,4,5,6,7,9,10,13,14,15",
+      "falhasForaDoAlvo": ""
+    },
+    {
+      "rodada": "proposta",
+      "execucao": "primeira versão",
+      "mortos": 16,
+      "sobreviventes": 0,
+      "score": 100,
+      "idsMortos": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15",
+      "falhasForaDoAlvo": ""
+    }
+  ]
+}

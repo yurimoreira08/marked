@@ -1,0 +1,217 @@
+11:45:36 (13832) INFO ProjectReader Found 1 of 740 file(s) to be mutated.
+11:45:37 (13832) INFO Instrumenter Instrumented 1 source file(s) with 16 mutant(s)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\blockquote_lazy_after_non_paragraph.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\blockquote_lazy_after_non_paragraph.html (15:0) Unexpected closing tag "blockquote". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 159)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\blockquote_lazy_html_continuation.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\blockquote_lazy_html_continuation.html (3:0) Unexpected closing tag "span". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 163)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\em_after_inline.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\em_after_inline.html (15:17) Unexpected closing tag "p". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 243)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\em_in_angle_brackets.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\em_in_angle_brackets.html (4:18) Unexpected closing tag "em". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 253)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\html_block_tag_at_end_of_input.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\html_block_tag_at_end_of_input.html (2:0) Opening tag "div" not terminated.
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 333)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\html_comments.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\html_comments.html (64:0) Unexpected character "EOF"
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 339)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\html_block_prefixed_tag_name.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\html_block_prefixed_tag_name.html (10:0) Unexpected closing tag "pre". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 327)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\link_destination_angle_brackets.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\link_destination_angle_brackets.html (1:16) Unexpected closing tag "p". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 387)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\list_lazy_after_html.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\list_lazy_after_html.html (4:0) Unexpected closing tag "li". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 491)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:37 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\list_loose_tasks.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\list_loose_tasks.html (9:55) Unexpected closing tag "p". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 509)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:38 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\setext_heading_after_autolink.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\setext_heading_after_autolink.html (4:6) Unexpected closing tag "h1". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 565)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:38 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\tasklist_blocks.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\tasklist_blocks.html (44:13) Unexpected closing tag "p". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 603)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:38 (13832) WARN DisableTypeChecksPreprocessor Unable to disable type checking for file "test\specs\new\unclosed_inline_raw_tag.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) ParseError: Parse error in test\specs\new\unclosed_inline_raw_tag.html (1:25) Unexpected closing tag "p". It may happen when the tag has already been closed by another tag. For more info see https://www.w3.org/TR/html5/syntax.html#closing-elements-that-have-implied-end-tags
+    at ngHtmlParser (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:32:15)
+    at async parse (node_modules/@stryker-mutator/instrumenter/dist/src/parsers/html-parser.js:16:18)
+    at async DisableTypeChecksPreprocessor.disableTypeChecks [as impl] (node_modules/@stryker-mutator/instrumenter/dist/src/disable-type-checks.js:28:17)
+    at async node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:27:41
+    at async Promise.all (index 623)
+    at async DisableTypeChecksPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/disable-type-checks-preprocessor.js:24:9)
+    at async MultiPreprocessor.preprocess (node_modules/@stryker-mutator/core/dist/src/sandbox/multi-preprocessor.js:8:13)
+    at async MutantInstrumenterExecutor.execute (node_modules/@stryker-mutator/core/dist/src/process/2-mutant-instrumenter-executor.js:30:9)
+    at async Stryker.run (node_modules/@stryker-mutator/core/dist/src/stryker.js:49:48)
+    at async Stryker.runMutationTest (node_modules/@stryker-mutator/core/dist/src/stryker.js:27:20)
+    at async Command.<anonymous> (node_modules/@stryker-mutator/core/dist/src/stryker-cli.js:51:13)
+11:45:38 (13832) WARN DisableTypeChecksPreprocessor (disable "warnings.preprocessorErrors" to ignore this warning
+11:45:39 (13832) INFO ConcurrencyTokenProvider Creating 1 test runner process(es).
+11:45:41 (13832) INFO Sandbox Running build command "npm run build:esbuild" in ".stryker-tmp\sandbox-y4dN1X".
+11:45:43 (13832) INFO BroadcastReporter Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
+11:45:43 (13832) INFO DryRunExecutor Starting initial test run (command test runner with "off" coverage analysis). This may take a while.
+11:45:58 (13832) INFO DryRunExecutor Initial test run succeeded. Ran 1 tests in 15 seconds (net 15103 ms, overhead 2 ms).
+Mutation testing 0% (elapsed: <1m, remaining: n/a) 0/16 tested (0 survived, 0 timed out)
+Mutation testing 6% (elapsed: <1m, remaining: ~5m) 1/16 tested (0 survived, 0 timed out)
+Mutation testing 12% (elapsed: <1m, remaining: ~3m) 2/16 tested (0 survived, 0 timed out)
+Mutation testing 18% (elapsed: <1m, remaining: ~2m) 3/16 tested (0 survived, 0 timed out)
+Mutation testing 18% (elapsed: <1m, remaining: ~3m) 3/16 tested (0 survived, 0 timed out)
+Mutation testing 25% (elapsed: ~1m, remaining: ~3m) 4/16 tested (0 survived, 0 timed out)
+Mutation testing 31% (elapsed: ~1m, remaining: ~2m) 5/16 tested (0 survived, 0 timed out)
+Mutation testing 31% (elapsed: ~1m, remaining: ~2m) 5/16 tested (0 survived, 0 timed out)
+Mutation testing 37% (elapsed: ~1m, remaining: ~2m) 6/16 tested (0 survived, 0 timed out)
+Mutation testing 43% (elapsed: ~1m, remaining: ~2m) 7/16 tested (0 survived, 0 timed out)
+Mutation testing 50% (elapsed: ~1m, remaining: ~1m) 8/16 tested (0 survived, 0 timed out)
+Mutation testing 50% (elapsed: ~2m, remaining: ~2m) 8/16 tested (0 survived, 0 timed out)
+Mutation testing 56% (elapsed: ~2m, remaining: ~1m) 9/16 tested (1 survived, 0 timed out)
+Mutation testing 62% (elapsed: ~2m, remaining: ~1m) 10/16 tested (1 survived, 0 timed out)
+Mutation testing 68% (elapsed: ~2m, remaining: ~1m) 11/16 tested (1 survived, 0 timed out)
+Mutation testing 75% (elapsed: ~2m, remaining: <1m) 12/16 tested (2 survived, 0 timed out)
+Mutation testing 75% (elapsed: ~2m, remaining: <1m) 12/16 tested (2 survived, 0 timed out)
+Mutation testing 81% (elapsed: ~3m, remaining: <1m) 13/16 tested (3 survived, 0 timed out)
+Mutation testing 87% (elapsed: ~3m, remaining: <1m) 14/16 tested (3 survived, 0 timed out)
+Mutation testing 93% (elapsed: ~3m, remaining: <1m) 15/16 tested (3 survived, 0 timed out)
+Mutation testing 93% (elapsed: ~3m, remaining: <1m) 15/16 tested (3 survived, 0 timed out)
+
+All tests
+  ✓ All tests (killed 13)
+
+[Survived] BooleanLiteral
+src/Instance.ts:390:48
+-             + escapeHtmlEntities(e.message + '', true)
++             + escapeHtmlEntities(e.message + '', false)
+
+[Survived] ConditionalExpression
+src/Instance.ts:392:13
+-           if (async) {
++           if (false) {
+
+[Survived] BlockStatement
+src/Instance.ts:392:20
+-           if (async) {
+-             return Promise.resolve(msg);
+-           }
++           if (async) {}
+
+Ran 1.00 tests per mutant on average.
+-------------|------------------|----------|-----------|------------|----------|----------|
+             | % Mutation score |          |           |            |          |          |
+File         |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+-------------|--------|---------|----------|-----------|------------|----------|----------|
+All files    |  81.25 |   81.25 |       13 |         0 |          3 |        0 |        0 |
+ Instance.ts |  81.25 |   81.25 |       13 |         0 |          3 |        0 |        0 |
+-------------|--------|---------|----------|-----------|------------|----------|----------|
+11:49:29 (13832) INFO JsonReporter Your report can be found at: reports/mutacao/primeira-versao/depois/mutation.json
+11:49:29 (13832) INFO HtmlReporter Your report can be found at: reports/mutacao/primeira-versao/depois/mutation.html
+11:49:29 (13832) INFO MutationTestExecutor Done in 3 minutes and 53 seconds.

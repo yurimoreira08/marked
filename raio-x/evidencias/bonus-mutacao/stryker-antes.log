@@ -1,0 +1,128 @@
+12:00:16 (7324) INFO ProjectReader Found 1 of 753 file(s) to be mutated.
+12:00:16 (7324) INFO Instrumenter Instrumented 1 source file(s) with 16 mutant(s)
+12:00:16 (7324) INFO ConcurrencyTokenProvider Creating 1 test runner process(es).
+12:00:17 (7324) INFO Sandbox Running build command "npm run build:esbuild" in ".stryker-tmp\sandbox-9ChatR".
+12:00:18 (7324) INFO BroadcastReporter Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
+12:00:18 (7324) INFO DryRunExecutor Starting initial test run (command test runner with "off" coverage analysis). This may take a while.
+12:00:27 (7324) INFO DryRunExecutor Initial test run succeeded. Ran 1 tests in 8 seconds (net 8576 ms, overhead 1 ms).
+Mutation testing 0% (elapsed: <1m, remaining: n/a) 0/16 tested (0 survived, 0 timed out)
+Mutation testing 6% (elapsed: <1m, remaining: ~5m) 1/16 tested (1 survived, 0 timed out)
+Mutation testing 18% (elapsed: <1m, remaining: ~2m) 3/16 tested (2 survived, 0 timed out)
+Mutation testing 25% (elapsed: <1m, remaining: ~1m) 4/16 tested (2 survived, 0 timed out)
+Mutation testing 31% (elapsed: <1m, remaining: ~1m) 5/16 tested (3 survived, 0 timed out)
+Mutation testing 37% (elapsed: ~1m, remaining: ~1m) 6/16 tested (4 survived, 0 timed out)
+Mutation testing 50% (elapsed: ~1m, remaining: ~1m) 8/16 tested (6 survived, 0 timed out)
+Mutation testing 56% (elapsed: ~1m, remaining: ~1m) 9/16 tested (7 survived, 0 timed out)
+Mutation testing 62% (elapsed: ~1m, remaining: <1m) 10/16 tested (8 survived, 0 timed out)
+Mutation testing 68% (elapsed: ~1m, remaining: <1m) 11/16 tested (9 survived, 0 timed out)
+Mutation testing 81% (elapsed: ~1m, remaining: <1m) 13/16 tested (11 survived, 0 timed out)
+Mutation testing 87% (elapsed: ~2m, remaining: <1m) 14/16 tested (11 survived, 0 timed out)
+
+All tests
+  ✓ All tests (killed 3)
+
+[Survived] BlockStatement
+src/Instance.ts:384:52
+-     private onError(silent: boolean, async: boolean) {
+-       return (e: Error): string | Promise<string> => {
+-         e.message += '\nPlease report this to https://github.com/markedjs/marked.';
+-         if (silent) {
+-           const msg = '<p>An error occurred:</p><pre>'
+-             + escapeHtmlEntities(e.message + '', true)
+-             + '</pre>';
+-           if (async) {
+-             return Promise.resolve(msg);
+-           }
+-           return msg;
+-         }
+-         if (async) {
+-           return Promise.reject(e);
+-         }
+-         throw e;
+-       };
+-     }
++     private onError(silent: boolean, async: boolean) {}
+
+[Survived] StringLiteral
+src/Instance.ts:386:20
+-         e.message += '\nPlease report this to https://github.com/markedjs/marked.';
++         e.message += "";
+
+[Survived] ConditionalExpression
+src/Instance.ts:388:11
+-         if (silent) {
++         if (false) {
+
+[Survived] BlockStatement
+src/Instance.ts:388:19
+-         if (silent) {
+-           const msg = '<p>An error occurred:</p><pre>'
+-             + escapeHtmlEntities(e.message + '', true)
+-             + '</pre>';
+-           if (async) {
+-             return Promise.resolve(msg);
+-           }
+-           return msg;
+-         }
++         if (silent) {}
+
+[Survived] StringLiteral
+src/Instance.ts:389:21
+-           const msg = '<p>An error occurred:</p><pre>'
++           const msg = ""
+
+[Survived] StringLiteral
+src/Instance.ts:390:44
+-             + escapeHtmlEntities(e.message + '', true)
++             + escapeHtmlEntities(e.message + "Stryker was here!", true)
+
+[Survived] BooleanLiteral
+src/Instance.ts:390:48
+-             + escapeHtmlEntities(e.message + '', true)
++             + escapeHtmlEntities(e.message + '', false)
+
+[Survived] StringLiteral
+src/Instance.ts:391:13
+-             + '</pre>';
++             + "";
+
+[Survived] ConditionalExpression
+src/Instance.ts:392:13
+-           if (async) {
++           if (true) {
+
+[Survived] ConditionalExpression
+src/Instance.ts:392:13
+-           if (async) {
++           if (false) {
+
+[Survived] BlockStatement
+src/Instance.ts:392:20
+-           if (async) {
+-             return Promise.resolve(msg);
+-           }
++           if (async) {}
+
+[Survived] ConditionalExpression
+src/Instance.ts:398:11
+-         if (async) {
++         if (false) {
+
+[Survived] BlockStatement
+src/Instance.ts:398:18
+-         if (async) {
+-           return Promise.reject(e);
+-         }
++         if (async) {}
+
+Ran 1.00 tests per mutant on average.
+-------------|------------------|----------|-----------|------------|----------|----------|
+             | % Mutation score |          |           |            |          |          |
+File         |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+-------------|--------|---------|----------|-----------|------------|----------|----------|
+All files    |  18.75 |   18.75 |        3 |         0 |         13 |        0 |        0 |
+ Instance.ts |  18.75 |   18.75 |        3 |         0 |         13 |        0 |        0 |
+-------------|--------|---------|----------|-----------|------------|----------|----------|
+12:02:35 (7324) INFO JsonReporter Your report can be found at: reports/mutacao/antes/mutation.json
+12:02:35 (7324) INFO HtmlReporter Your report can be found at: reports/mutacao/antes/mutation.html
+12:02:35 (7324) INFO MutationTestExecutor Done in 2 minutes and 19 seconds.
