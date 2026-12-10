@@ -4,7 +4,7 @@
 | --- | --- | ---: | ---: | ---: | ---: |
 | antes | suíte oficial da v18.2.1 | 16 | 3 | 13 | **18,75%** |
 | depois | + `onError.test.js` (Etapa 7) | 16 | 13 | 3 | **81,25%** |
-| proposta | + 2 testes propostos | 16 | 16 | 0 | **100,00%** |
+| proposta | + `onError.test.js` ajustado (2 asserções) | 16 | 16 | 0 | **100,00%** |
 
 ## Os 16 mutantes
 

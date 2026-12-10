@@ -23,19 +23,26 @@ describe('Marked.onError', () => {
   });
 
   it('should resolve with the error as html (async, silent)', async() => {
-    assert.strictEqual(await new Marked({ async: true, silent: true }).parse(null), ERROR_HTML);
+    const result = new Marked({ async: true, silent: true }).parse(null);
+
+    // Confere o tipo antes do await: "await" de uma string devolve a própria string, então sem esta
+    // linha o teste passaria mesmo se o modo async + silent devolvesse o HTML direto, sem Promise.
+    assert.ok(result instanceof Promise);
+    assert.strictEqual(await result, ERROR_HTML);
   });
 
   it('should escape html in the silent error message', () => {
     const renderer = {
       heading() {
-        throw new Error('<b>"x" & y</b>');
+        throw new Error('<b>"x" & y</b> &amp;');
       },
     };
 
+    // O "&amp;" já pronto distingue escapeHtmlEntities(msg, true), que reescapa todo "&" (&amp;amp;),
+    // do modo sem encode, que manteria a entidade e mostraria só "&" na página.
     assert.strictEqual(
       new Marked({ silent: true, renderer }).parse('# title'),
-      '<p>An error occurred:</p><pre>&lt;b&gt;&quot;x&quot; &amp; y&lt;/b&gt;' + REPORT + '</pre>',
+      '<p>An error occurred:</p><pre>&lt;b&gt;&quot;x&quot; &amp; y&lt;/b&gt; &amp;amp;' + REPORT + '</pre>',
     );
   });
 });

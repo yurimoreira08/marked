@@ -1,10 +1,10 @@
 {
   "$schema": "../../node_modules/@stryker-mutator/core/schema/stryker-schema.json",
-  "_comment": "Bônus: mutação DEPOIS dos testes novos. Suíte oficial da v18.2.1 + test/unit/onError.test.js (Etapa 7). Muta só Marked.onError (src/Instance.ts, linhas 384-403).",
+  "_comment": "Bônus: mutação DEPOIS dos testes novos. Suíte oficial da v18.2.1 + os 5 testes da Etapa 7 como entraram no commit 8c365c57 (cópia congelada em raio-x/stryker/etapa7/). Muta só Marked.onError (src/Instance.ts, linhas 384-403).",
   "mutate": ["src/Instance.ts:384-403"],
   "testRunner": "command",
   "commandRunner": {
-    "command": "node --test test/run-spec-tests.js test/unit/Lexer.test.js test/unit/Parser.test.js test/unit/Hooks.test.js test/unit/bin.test.js test/unit/instance.test.js test/unit/marked.test.js test/unit/onError.test.js"
+    "command": "node --test test/run-spec-tests.js test/unit/Lexer.test.js test/unit/Parser.test.js test/unit/Hooks.test.js test/unit/bin.test.js test/unit/instance.test.js test/unit/marked.test.js raio-x/stryker/etapa7/onError.etapa7.test.js"
   },
   "buildCommand": "npm run build:esbuild",
   "disableTypeChecks": "src/**/*.ts",

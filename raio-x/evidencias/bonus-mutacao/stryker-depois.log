@@ -1,22 +1,30 @@
-12:02:39 (2704) INFO ProjectReader Found 1 of 758 file(s) to be mutated.
-12:02:39 (2704) INFO Instrumenter Instrumented 1 source file(s) with 16 mutant(s)
-12:02:40 (2704) INFO ConcurrencyTokenProvider Creating 1 test runner process(es).
-12:02:41 (2704) INFO Sandbox Running build command "npm run build:esbuild" in ".stryker-tmp\sandbox-NOURRi".
-12:02:42 (2704) INFO BroadcastReporter Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
-12:02:42 (2704) INFO DryRunExecutor Starting initial test run (command test runner with "off" coverage analysis). This may take a while.
-12:02:49 (2704) INFO DryRunExecutor Initial test run succeeded. Ran 1 tests in 7 seconds (net 7616 ms, overhead 2 ms).
-Mutation testing 6% (elapsed: <1m, remaining: ~2m) 1/16 tested (0 survived, 0 timed out)
-Mutation testing 12% (elapsed: <1m, remaining: ~2m) 2/16 tested (0 survived, 0 timed out)
-Mutation testing 25% (elapsed: <1m, remaining: ~1m) 4/16 tested (0 survived, 0 timed out)
-Mutation testing 31% (elapsed: <1m, remaining: ~1m) 5/16 tested (0 survived, 0 timed out)
-Mutation testing 37% (elapsed: <1m, remaining: ~1m) 6/16 tested (0 survived, 0 timed out)
-Mutation testing 43% (elapsed: ~1m, remaining: ~1m) 7/16 tested (0 survived, 0 timed out)
-Mutation testing 56% (elapsed: ~1m, remaining: <1m) 9/16 tested (1 survived, 0 timed out)
-Mutation testing 62% (elapsed: ~1m, remaining: <1m) 10/16 tested (1 survived, 0 timed out)
-Mutation testing 68% (elapsed: ~1m, remaining: <1m) 11/16 tested (1 survived, 0 timed out)
-Mutation testing 81% (elapsed: ~1m, remaining: <1m) 13/16 tested (3 survived, 0 timed out)
-Mutation testing 87% (elapsed: ~1m, remaining: <1m) 14/16 tested (3 survived, 0 timed out)
-Mutation testing 93% (elapsed: ~2m, remaining: <1m) 15/16 tested (3 survived, 0 timed out)
+12:23:05 (13564) INFO ProjectReader Found 1 of 766 file(s) to be mutated.
+12:23:05 (13564) INFO Instrumenter Instrumented 1 source file(s) with 16 mutant(s)
+12:23:05 (13564) INFO ConcurrencyTokenProvider Creating 1 test runner process(es).
+12:23:06 (13564) INFO Sandbox Running build command "npm run build:esbuild" in ".stryker-tmp\sandbox-4xPTUi".
+12:23:07 (13564) INFO BroadcastReporter Detected that current console does not support the "progress" reporter, downgrading to "progress-append-only" reporter
+12:23:07 (13564) INFO DryRunExecutor Starting initial test run (command test runner with "off" coverage analysis). This may take a while.
+12:23:18 (13564) INFO DryRunExecutor Initial test run succeeded. Ran 1 tests in 10 seconds (net 10960 ms, overhead 2 ms).
+Mutation testing 0% (elapsed: <1m, remaining: n/a) 0/16 tested (0 survived, 0 timed out)
+Mutation testing 6% (elapsed: <1m, remaining: ~5m) 1/16 tested (0 survived, 0 timed out)
+Mutation testing 12% (elapsed: <1m, remaining: ~3m) 2/16 tested (0 survived, 0 timed out)
+Mutation testing 18% (elapsed: <1m, remaining: ~2m) 3/16 tested (0 survived, 0 timed out)
+Mutation testing 18% (elapsed: <1m, remaining: ~3m) 3/16 tested (0 survived, 0 timed out)
+Mutation testing 25% (elapsed: ~1m, remaining: ~3m) 4/16 tested (0 survived, 0 timed out)
+Mutation testing 31% (elapsed: ~1m, remaining: ~2m) 5/16 tested (0 survived, 0 timed out)
+Mutation testing 31% (elapsed: ~1m, remaining: ~2m) 5/16 tested (0 survived, 0 timed out)
+Mutation testing 37% (elapsed: ~1m, remaining: ~2m) 6/16 tested (0 survived, 0 timed out)
+Mutation testing 37% (elapsed: ~1m, remaining: ~2m) 6/16 tested (0 survived, 0 timed out)
+Mutation testing 43% (elapsed: ~1m, remaining: ~2m) 7/16 tested (0 survived, 0 timed out)
+Mutation testing 50% (elapsed: ~2m, remaining: ~2m) 8/16 tested (0 survived, 0 timed out)
+Mutation testing 56% (elapsed: ~2m, remaining: ~1m) 9/16 tested (1 survived, 0 timed out)
+Mutation testing 62% (elapsed: ~2m, remaining: ~1m) 10/16 tested (1 survived, 0 timed out)
+Mutation testing 68% (elapsed: ~2m, remaining: ~1m) 11/16 tested (1 survived, 0 timed out)
+Mutation testing 75% (elapsed: ~2m, remaining: <1m) 12/16 tested (2 survived, 0 timed out)
+Mutation testing 75% (elapsed: ~2m, remaining: <1m) 12/16 tested (2 survived, 0 timed out)
+Mutation testing 81% (elapsed: ~3m, remaining: <1m) 13/16 tested (3 survived, 0 timed out)
+Mutation testing 87% (elapsed: ~3m, remaining: <1m) 14/16 tested (3 survived, 0 timed out)
+Mutation testing 93% (elapsed: ~3m, remaining: <1m) 15/16 tested (3 survived, 0 timed out)
 
 All tests
   ✓ All tests (killed 13)
@@ -46,6 +54,6 @@ File         |  total | covered | # killed | # timeout | # survived | # no cov |
 All files    |  81.25 |   81.25 |       13 |         0 |          3 |        0 |        0 |
  Instance.ts |  81.25 |   81.25 |       13 |         0 |          3 |        0 |        0 |
 -------------|--------|---------|----------|-----------|------------|----------|----------|
-12:04:50 (2704) INFO JsonReporter Your report can be found at: reports/mutacao/depois/mutation.json
-12:04:50 (2704) INFO HtmlReporter Your report can be found at: reports/mutacao/depois/mutation.html
-12:04:50 (2704) INFO MutationTestExecutor Done in 2 minutes and 11 seconds.
+12:26:45 (13564) INFO JsonReporter Your report can be found at: reports/mutacao/depois/mutation.json
+12:26:45 (13564) INFO HtmlReporter Your report can be found at: reports/mutacao/depois/mutation.html
+12:26:45 (13564) INFO MutationTestExecutor Done in 3 minutes and 40 seconds.

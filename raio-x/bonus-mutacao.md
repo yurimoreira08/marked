@@ -1,20 +1,21 @@
 # Bônus — Teste de mutação do `Marked.onError` (antes e depois dos testes da Etapa 7)
 
 Projeto: marked, branch `trabalho-v18.2.1`. Código mutado: `src/Instance.ts`, idêntico ao commit `73d5116d`
-(v18.2.1), conferido com `git diff --quiet 73d5116d -- src`. Testes: a suíte da v18.2.1 e, no "depois", o
-arquivo `test/unit/onError.test.js` da Etapa 7 (commit `8c365c57`). Ambiente: Windows 11, Node `v22.18.0`,
+(v18.2.1), conferido com `git diff --quiet 73d5116d -- src`. Testes: a suíte da v18.2.1; no "depois", também os 5
+testes de `test/unit/onError.test.js` como entraram na Etapa 7 (commit `8c365c57`); e na rodada "proposta", o
+mesmo arquivo já ajustado por este bônus com 2 asserções. Ambiente: Windows 11, Node `v22.18.0`,
 StrykerJS `10.1.1`. Responsável: Yuri Moreira.
 
 **Resultado em uma linha:** com os 5 testes da Etapa 7, o **mutation score** do `Marked.onError` subiu de
 **18,75% (3 de 16 mutantes mortos) para 81,25% (13 de 16)**. A cobertura do método no "depois" é de 100% em
-C0 e em C1, e mesmo assim **3 mutantes sobreviveram**. Duas asserções a mais, propostas aqui, matam os 3 e
-levam o score a **100%**.
+C0 e em C1, e mesmo assim **3 mutantes sobreviveram**. Duas asserções a mais, propostas aqui e **já incorporadas ao
+`test/unit/onError.test.js`**, matam os 3 e levam o score a **100%**.
 
 | | C0 do `onError` | C1 do `onError` | Mutation score |
 | --- | ---: | ---: | ---: |
 | Antes (suíte da v18.2.1) | 50,00% | 33,33% | **18,75%** (3/16) |
 | Depois (+ Etapa 7) | 100,00% | 100,00% | **81,25%** (13/16) |
-| Proposta (+ 2 asserções) | 100,00% | 100,00% | **100,00%** (16/16) |
+| Proposta (testes da Etapa 7 ajustados com 2 asserções) | 100,00% | 100,00% | **100,00%** (16/16) |
 
 As colunas de cobertura vêm da Etapa 3 (`raio-x/evidencias/etapa3/cobertura-por-metodo.tsv`, linha 38) e da
 Etapa 7 (`raio-x/evidencias/etapa7/depois-cobertura-por-metodo.tsv`, linha 38).
@@ -85,7 +86,7 @@ private onError(silent: boolean, async: boolean) {                        // 384
 | `mutate: ["src/Instance.ts:384-403"]` | Só as linhas do `onError`. O bônus pede a mutação "sobre o método escolhido", e assim cada rodada leva minutos, não horas |
 | `testRunner: "command"` | Os testes do marked rodam sobre o pacote gerado (`lib/marked.esm.js`), não sobre o `src/`. O Stryker não tem um executor pronto para o `node:test` com build, então usa um comando qualquer: o mutante morre se o comando terminar com erro |
 | `buildCommand: "npm run build:esbuild"` | O Stryker insere **todos** os mutantes no código de uma vez, cada um protegido por um `if` que só ativa o mutante cujo número está na variável de ambiente `__STRYKER_ACTIVE_MUTANT__`. Por isso basta compilar uma vez; a cada rodada ele só troca a variável |
-| Comando de teste = a suíte inteira | `node --test test/run-spec-tests.js` e os arquivos de `test/unit`. No "antes", os 6 arquivos da v18.2.1; no "depois", também o `onError.test.js`; na "proposta", também o arquivo da seção 4.3 |
+| Comando de teste = a suíte inteira | `node --test test/run-spec-tests.js` e os arquivos de `test/unit`. No "antes", os 6 arquivos da v18.2.1; no "depois", também a cópia congelada dos testes da Etapa 7 (`raio-x/stryker/etapa7/onError.etapa7.test.js`, para o resultado continuar reproduzível depois do ajuste); na "proposta", o `test/unit/onError.test.js` oficial, já ajustado |
 | `coverageAnalysis: "off"` | Com o executor por comando o Stryker não sabe qual teste passa por qual mutante, então cada mutante roda a suíte inteira (cerca de 8 s) |
 | `concurrency: 1` | Os casos de ReDoS têm limite de 1 s por `parse` (Etapa 5, T18). Rodar várias suítes em paralelo disputa a CPU e pode estourar esse limite (ver seção 5) |
 | `disableTypeChecks: "src/**/*.ts"` | O Stryker põe `// @ts-nocheck` no arquivo mutado. Sem restringir, ele tentava fazer isso também nos `.html` das especificações e enchia o log de avisos |
@@ -153,42 +154,55 @@ escape), e mataram 10 dos 13 sobreviventes. Mas **os 3 que restaram estão em li
 em decisões cobertas nos dois sentidos**, ou seja, a cobertura não tem como apontá-los:
 
 - **Mutantes 11 e 12** (`if (async)` dentro do `silent` vira `if (false)` ou fica vazio). No modo
-  `silent + async`, o tratador passa a devolver a **string** em vez de uma `Promise`. O teste
-  `should resolve with the error as html (async, silent)` faz `assert.strictEqual(await …parse(null), ERROR_HTML)`,
+  `silent + async`, o tratador passa a devolver a **string** em vez de uma `Promise`. Na versão da Etapa 7, o
+  teste `should resolve with the error as html (async, silent)` fazia `assert.strictEqual(await …parse(null), ERROR_HTML)`,
   e **`await` de uma string devolve a própria string**, então o teste passa igual. É um defeito real: quem faz
   `marked.parse(src, { async: true, silent: true }).then(...)` receberia `TypeError: ... .then is not a
   function`. (O teste do modo `async` sem `silent` não tem esse problema, porque confere
   `result instanceof Promise`.)
 - **Mutante 8** (`escapeHtmlEntities(…, true)` vira `false`). Com `true`, todo `&` vira `&amp;`; com
-  `false`, uma entidade que já existe, como `&amp;`, é mantida. O teste de escape usa a mensagem
+  `false`, uma entidade que já existe, como `&amp;`, é mantida. O teste de escape da Etapa 7 usava a mensagem
   `<b>"x" & y</b>`, em que o `&` não forma entidade, e os dois modos dão o mesmo resultado. Também é um
   defeito real: uma mensagem de erro com o texto `&amp;` apareceria na página como `&`.
 
-### 4.3 Proposta: 2 asserções que matam os 3
+### 4.3 Proposta: 2 asserções que matam os 3 (incorporadas)
 
-O arquivo `raio-x/stryker/proposta/onError.proposta.test.js` (fora de `test/` de propósito: não faz parte da
-suíte do projeto, só desta verificação) tem 2 testes:
+Em vez de criar testes novos, bastou reforçar 2 dos 5 testes que a Etapa 7 escreveu em
+`test/unit/onError.test.js`:
 
-```js
-it('should return a promise (async, silent)', () => {
-  const result = new Marked({ async: true, silent: true }).parse(null);
+```diff
+   it('should resolve with the error as html (async, silent)', async() => {
+-    assert.strictEqual(await new Marked({ async: true, silent: true }).parse(null), ERROR_HTML);
++    const result = new Marked({ async: true, silent: true }).parse(null);
++
++    assert.ok(result instanceof Promise);                  // mata os mutantes 11 e 12
++    assert.strictEqual(await result, ERROR_HTML);
+   });
 
-  assert.ok(result instanceof Promise);                  // mata os mutantes 11 e 12
-});
-
-it('should escape existing html entities in the silent error message', () => {
-  const renderer = { heading() { throw new Error('&amp;'); } };
-
-  assert.strictEqual(                                    // mata o mutante 8
-    new Marked({ silent: true, renderer }).parse('# title'),
-    '<p>An error occurred:</p><pre>&amp;amp;' + REPORT + '</pre>',
-  );
-});
+   it('should escape html in the silent error message', () => {
+     const renderer = {
+       heading() {
+-        throw new Error('<b>"x" & y</b>');
++        throw new Error('<b>"x" & y</b> &amp;');           // mata o mutante 8
+       },
+     };
+     assert.strictEqual(
+       new Marked({ silent: true, renderer }).parse('# title'),
+-      '<p>An error occurred:</p><pre>&lt;b&gt;&quot;x&quot; &amp; y&lt;/b&gt;' + REPORT + '</pre>',
++      '<p>An error occurred:</p><pre>&lt;b&gt;&quot;x&quot; &amp; y&lt;/b&gt; &amp;amp;' + REPORT + '</pre>',
+     );
+   });
 ```
 
-Com eles, o score vai a **100%** (16/16). A proposta é **incluir essas 2 asserções no `onError.test.js`**
-(Etapa 7) e no Pull Request do bônus. Isso fica a cargo dos responsáveis por essas tarefas; aqui nenhum
-arquivo de `test/` foi alterado.
+- A primeira mudança confere o **tipo** do retorno antes do `await`, como o teste do modo `async` sem
+  `silent` já fazia.
+- A segunda põe na mensagem uma entidade já pronta (`&amp;`), o único caso em que o escape com e sem
+  `encode` dão resultados diferentes.
+
+O arquivo continua com 5 testes, nenhum código de produção mudou, e a cobertura do `onError` continua 100% em
+C0 e C1. Só que agora os testes conferem o que antes só executavam. Com o ajuste, o score vai a **100%**
+(16/16), e `mutantes.tsv` mostra que os mutantes 8, 11 e 12 passaram a ser mortos exatamente por esses 2
+testes. O ajuste também pode ir no Pull Request do bônus.
 
 ### 4.4 Conclusão
 
@@ -237,6 +251,15 @@ A "primeira versão" da configuração só difere da final no `disableTypeChecks
 do "antes" usaram uma cópia do `antes.config.json` que só mudava a pasta de saída. Os caminhos dos relatórios
 nos logs da primeira versão foram ajustados para a pasta em que os relatórios estão guardados.
 
+Na primeira repetição do "depois" com a configuração final, o mutante 9 (troca `'</pre>'` por `""`) deu
+**timeout** em vez de morto (51 s, com a máquina lenta: a execução inicial levou 14 s, contra 7 a 11 s nas
+outras). Uma troca de string não trava o código, e o Stryker conta timeout como detectado, então o score foi o
+mesmo (81,25%). A rodada foi repetida e deu 13 mortos; o log da execução com timeout está guardado
+(`stryker-depois-execucao-com-timeout.log`).
+
+Na primeira versão da configuração, a rodada "proposta" usava um arquivo separado com 2 testes novos, que
+foi trocado pelo ajuste dos testes existentes (seção 4.3). Os mutantes mortos foram os mesmos.
+
 **Outras limitações:**
 
 - **O score é do método, não do projeto.** Só o `onError` foi mutado. Mutar o `src/` inteiro com o executor
@@ -252,7 +275,8 @@ nos logs da primeira versão foram ajustados para a pasta em que os relatórios 
 | Arquivo | Conteúdo |
 | --- | --- |
 | `raio-x/stryker/antes.config.json`, `depois.config.json`, `proposta.config.json` | Configuração de cada rodada |
-| `raio-x/stryker/proposta/onError.proposta.test.js` | Os 2 testes propostos (seção 4.3) |
+| `raio-x/stryker/etapa7/onError.etapa7.test.js` | Cópia congelada dos 5 testes da Etapa 7 (commit `8c365c57`), usada só na rodada "depois" |
+| `test/unit/onError.test.js` | Os testes da Etapa 7 com as 2 asserções do bônus (seção 4.3) |
 | `raio-x/scripts/bonus-mutacao.mjs` | Lê os JSON do Stryker e gera as tabelas |
 | `raio-x/evidencias/bonus-mutacao/mutantes.tsv` | Cada mutante: linha, mutação, original e mutante, status nas 3 rodadas e os testes que o mataram |
 | `raio-x/evidencias/bonus-mutacao/execucoes.tsv` | Todas as execuções, com os mortos e as falhas fora do alvo |

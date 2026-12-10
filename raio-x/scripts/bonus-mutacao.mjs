@@ -14,9 +14,10 @@
  * As três rodadas mutam o mesmo trecho (src/Instance.ts, linhas 384-403) e só mudam a lista de
  * arquivos de teste:
  *   antes     a suíte oficial da v18.2.1 (especificações + os 6 arquivos de test/unit);
- *   depois    a mesma suíte + test/unit/onError.test.js (os 5 testes da Etapa 7);
- *   proposta  a suíte do "depois" + raio-x/stryker/proposta/onError.proposta.test.js (2 testes que
- *             propomos para matar os sobreviventes; fica fora de test/ porque não é da suíte).
+ *   depois    a mesma suíte + os 5 testes da Etapa 7 como entraram no commit 8c365c57 (cópia congelada
+ *             em raio-x/stryker/etapa7/, porque o arquivo oficial foi ajustado depois);
+ *   proposta  a mesma suíte + test/unit/onError.test.js já ajustado com as 2 asserções que este bônus
+ *             propôs para matar os sobreviventes do "depois".
  *
  * Execuções anteriores, se existirem em reports/mutacao/primeira-versao/<rodada>[-execucaoN]/, entram
  * só na tabela de estabilidade (o mesmo mutante morre em todas as execuções?).
@@ -179,7 +180,7 @@ md.push('| --- | --- | ---: | ---: | ---: | ---: |');
 const descricao = {
   antes: 'suíte oficial da v18.2.1',
   depois: '+ `onError.test.js` (Etapa 7)',
-  proposta: '+ 2 testes propostos',
+  proposta: '+ `onError.test.js` ajustado (2 asserções)',
 };
 for (const r of RODADAS) {
   const p = placares[r];
